@@ -7,7 +7,7 @@ Bem-vindo à campanha de Cyberpunk RED.
 
 Visão geral da estrutura do projeto e de como os arquivos se conectam entre si.
 
-**Source of Truth:** Os arquivos no computador local do jogador (após sync com o repositório).
+**Source of Truth:** o repositório (branch feature/linha-estavel). A cópia local do jogador é a mesma, após sync.
 
 ---
 
@@ -88,7 +88,7 @@ Após cada sessão, os arquivos mais críticos a revisar são:
 - [consequencias/consequencias_persistentes.md](consequencias/consequencias_persistentes.md)
 - [relacionamentos/ryan_relacionamentos.md](relacionamentos/ryan_relacionamentos.md)
 - [sistema/dashboard_contexto.md](sistema/dashboard_contexto.md)
-- Novo resumo em `logs/sessao_resumo_XXX.md` (próximo: `029`)
+- Novo resumo em `logs/sessao_resumo_XXX.md` (próximo: `034`)
 
 ---
 

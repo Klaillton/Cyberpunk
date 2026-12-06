@@ -12,7 +12,7 @@
 
 | Gatilho | Ação |
 | ------- | ---- |
-| Chat longo / pesado (~80–100 msgs relevantes) | Finalizar sessão + gerar handoff + **novo chat** |
+| Zona informativa ctrl ≥ 80 (Controle de chat em [diretrizes_narrador.md](diretrizes_narrador.md); o número não manda trocar) | Se o jogador decidir: Finalizar sessão + gerar handoff + **novo chat** |
 | Fim de sessão narrativo | `[Finalizar sessão e gerar resumo]` **e** atualizar handoff |
 | Dessincronia entre dispositivos / instâncias Grok | Novo chat com handoff + sync da branch estável |
 | Mudança de ferramenta (Grok web ↔ CLI ↔ outro) | Novo chat; **canon = arquivos**, não memória do chat antigo |
