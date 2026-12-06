@@ -118,15 +118,17 @@ Infância de chairman (INT / Education / Business) + anos Prometheus (COOL / EMP
 | LUCK     | 4     |
 | MOVE     | 6     |
 | BODY     | 5     |
-| EMP      | 8     |
+| EMP (base) | 8     |
 
-**HP Total:** 35  
-**Seriously Wounded:** 18  
+**HP Total:** 40  
+**Seriously Wounded:** 20 (SW com HP 19 ou menos)  
 **Death Save:** BODY 5  
 **EMP atual:** 8  
 **Humanidade base:** 80 · **HL:** 0 (só fashionware) · **Humanidade atual:** 80
 
-`HP = 10 + 5 × floor((BODY + WILL) / 2)` → floor(11/2)=5 → 35.
+`HP = 10 + 5 × ⌈(BODY + WILL) / 2⌉` → ⌈11/2⌉=6 → 40.
+
+**Pontos de criação:** stats 62/65 · pts a distribuir: 3
 
 ---
 

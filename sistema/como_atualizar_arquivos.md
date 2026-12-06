@@ -92,6 +92,7 @@ Peça:
 | Ação chamativa / discrição | `heat.md`, possivelmente `event_queue.md` |
 | Vazamento / propaganda da Echo | `sistema/echo_exposicao.md` + `heat.md` + `reputacao.md` (nível 0–4; Void List vs rostos) |
 | Dinheiro, recursos, projetos pack (macro) | `economia.md` (topo) |
+| IP da sessão (personagens ativos) | ficha do personagem (IP) + `sessao_resumo` |
 | Item criado/consumido/scav/transferido; capacidade de produção (Elias, Mara, oficina, Ryan…) | `economia.md` § **Atores** / § **Estoque** / § **Ryan mínimo** — consulta `[Estoque]` |
 | Ryan trabalhou em projeto (oficina, scav, construção) | `logs/downtime_ryan.md` (+ `economia.md` se materiais) |
 | Ideia nova ou mudança de spec (não o trabalho feito) | `logs/projetos_ryan.md` — status ou fato novo. Não reescrever o arquivo |

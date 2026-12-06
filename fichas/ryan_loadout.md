@@ -31,8 +31,8 @@
 
 | Local | SP | Fonte |
 | ----- | -- | ----- |
-| **Corpo** | **19** | Light Armorjack 11 + Subdermal + Skinweave |
-| **Cabeça** | **11** | Armorjack / head coverage da ficha |
+| **Corpo** | **15** | Light Armorjack 11 +2 Subdermal +2 Skinweave (H-SP-01) |
+| **Cabeça** | **13** | Armorjack/head coverage 11 +2 (H-SP-01; decisão do jogador) |
 
 Ablação: [03_ferimentos](../sistema/regras_red/03_ferimentos.md).
 

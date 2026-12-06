@@ -95,8 +95,8 @@ Interface rank → NET Actions/turno · ação vs DV do nó/ICE · programas do 
 
 ## HL / eddies
 
-- Chrome na jogada: [05](05_cyberware.md) §4 — número ou função. Ryan: **HL histórico 78** / **Humanidade atual 63/70** (pós-Doc; residual E011). SP de Subdermal/Skinweave = o SP já escrito, sem somar de novo.  
-- Dinheiro: [economia.md](../../economia.md) (faixa 1,5k–4k eb estimada).
+- Chrome na jogada: [05](05_cyberware.md) §4 — número ou função. Ryan: **HL histórico 78** / **Humanidade atual 63/70** (pós-Doc; residual E011). EMP atual 6, base 7. SP por camadas (**H-SP-01**): corpo 15 / cabeça 13.  
+- Dinheiro: [economia.md](../../economia.md) (caixa fechado **2.200 eb**).
 
 ---
 

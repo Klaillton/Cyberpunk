@@ -60,10 +60,14 @@ No **flanco esquerdo** — costela / abdômen até o quadril — tinta tribal es
 | 6   | 8   | 6   | 7    | 7    | 6    | 6    | 8    | 8    |
 
 **HP Total:** 45  
-**Seriously Wounded:** 23  
+**Seriously Wounded:** 23 (SW com HP 22 ou menos)  
 **Death Save:** BODY 8  
 **EMP:** 5  
 **Humanidade:** 50
+
+HL 23 (4 peças). Humanidade atual canônica = 50; sem recálculo.
+
+**Nota de criação (discrepância):** stats 62 na tabela + EMP 5 fora dela (67); skills 58 (livro: 86). Provável ajuste posterior. Não corrigir (H-PTS-01).
 
 ## Skills
 
@@ -94,7 +98,7 @@ O rank soma em qualquer teste de **Drive Land Vehicle**, **Pilot Air Vehicle**, 
 
 **Motorpool:** 1 escolha por rank, **6 em aberto** (4 da criação + rank 5 + rank 6). Cada escolha é um veículo de estoque daquele rank ou menos, ou um upgrade de rank igual ou menor num veículo da família. A família original está morta. O Mule já é dela. 8x8, Vanisher, MIAC-5 e o SP 20 continuam obra de campanha do Ryan — não gastam estas escolhas. Nada novo entra no Mule por esta linha até uma escolha ser sacada.
 
-**IP até a 028:** acerto **1.060** (22 sessões na faixa 40 + 6 na faixa 30; a mesma conta do Ryan). Gasto **1.040**. Sobram **20**.
+**IP até a 033:** acerto **1.200**. Até a 028: **1.060** (22 sessões na faixa 40 + 6 na faixa 30; a mesma conta do Ryan). IP 029–033: +140 (029: 20 · 030: 30 · 031: 20 · 032: 40 · 033: 30; faixas do livro, págs. PDF 411–412). Gasto **1.040**. Sobram **160**.
 
 | Compra                 | Custo |
 | ---------------------- | ----- |

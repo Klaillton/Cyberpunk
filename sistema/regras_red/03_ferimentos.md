@@ -17,7 +17,7 @@ Em dúvida (cirurgia, drogas, critical injuries table completa) → core book.
 Fórmula RED:
 
 ```text
-HP = 10 + 5 × floor( (BODY + WILL) / 2 )
+HP = 10 + 5 × ⌈(BODY + WILL) / 2⌉   (arredonda para cima; livro pág. PDF 80)
 ```
 
 Usar BODY e WILL **da ficha**. Se houver Grafted Muscle and Bone Lace, o BODY desta fórmula é o já somado (+2, sem chegar a 11). Se a ficha já listar HP, preferir o valor da ficha se coerente com a fórmula; se divergir de forma óbvia, anotar no Finalizar (não retcon silencioso).
@@ -39,10 +39,10 @@ Cabeça: SP de head armor; regras de headshot do core se a mesa for usar (declar
 ## 3. Seriously Wounded (SW)
 
 ```text
-Se HP atuais ≤ metade do HP máximo → Seriously Wounded
+Se HP atuais < limiar (metade do HP máximo, arredondada para cima) → Seriously Wounded
 ```
 
-Metade quebrada arredonda para cima (livro: 35 HP → limiar 18).
+Ex.: 45 HP → limiar 23; SW com HP 22 ou menos.
 
 - Penalidade típica core: **−2** em ações (enquanto SW).  
 - Narrar dor, sangue, mobilidade reduzida — **e** aplicar o −2.  
@@ -87,6 +87,10 @@ Checklist Finalizar: [comandos_jogador.md](../comandos_jogador.md) § C.
 ---
 
 ## Changelog
+
+### 2026-11-21
+
+- HP arredonda para cima. Seriously Wounded começa abaixo do limiar (metade do HP máximo, arredondada para cima).
 
 ### 1.2.0 — 2026-10-03
 

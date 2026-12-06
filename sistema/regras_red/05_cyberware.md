@@ -18,7 +18,14 @@ source: Cyberpunk RED core (resumo operacional)
 ## 1. Humanidade
 
 ```text
-Humanidade atual ≈ EMP × 10   (após HL acumulado — usar valor da ficha se listado)
+H-HUM-01. EMP atual = dezena da Humanidade atual (livro pág. PDF 80 não; pág. PDF 81).
+Ciberpsicose: Humanidade < 0.
+HL de cada implante: dado cheio. Techie com Upgrade Expertise abate 1d6, uma vez por item.
+Quem não tem cyberware recente: Humanidade atual = teto do livro (EMP base × 10 − 2 por peça com HL>0). Peça com HL 0 não reduz o teto.
+Ryan: 63/70 é canônico e herdado. EMP atual 6 (base 7).
+Daqui pra frente, cada peça nova com HL>0 reduz o teto em 2.
+Terapia: Padrão 500 eb, DV 15, 2d6; Extrema 1.000 eb, DV 17, 4d6; 1 semana; Medtech, nunca em si mesmo.
+Guarda: nenhuma instalação que leve a Humanidade a menos de 20 sem terapia prévia; alerta a ≤ 30.
 ```
 
 | Conceito | Uso |
@@ -57,11 +64,11 @@ Ryan “não se importa com Humanity” = **ficção** — ainda registra HL ([h
 | Speedware (Kerenzikov, etc.) | 2d6 – 3d6 |
 | Armor implant (subdermal, skinweave) | 1d6 – 2d6 |
 
-Usar **números da ficha/core** se existirem.
+(atalho da mesa; livro: Kerenzikov 4d6, Skin Weave 2d6, Subdermal 4d6). Usar **números da ficha/core** se existirem.
 
 **Ryan (reconciliação SoT):**  
 - **HL histórico 78** = pico/acumulado (dado cheio + Maker); **não** é HL em aberto.  
-- **Humanidade atual 63/70** (EMP 7) = pós-**Doc Moreau**; residual ~7 (fragmentação; E011).  
+- **Humanidade atual 63/70** (EMP atual **6**, base 7) = pós-**Doc Moreau**; residual ~7 (fragmentação; E011). Teto herdado.  
 - Chrome de combate **permanece**; Doc restaurou Humanidade o bastante para jogar, não “zerou o passado”.  
 - Detalhe: [ficha Ryan](../../fichas/techie%20-%20ryan_wireghost_voss.md) § Humanidade e Cyberware.
 
@@ -95,7 +102,7 @@ Quem não tem a peça não usa a linha. Texto da ficha que estreita a função v
 
 | Peça | Número | Função |
 | ---- | ------ | ------ |
-| **Kerenzikov** | **+2** na Iniciativa e **+2** em cada teste cujo STAT é **REF**. Uma vez por teste. | Percebe o movimento nascer e pode agir antes de ele se completar. Fora de iniciativa formal, a narração dá essa antecipação. Se virar teste, o +2 entra nesse teste de REF. Não pula o teste quando há risco: a antecipação é quem começa, não o resultado. **Não** soma em Perception (INT) nem em Evasion (DEX). |
+| **Kerenzikov** | **+2** na Iniciativa e **+2** em cada teste cujo STAT é **REF**. Uma vez por teste. **Diverge do livro** (livro: +2 Iniciativa, HL 14/4d6). Revisar após 2–3 combates. H-KER-01. | Percebe o movimento nascer e pode agir antes de ele se completar. Fora de iniciativa formal, a narração dá essa antecipação. Se virar teste, o +2 entra nesse teste de REF. Não pula o teste quando há risco: a antecipação é quem começa, não o resultado. **Não** soma em Perception (INT) nem em Evasion (DEX). |
 | **Pain Editor** | Enquanto ligado, **cancela o −2** de Seriously Wounded ([03](03_ferimentos.md)). | Não cura. HP, Death Save e ablação seguem. A dor não avisa. A janela é o trecho de cena em que ficou ligado, não o dia inteiro. Ao desligar, o −2 volta se ainda estiver SW. |
 | **Neural Link** | nenhum | Liga a pessoa ao que a ficha nomear: veículo, arma smart, deck, agent. Sem o link, smart e jack não respondem. |
 | **Interface Plugs** | nenhum | O plugue. Encaixa no veículo, no deck, na arma. |
@@ -106,7 +113,7 @@ Quem não tem a peça não usa a linha. Texto da ficha que estreita a função v
 | **Biomonitor** | nenhum | Lê o próprio corpo. A pessoa sabe o estado (HP, SW) sem First Aid em si. Não cura. |
 | **Grafted Muscle and Bone Lace** | **+2 BODY** (BODY da compra + 2). Não leva o BODY a 11 ou mais. HP, limiar de SW e Death Save usam esse BODY ([03](03_ferimentos.md)). | Músculo e osso mais densos. O +2 é o número. Não soma outra vez em Athletics ou Brawling. |
 | **Reinforced Tendons** | nenhum | House. O nome é do 2077. Na mesa **não** é double jump. Arranque curto, salto e mudança de direção na mesma movimentação. MOVE e o dado de Athletics não mudam. |
-| **Subdermal Armor / Skinweave** | o **SP** já escrito na ficha ou no loadout | Não somar de novo por cima desse SP. Sem SP escrito, a pele é reforçada na ficção e o SP de combate continua o da armadura vestida. |
+| **Subdermal Armor / Skinweave** | SP por camadas conforme **H-SP-01**; ver ficha/loadout | Em cada local: maior SP entre as fontes que cobrem + 2 por fonte adicional, teto +4. **H-ABL-01:** o SP combinado perde 1 por acerto que causa dano ao HP (Armor-Piercing perde 2). Implante recupera 1/dia de descanso. Exceção: o escudo da Reina não ablaciona. |
 | **Vault, pocket, fashionware** | nenhum em teste de skill | OPSEC (F19) ou o visual da ficha. Não entram no total. |
 
 ### 4.3 Quem tem Kerenzikov

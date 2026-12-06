@@ -46,10 +46,12 @@ Hoje, off-screen em NC enquanto Ryan e Valk estão com o Pack: ajuda a Stitch e 
 | 5   | 8   | 8    | 4    | 7    | 7    | 6    | 7    | 8    |
 
 **HP Total:** 50  
-**Seriously Wounded:** 25  
+**Seriously Wounded:** 25 (SW com HP 24 ou menos)  
 **Death Save:** BODY 8  
-**EMP:** 5  
-**Humanidade atual:** 6 (50 − HL 44)
+**EMP:** 4  
+**EMP (base):** 5
+
+**Pontos de criação:** stats 65/65 · pts a distribuir: 0
 
 ## Role Ability: Combat Awareness 6
 
@@ -100,8 +102,8 @@ Número e função: [05 §4](../sistema/regras_red/05_cyberware.md).
 | Pain Editor | 7 | Enquanto ligado, cancela o **−2** de Seriously Wounded. Não cura. A janela é o trecho em que ficou ligado. |
 | Biomonitor | 2 | Função: lê os próprios sinais. Sem dado. |
 
-**Total Humanity Loss:** 30 | **EMP:** 5 | **Humanidade atual:** 40  
-Sem Sandevistan. Sem o SP da [armadura-projeto](reina_armour_project.md).
+**Total Humanity Loss:** 30 (5 peças com HL; braços HL 0 por decisão) | **EMP:** 4 (base 5) | **Humanidade atual:** 40  
+Base 50. Teto do livro 40 (50 − 2×5). Sem Sandevistan. Sem o SP da [armadura-projeto](reina_armour_project.md).
 Nota: Humanidade 20 corresponde ao estado inicial após a instalação do conjunto de cyberware. Através da reabilitação com Stitch, acompanhamento da Elisa e adaptação prolongada ao novo corpo, Reina recuperou parte significativa de sua estabilidade emocional e identidade corporal. O valor atual representa seu estado presente, não o imediatamente posterior à instalação. **Ryan não apenas devolveu os braços a Reina. Ele devolveu a sensação de ter braços.**
 
 ## Gear (meat)

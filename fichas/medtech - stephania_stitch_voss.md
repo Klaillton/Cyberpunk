@@ -42,7 +42,7 @@ Conheceu **Reina** quando esta ainda era lutadora/guarda-costas. Atendia-a com f
 
 Compartilha o sobrenome **Voss** com Ryan, mas **sem parentesco**. O sobrenome em comum só alimenta piadas internas.
 
-## Atributos (62 pontos)
+## Atributos
 
 | Atributo | Valor |
 |----------|-------|
@@ -55,12 +55,14 @@ Compartilha o sobrenome **Voss** com Ryan, mas **sem parentesco**. O sobrenome e
 | LUCK     | 5     |
 | MOVE     | 6     |
 | BODY     | 6     |
-| EMP      | 7     |
+| EMP (base) | 7     |
+
+**Pontos de criação:** stats 64/65 · pts a distribuir: 1
 
 **Derivados:**
 
-- HP Total: 35 (Seriously Wounded: 18 | Death Save: BODY 6)
-- Humanidade: 70 (EMP 7)
+- HP Total: 45 (Seriously Wounded: 23 (SW com HP 22 ou menos) | Death Save: BODY 6)
+- Humanidade: 70 (EMP 7). Sem HL item a item por decisão.
 
 ## Habilidades (86 pontos - Edgerunner style)
 

@@ -78,7 +78,7 @@ Jobs na NET, contato ocasional com Kaz, treino, rádio, figures, cozinha. O inte
 
 Mentor / wingman na NET. Aconselha, aponta tema, simulação **fora** de combate. **Não** rola por ela. **Não** é NET Action extra. **Não** é programa no deck. **Não** é segundo PC. Run = Interface **dela** vs DV. Detalhe: [nota](notas_narrador/alex_specter_kane_background_consolidado.md) · **F22**.
 
-## Atributos (62 pontos)
+## Atributos
 
 | Atributo | Valor |
 | -------- | ----- |
@@ -91,13 +91,15 @@ Mentor / wingman na NET. Aconselha, aponta tema, simulação **fora** de combate
 | LUCK     | 5     |
 | MOVE     | 5     |
 | BODY     | 5     |
-| EMP      | 5     |
+| EMP (base) | 5     |
 
 **HP Total:** 40  
-**Seriously Wounded:** 20  
+**Seriously Wounded:** 20 (SW com HP 19 ou menos)  
 **Death Save:** BODY 5  
-**EMP:** 5  
-**Humanidade atual:** 20 (50 − HL 30)
+**EMP:** 4  
+**Humanidade atual:** 40 (teto do livro: 50 − 2×5 peças; terapia anterior)
+
+**Pontos de criação:** stats 59/65 · pts a distribuir: 6
 
 ## Role Ability: Interface 6
 
@@ -134,7 +136,7 @@ Número e função: [05 §4](../sistema/regras_red/05_cyberware.md). Sem speedwa
 | Cyberaudio Suite (scrambler) | 7   | Função: áudio e anti-snoop. Sem dado. |
 | Biomonitor                   | 2   | Função: lê os próprios sinais. Sem dado. |
 
-**Total Humanity Loss:** 30 | **EMP:** 5 | **Humanidade atual:** 20  
+**Total Humanity Loss:** 30 | **EMP:** 4 | **Humanidade atual:** 40  
 Sem Pain Editor, sem speedware, **sem Doll-ware**.
 
 ## Deck e programs

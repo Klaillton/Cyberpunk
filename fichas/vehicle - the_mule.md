@@ -30,7 +30,7 @@ O The Mule é uma van 6x6 convertida em configuração **8x8** com pneus duplos 
 
 | SDP (HP) | SP  | Velocidade Máx.   | Manobrabilidade | Capacidade               |
 | -------- | --- | ----------------- | --------------- | ------------------------ |
-| 95       | 20  | 110 km/h (normal) | 5               | 8 pessoas + carga pesada |
+| 95       | 20  | 130 km/h (normal) · MOVE 16 | 5               | 8 pessoas + carga pesada |
 
 ### Modificações Principais
 
@@ -47,9 +47,21 @@ O The Mule é uma van 6x6 convertida em configuração **8x8** com pneus duplos 
 
 | Weapon                          | Type | DMG   | Ammo        | ROF | Mount Type           | Observação                                                                                          |
 | ------------------------------- | ---- | ----- | ----------- | --- | -------------------- | --------------------------------------------------------------------------------------------------- |
-| Heavy Machine Gun               | HMG  | 6d6   | 200 (cinto) | 3   | Pintle Mount (teto)  | Principal. Montada no teto com escudo de proteção improvisado.                                      |
-| Grenade Launcher                | GL   | 8d6\* | 12          | 1   | Side Mount (direita) | Secundária. Usada para área ou para abrir caminho. \*Dano varia conforme o tipo de granada.         |
-| **MIAC-5 (Mule Integrated Assault Cannon)** | Cannon | Variável | 5 (carregador) | 1   | Internal Hidden Mount | Canhão pesado oculto. APFSDS, HEAT, HEDP-R. Mira hidropneumática (15°). Sistema de ocultação retrátil. |
+| Heavy Machine Gun               | HMG  | 2d6 × margem (máx ×5) | 200 (cinto; 20 rajadas) | Autofire (1 Ação, 10 balas) | Vehicle Heavy Weapon Mount (teto) | Estilo Helix do livro: só Autofire, passageiro dispara e recarrega em movimento (livro págs. PDF 96, 165, 174). Lesão Crítica em dois 6 do 2d6. Escudo de proteção improvisado no teto. |
+| Grenade Launcher                | GL   | 6d6 (explosiva) | 12          | 1   | Side Mount (direita) | Dispara também **munições não letais** (diferencial da arma), conforme os tipos de granada do livro. Dano 6d6 como o Grenade Launcher do livro (pág. PDF 342). |
+| **MIAC-5 (Mule Integrated Assault Cannon)** | Cannon | Ver tabela MIAC-5 | 5 (carregador) | 1   | Internal Hidden Mount | Canhão pesado oculto. APFSDS, HEAT, HEDP-R. Mira hidropneumática (15°). Sistema de ocultação retrátil. |
+
+### MIAC-5 — dados
+
+Skill **Heavy Weapons**. ROF 1. Carregador **5 tiros**, cada tiro de um tipo à escolha ao carregar. Alcance pela tabela do Rocket Launcher (pág. PDF 174). Recarga fora de combate e nunca durante o Vanisher. Calibre **não definido (narrativo)**.
+
+| Munição | Dano | Ablação | Uso |
+| ------- | ---- | ------- | --- |
+| **APFSDS** | 8d6 | 2 | anti-blindagem, alvo único |
+| **HEAT** | 10d6 | 1 | anti-veículo, alvo único |
+| **HEDP-R** | 6d6 explosiva (área) | 1 | anti-pessoal/estrutura |
+
+A IA só altera um número do canhão com confirmação do jogador. Efeitos fora da tabela são só descrição, sem consequência mecânica.
 
 ## Anti-identidade e Media (SOP Void List)
 

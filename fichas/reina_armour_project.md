@@ -7,6 +7,8 @@
 > Até lá: spec de design + referências visuais para o Narrador.  
 > Visuais oficiais: só `reina_armour_1.jpg`, `reina_armour_2.jpg`, `reina_bursts.jpg` — **não** usar `*_base.jpg`.
 
+**H-ARM-01:** sem penalidade de REF/DEX/MOVE. Peça única feita para ela, não armadura de linha.
+
 **Nome protocolar (Ryan):** SYS-BEAR-EXO/T2-041  
 _(Apelido ainda não existe. Será dado pela crew ou pela própria Reina depois do primeiro uso em campo.)_
 
@@ -120,17 +122,17 @@ O Estágio 1 não tem este campo. Exo desacoplado: só o SP do catsuit.
 | Propriedade                  |    Valor |
 | ---------------------------- | -------: |
 | SP do escudo                 |       15 |
-| HP por cartucho              |       60 |
-| Cartuchos dedicados          |        5 |
-| Capacidade total distribuída |   300 HP |
+| HP por cartucho              |       20 |
+| Cartuchos dedicados          |        4 |
+| Capacidade total distribuída |    80 HP |
 | Tempo mínimo de substituição | 2 turnos |
 
 Dois números, não um:
 
 - **SP 15:** redução fixa por ataque enquanto o campo estiver ligado. **Não sofre ablação.** Continua 15 até o campo cair.
-- **HP 60:** integridade da carga que está instalada agora.
+- **HP 20:** integridade da carga que está instalada agora.
 
-Os 300 HP são cinco cargas de 60. Não é uma reserva contínua de 300.
+Os 80 HP são quatro cargas de 20. Não é uma reserva contínua de 80.
 
 ### Por que a placa não tem HP
 
@@ -157,12 +159,13 @@ A placa aplica o SP dela só nesse excedente. Os dois SP **não se somam** (não
 - Ablação da placa: **−1 SP** na localização só se esse excedente tirar HP da Reina.
 - **Braços:** o exo não placa os braços, e os cyberarms não têm SP escrito. Excedente num braço não encontra um segundo SP. Não inventar SP de braço.
 - O excedente não é descartado. O campo não absorve mais do que o HP que ainda tem.
+- Lesão Crítica: o bônus de 5 de dano vai direto ao HP da Reina e ignora o escudo (livro pág. PDF 188). O escudo **não ablaciona** (H-ESC-01); armadura vestida ablaciona normalmente (H-ABL-01).
 
 ### Exemplo A — ataque absorvido
 
 - Dano: 30.
 - SP do escudo: 15. Resta 15.
-- Cartucho: 60 → 45.
+- Cartucho: 20 → 5.
 - A placa não entra.
 
 ### Exemplo B — ataque que esgota o cartucho
@@ -176,13 +179,13 @@ Se esses 5 forem menores ou iguais ao SP da placa, a Reina não perde HP e a pla
 
 ### Cartuchos do escudo
 
-Cinco cartuchos só deste sistema. **Não** são os carregadores de propulsão (costas, coxas, frente) e **não** dividem energia com bursts, mobilidade ou o resto do exo.
+Quatro cartuchos só deste sistema. **Não** são os carregadores de propulsão (costas, coxas, frente) e **não** dividem energia com bursts, mobilidade ou o resto do exo.
 
-- Um cartucho está instalado. Esse é o HP ativo (60). Os outros quatro são reserva.
+- Um cartucho está instalado. Esse é o HP ativo (20). Os outros três são reserva.
 - Cartucho esgotado não recarrega durante o combate.
 - Troca: no mínimo **2 turnos**. Enquanto a troca não termina, o campo fica desligado.
-- Cartucho novo restaura 60 HP. O SP continua 15.
-- Onde esses cinco cartuchos sentam no exo: **ainda não definido**. Não ocupar os slots de propulsão com eles.
+- Cartucho novo restaura 20 HP. O SP continua 15.
+- Onde esses quatro cartuchos sentam no exo: **ainda não definido**. Não ocupar os slots de propulsão com eles.
 
 ### No combate
 
@@ -201,7 +204,7 @@ Ainda **em aberto**, sem número: interferência eletrônica, falha de alimenta�
 
 - Cobertura corporal integral. Um campo só.
 - SP fixo 15, sem ablação.
-- 60 HP por cartucho. Cinco cartuchos. 300 HP no total, em cargas separadas.
+- 20 HP por cartucho. Quatro cartuchos. 80 HP no total, em cargas separadas.
 - Excedente segue para a placa da localização, com o SP e a ablação normais da mesa.
 - Carga em zero desliga o campo. Troca em no mínimo 2 turnos.
 
@@ -212,7 +215,7 @@ Ainda **em aberto**, sem número: interferência eletrônica, falha de alimenta�
 - Híbrido e distribuído.
 - Cartuchos modulares estilo magazine (material descartável).
 - Mecanismo de ejeção idêntico ao de pistola.
-- **Não são os cartuchos do escudo.** Propulsão e campo não dividem carga. O escudo tem os cinco cartuchos dele (60 HP cada, troca em no mínimo 2 turnos). Ver a seção acima.
+- **Não são os cartuchos do escudo.** Propulsão e campo não dividem carga. O escudo tem os quatro cartuchos dele (20 HP cada, troca em no mínimo 2 turnos). Ver a seção acima.
 
 **Distribuição:**
 
