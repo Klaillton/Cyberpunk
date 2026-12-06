@@ -1,5 +1,7 @@
 # Sistema de Heat (Perseguição / Exposição)
 
+**Verificado até:** sessão 033 · **Alterado em:** 02 de Agosto de 2026
+
 **Personagem Principal:** Ryan "Wireghost" Voss  
 **Última atualização:** 02 de Agosto de 2026 (pós-024; célula Cutter)
 

@@ -1,5 +1,7 @@
 # Pack Nômade de Badlands
 
+**Verificado até:** sessão 033 · **Alterado em:** 29 de Julho de 2026
+
 **Tipo:** Pack Nômade  
 **Status com o Jogador:** Aliado consolidado  
 **Última atualização:** 29 de Julho de 2026 (sessão 020)
