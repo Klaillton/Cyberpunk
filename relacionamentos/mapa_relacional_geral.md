@@ -1,8 +1,10 @@
 # Mapa Relacional Geral
 
+**Verificado até:** sessão 033 · **Alterado em:** 23 de Outubro de 2026
+
 **Finalidade:** Hub central de personagens e relações. Use este arquivo para localizar rapidamente onde buscar contexto sobre cada NPC da campanha.
 
-**Última atualização:** 29 de Julho de 2026 (pós-020; crew NC off-screen)
+**Última atualização:** 06 de Agosto de 2026 (pós-033; tenda)
 
 ---
 
@@ -127,4 +129,4 @@ Motor: [pulso_procedimento.md](../sistema/pulso_procedimento.md) · Índice: [pu
 
 **Sistema:** [Registro de Arquivos](../sistema/registro_arquivos.md) · [Dashboard de Contexto](../sistema/dashboard_contexto.md) · [Diretrizes IA](../sistema/diretrizes_ia.md)
 
-**Logs:** [Downtime Ryan](../logs/downtime_ryan.md) · [Última sessão](../logs/sessao_resumo_015.md) · [Context pack](../logs/context_pack_atual.md)
+**Logs:** [Downtime Ryan](../logs/downtime_ryan.md) · [Última sessão](../logs/sessao_resumo_033.md) · [Context pack](../logs/context_pack_atual.md)

@@ -4,7 +4,7 @@
 **Não é tier-0 completo** — o narrador lê sob demanda quando a cena estagna ou o arco avança.  
 **Índice no boot:** bloco **NORTE** em [context_pack_atual.md](../logs/context_pack_atual.md) (curto / médio / longo / fora). Este arquivo = operação L1. **Não** copiar os bullets do pack aqui.  
 **Inventário longo prazo:** [event_queue.md](../event_queue.md).  
-**Atualizado:** ~04/08/2026 (pós-028) · sessão vigente **028** · próxima **029**
+**Atualizado:** ~06/08/2026 (pós-033) · sessão vigente **033** · próxima **034**
 
 ---
 
@@ -172,19 +172,19 @@ Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 
 ---
 
-## 7. Batidas-modelo relacionais (estado 028 — SHOW)
+## 7. Batidas-modelo relacionais (estado 033 — SHOW)
 
 > **Uso:** quando o PC abre espaço ou no primeiro turno. **Um assunto por resposta:** o corpo dela ou uma vontade já escrita. O assunto pode ser uma fala inteira do ramo. Chip, Reyes e hop ficam fora da boca do ramo 3. Não empilhar três agendas.  
 > Valk **não** resume o progresso das outras — elas **mostram**.  
 > Ambientação de lugar: [cena_ambientacao_ganchos.md](../sistema/cena_ambientacao_ganchos.md).
 
-### 7.0 Estado emocional (SoT curto pós-028)
+### 7.0 Estado emocional (SoT curto pós-033)
 
 | Quem | Onde está na cabeça | O que já aconteceu | Próximo passo orgânico |
 | ---- | ------------------- | ----------------- | ---------------------- |
-| **Valk** | Residual íntimo alto; intimidade 028; chip já aberto | 028: tenda + refeitório | Ramo 3 na tenda; **não** reabrir jantar/caixa/canyon; **não** CO do Cutter |
-| **Lira** | Residual positivo; leste visual 03/08 | Off-screen no Condor | **Fala própria** quando pousar |
-| **Sasha** | Residual positivo; assusta com operador | Off-screen no Condor | Residual (ajuda/distância) — não sumir |
+| **Valk** | Residual íntimo alto; tenda 06/08; dia quieto | Debrief feito; destilaria pronta | Ramo 3 na tenda; descanso; destilaria se puxar; **não** reabrir jantar/caixa/canyon |
+| **Lira** | Residual positivo; porta NC fechada 029 | Off-screen no Condor | **Fala própria** quando pousar |
+| **Sasha** | Residual positivo; porta NC fechada 029 | Off-screen no Condor | Residual (ajuda/distância) — não sumir |
 
 ### 7.1 Boca — ramo antes da frase (obrigatório no boot)
 

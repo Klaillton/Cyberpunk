@@ -41,6 +41,21 @@
 
 ## Changelog
 
+### Decisões — 2026-11-21
+
+Valem daqui pra frente. Logs de sessão já escritos não se reabrem (H-RET-01). O ruleset continua **1.4.0**.
+
+| ID | Decisão | Arquivos | Diverge do livro? (pág. PDF) |
+| -- | ------- | -------- | ---------------------------- |
+| **H-HP-01** | `HP = 10 + 5 × ⌈(BODY + WILL) / 2⌉`. BODY inclui chrome. Seriously Wounded começa quando o HP atual está **abaixo** do limiar (metade do HP máximo, arredondada para cima). Ex.: HP 45 → limiar 23 → SW com HP 22 ou menos. | `03_ferimentos.md`, fichas | Não (págs. PDF 80 e 187) |
+| **H-HUM-01** | EMP atual = dezena da Humanidade atual. HL de cada implante: dado cheio; Techie abate 1d6 uma vez por item. A Humanidade registrada é o ponto de partida; terapia anterior leva ao teto (EMP base × 10 − 2 por peça com HL>0). Peça com HL 0 não reduz o teto. Ryan 63/70 é canônico e grandfathered (EMP atual 6, base 7). Cada peça nova com HL>0 reduz o teto em 2. Terapia: Padrão 500 eb, DV 15, 2d6; Extrema 1.000 eb, DV 17, 4d6; 1 semana; Medtech, nunca em si mesmo. Guarda: sem instalação que leve a Humanidade a menos de 20 sem terapia na fila; alerta a ≤ 30. | fichas, `05_cyberware.md` | Parcial. EMP = dezena: pág. PDF 81. HL e terapia: págs. PDF 149, 230–231. Teto, Ryan grandfathered e guarda são da mesa |
+| **H-SP-01** | SP do local = maior fonte + 2 por fonte adicional, teto +4. Ryan corpo **15**, cabeça **13** (decisão; a regra literal daria 15). Jax **15**. Escudo e cobertura não entram. | fichas, `ryan_loadout.md`, `05_cyberware.md`, `11_referencia.md` | Sim (pág. PDF 97) |
+| **H-KER-01** | +2 em Iniciativa e +2 em cada teste cujo STAT é REF, uma vez por teste. Não soma em Perception nem Evasion. Experimental: revisar após 2–3 combates. | `05_cyberware.md` | Sim (livro: +2 Iniciativa, HL 14/4d6) |
+| **H-IP-01** | Saldo de IP das fichas é canônico (ajuste tardio). Não recalcular. Weaponstech do Ryan não foi cobrado como x2. | ficha do Ryan, `06_skills.md` | Sim, no saldo e na exceção do x2 |
+| **H-ESC-01** | Escudo da Reina (projeto, não canônico): SP 15 sem ablação; 4 cartuchos de 20 HP (80 HP). A Lesão Crítica atravessa (bônus de 5 direto ao HP). | `fichas/reina_armour_project.md` | Peça da mesa. Lesão Crítica: pág. PDF 188 |
+| **H-RET-01** | Logs de sessão não sofrem retcon. Consertar daqui pra frente. | este arquivo | Não se aplica (processo da mesa) |
+| **H-IA-01** | Ficha e house rule valem sobre o livro. A IA só corrige mecânica a pedido, com diff e confirmação. | `instrucoes_projeto.md` | Não se aplica (processo da mesa) |
+
 ### 1.4.0 — 2026-10-03
 
 - Chrome na jogada. Número soma. Função acontece e não vira dado. Kerenzikov: +2 em iniciativa e em teste de REF, e antecipa o movimento. Sessões já resumidas não se reabrem.

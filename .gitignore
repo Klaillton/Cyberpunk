@@ -45,6 +45,8 @@ tests/tmp_journal/
 # WAL/SHM de SQLite (sempre locais)
 *.db-wal
 *.db-shm
+# Livro básico (material com copyright; não versionar)
+base/Cyberpunk Red.pdf
 base/Cyberpunk 2077 - A Cyberpunk RED Supplement.pdf
 base/RTG-CPR-DLC-12DaysofGearmasv1.01.pdf
 base/RTG-CPR-DLC-12DaysofREDmas.pdf

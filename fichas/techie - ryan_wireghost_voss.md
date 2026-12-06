@@ -135,22 +135,24 @@ Ryan canta sem perceber, geralmente enquanto trabalha ou está distraído. As m�
 
 **Total gasto em Stats:** 62 pontos (foco em TECH alto para criação e customização, com REF/DEX decentes para sobrevivência em campo). O 6 de BODY é a compra. Não entra no 62 o chrome.
 
+**Nota de criação (discrepância):** skills somam 129 (livro: 86 na criação); stats 62. Provável ajuste posterior ou skill vinda da ficha original (Roll20). Não corrigir (H-PTS-01).
+
 **BODY na jogada:** **8** (compra 6 + Grafted Muscle and Bone Lace +2). Não chega a 11.
 
-**HP** 45 · **Seriously Wounded** em 23 ou menos · **Death Save** BODY **8**.  
-`HP = 10 + 5 × floor((8 + 6) / 2)`.
+**HP** 45 · **Seriously Wounded** com HP 22 ou menos (abaixo de 23) · **Death Save** BODY **8**.  
+`HP = 10 + 5 × ⌈(8 + 6) / 2⌉`.
 
 ## Humanidade e Cyberware
 
 | Conceito | Valor | Notas |
 | -------- | ----- | ----- |
-| **EMP** | **7** | Stat atual (estável) |
-| **Humanidade máx.** (EMP × 10) | **70** | Teto atual enquanto EMP = 7 |
+| **EMP** | **6** | Stat atual (dezena da Humanidade 63); base 7 |
+| **Humanidade máx.** (EMP × 10) | **70** | Humanidade máx. = 70 (EMP base 7 × 10), teto herdado |
 | **HL histórico** (acumulado) | **78** | Soma de instalações com **dado cheio** + redução Maker (−1d6 em elegíveis, Upgrade Expertise 3). Inclui chrome de campo + Vault/pocket OPSEC (F19, soft-canon). **Não** é o “em aberto” de mesa. |
 | **Humanidade atual** | **63** / 70 | Pós-tratamento com **Dra. Elisa “Doc” Moreau** (recuperação substancial de Humanidade / estabilização; chips de controle atenuados). Residual **−7** = fragmentação de memória + entorpecimento — **ainda precisa** de acompanhamento (E011). |
 | **HL residual (efetivo)** | **~7** | Só o que “ainda pesa” para cyberpsycose / empurrões de mesa; **não** reabrir o ledger de 78. |
 
-**Reconciliação (cânon, sem retcon de EMP/chrome):** o número **78** registra o **pico/histórico** de perda (Arasaka + chrome pesado). A Doc **não tirou o chrome de combate**; restaurou o bastante para Ryan funcionar com **EMP 7** e Humanidade **63**. Novos implantes (017+) somam HL **novo** em cima do residual, não em cima de 78.
+**Reconciliação (cânon, sem retcon de EMP/chrome):** o número **78** registra o **pico/histórico** de perda (Arasaka + chrome pesado). A Doc **não tirou o chrome de combate**; restaurou o bastante para Ryan funcionar com **EMP 6** (base 7) e Humanidade **63**. Novos implantes (017+) somam HL **novo** em cima do residual, não em cima de 78.
 
 - **Cyberware atual** — o que está no corpo. Número e função: [05 §4](../sistema/regras_red/05_cyberware.md).
 
@@ -162,9 +164,9 @@ Ryan canta sem perceber, geralmente enquanto trabalha ou está distraído. As m�
 | Cyberarm (direito, ferramentas e pop-up) | Função: a ferramenta e a arma já estão no braço. Sem dado. |
 | Cyberaudio Suite | Função: filtra e situa o som. Sem dado. |
 | Kerenzikov | **+2** na Iniciativa e **+2** em teste de REF. Função: vê o movimento nascer e age antes. Não soma Perception nem Evasion. |
-| Grafted Muscle + Bone Lace | **+2 BODY** (compra 6 → **8** na jogada). HP 45, SW em 23 ou menos, Death Save BODY 8. Não soma outra vez em Athletics ou Brawling. |
+| Grafted Muscle + Bone Lace | **+2 BODY** (compra 6 → **8** na jogada). HP 45, SW com HP 22 ou menos (abaixo de 23), Death Save BODY 8. Não soma outra vez em Athletics ou Brawling. |
 | Reinforced Tendons | House. Sem double jump. Arranque curto, salto e mudança de direção. MOVE não muda. Sem dado. |
-| Subdermal Armor + Skinweave | SP do loadout (corpo **19** / cabeça **11**). Não somar de novo. |
+| Subdermal Armor + Skinweave | SP do loadout (corpo **15** / cabeça **13**). Camadas H-SP-01. |
 | Biomonitor | Função: lê o próprio estado. Sem dado. |
 | **Vault WIREGHOST** | Chip implantado; air-gap; L3–L4 (**F19**). Sem dado de skill. |
 | **Subdermal pocket** | Stick do Agent **Profissional** (F19). Sem dado de skill. |
@@ -235,7 +237,7 @@ Ryan canta sem perceber, geralmente enquanto trabalha ou está distraído. As m�
 - Invention 2: planta de item novo ou upgrade fora da lista.
 - Fabrication 4: constrói item de catálogo ou já inventado.
 - Field 1: reparo não-Maker + jury-rig.
-- **IP:** acerto **1.060** até a 028 (22 sessões na faixa 40 + 6 na faixa 30; o log não marcou IP por sessão). Gasto **940** (Maker 5 = 300, Cybertech 9 = 180, Weaponstech 8 = 300, Basic Tech 8 = 160). Sobram **120**.
+- **IP:** acerto **1.200** até a 033. Até a 028: **1.060** (22 sessões na faixa 40 + 6 na faixa 30; o log não marcou IP por sessão). IP 029–033: +140 (029: 20 · 030: 30 · 031: 20 · 032: 40 · 033: 30; faixas do livro, págs. PDF 411–412). Gasto **940** (Maker 5 = 300, Cybertech 9 = 180, Weaponstech 8 = 300, Basic Tech 8 = 160). Sobram **260**. Saldo de IP **canônico** (ajuste tardio). Weaponstech não foi cobrado como x2 por decisão do jogador. **Não recalcular.** (H-IP-01).
 - **Regras de mesa:** [07_roles.md](../sistema/regras_red/07_roles.md) · [08_techie.md](../sistema/regras_red/08_techie.md) · HL [05_cyberware.md](../sistema/regras_red/05_cyberware.md)
 
 ## Loadout tático
@@ -244,7 +246,7 @@ Ryan canta sem perceber, geralmente enquanto trabalha ou está distraído. As m�
 
 | Resumo | Detalhe |
 | ------ | ------- |
-| **Armadura** | Light Armorjack + Subdermal + Skinweave → Corpo **SP 19** / Cabeça **SP 11** |
+| **Armadura** | Light Armorjack + Subdermal + Skinweave → Corpo **SP 15** / Cabeça **SP 13** |
 | **Warden** | Drone **terrestre** scorpion (F03 — **não voa**); a mochila / proteção. Spec: [drone - warden.md](drone%20-%20warden.md) |
 | **Pill** | Mula besouro-bola, médio (F25). **Não é mochila.** Spec: [drone - pill.md](drone%20-%20pill.md) |
 | **Vespas** | Hornet, Vesper, Barbed (F12; recon / EW / distração). Spec: [drone - vespas.md](drone%20-%20vespas.md) |

@@ -60,17 +60,19 @@ Trata o mundo como placar (dardo, sinuca, academia, stand). Convoca disputa com 
 | LUCK     | 4     |
 | MOVE     | 6     |
 | BODY     | 8     |
-| EMP      | 6     |
+| EMP (base) | 6     |
 
 **HP Total:** 45  
-**Seriously Wounded:** 23  
+**Seriously Wounded:** 23 (SW com HP 22 ou menos)  
 **Death Save:** BODY 8  
-**EMP atual:** 3  
-**Humanidade base:** 60 · **HL:** 30 · **Humanidade atual:** 30
+**EMP atual:** 5  
+**Humanidade base:** 60 · **HL:** 30 (histórico) · **Humanidade atual:** 50
 
-`HP = 10 + 5 × floor((BODY + WILL) / 2)` → floor(14/2)=7 → 45.
+`HP = 10 + 5 × ⌈(BODY + WILL) / 2⌉` → ⌈(8 + 6) / 2⌉=7 → 45.
 
-EMP no limite = custo de chrome **visual**, não tema de cyberpsychosis.
+**Pontos de criação:** stats 62/65 · pts a distribuir: 3
+
+**Nota:** o conceito "EMP no limite" do background passa a ser narrativo/visual (o jogador pode reabaixar com novas instalações). Teto do livro: 60 − 2×5. O ledger de 30 fica como histórico.
 
 ---
 
@@ -121,11 +123,11 @@ Número e função: [05 §4](../sistema/regras_red/05_cyberware.md).
 | Kiroshi Optics | 7 | Função: targeting, zoom, glow vermelho. Sem dado em Perception. |
 | Biomonitor | 2 | Função: lê os próprios sinais. Sem dado. |
 
-**Total Humanity Loss:** 30 | **EMP atual:** 3 | **Humanidade:** 30
+**Total Humanity Loss:** 30 | **EMP atual:** 5 | **Humanidade:** 50
 
 **Visual / ofício (não somar HL de novo):** Pain Editor, Cyberaudio (dampening), Skinweave. Manutenção: Ryan no chrome, **Stitch** no orgânico (**≠** Doc Moreau). Ferramenta, não identidade.
 
-Pain Editor já instalado: enquanto ligado, cancela o **−2** de Seriously Wounded. Cyberaudio: abafa o som; sem dado. Skinweave sem SP nesta ficha: não soma por cima do Heavy Armorjack **SP 15**.
+Pain Editor já instalado: enquanto ligado, cancela o **−2** de Seriously Wounded. Cyberaudio: abafa o som; sem dado. Heavy Armorjack 13 + Skinweave (+2) = **SP 15** (H-SP-01).
 
 ---
 
@@ -134,7 +136,7 @@ Pain Editor já instalado: enquanto ligado, cancela o **−2** de Seriously Woun
 - Assault Rifle (coluna do placar; Shoulder Arms 8)
 - Heavy Pistol (backup)
 - Machado / faca de combate
-- Heavy Armorjack **SP 15**
+- Heavy Armorjack 13 + Skinweave (+2) = **SP 15** (H-SP-01)
 - Kit de infiltração (lockpicks, breaching), munição, granadas, medkit
 - Contatos residuais na Militech (cautela, **não** vendetta)
 

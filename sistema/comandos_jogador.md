@@ -56,7 +56,7 @@
 
 ### Quando sugerir (proativo)
 
-- ~40–50 mensagens relevantes no chat
+- Zona informativa de chat (ctrl ≥ 40; Controle de chat em [diretrizes_narrador.md](diretrizes_narrador.md)). O número não sugere Refresh.
 - Mudança de local ou região
 - Fim de combate / job
 - Jogador confuso sobre “onde estamos” ou “o que está pendente”
@@ -116,6 +116,8 @@
 | | - Exposição → `heat` |
 | | - Dinheiro / materiais / projetos pack → `economia` (macro) |
 | | - Item criado/consumido/scav/transferido **ou** capacidade nova de ator → `economia.md` § Atores / § Estoque / § Ryan mínimo |
+| | - **IP da sessão (só ativos: hoje Ryan e Valk):** escolher a faixa pela tabela do livro (págs. PDF 411–412) conforme o que foi jogado; propor N + motivo em 1 frase; atualizar o IP da ficha (acerto/gasto/saldo) **só após o sim**. |
+| | - **Δ caixa do Ryan:** ganho/gasto de eb → `economia.md` (topo); registrar o saldo após. |
 | | - Ryan produziu (oficina, scav, construção) → `logs/downtime_ryan.md` |
 | | - Ideia ou spec (não o trabalho feito) → `logs/projetos_ryan.md`. Não reescrever. Status ou fato novo |
 | | - NPCs → relacionamentos relevantes |
@@ -124,6 +126,7 @@
 | | - **Momento importante ou job:** três linhas no rascunho, antes do sim. (1) Nota: saída jogada, o que ficou fato, o que continua hipótese. Se o momento fechou, a nota seguinte já escrita, com uma direção e uma forma de resolver. O nó aponta para ela. Nota seguinte em branco bloqueia o sim, como uma linha `?`. (2) Pessoa que cumpriu o papel. Já existia: relacionamento, se houve delta. De fora do roster: o jogador diz se é recorrente (ficha mínima + mapa) ou só deste job (tabela do job). Dúvida é `?`. Pessoa nova nasce na nota, pelo checklist de `roteiro_pendencias.md`, não no meio da cena. (3) Lugar em que a cena fechou. Card já existe, ou promove para `set_lugares.md`. Sem card e sem “não promove”, não fecha. Cor não promove. |
 | | - **Cada linha** de `logs/notas_sessao.md` entra na tabela com um destino: **promove** (seção sugere o arquivo; dúvida não escolhe), **fica** (continua no rascunho), ou **não promove** (sai, com uma frase no resumo). Destino incerto = `?`. Não chutar. |
 | | - `registro_arquivos` se novo resumo ou arquivo |
+| 5b | **Gate de consistência (bloqueia o sim):** comparar data/hora in-game, local, sessão vigente e pendências (ex.: debrief) entre `context_pack_atual`, `board`, `dashboard_contexto`, `handoff_atual` e `arco_ativo`. Precedência: **pack > board > dashboard > arco_ativo**. Divergência não explicada **bloqueia o sim**: listar e corrigir antes. **Proibido** registrar "sem delta, salvo X": ou X é delta e entra na tabela, ou é "sem delta". Rodar `python3 scripts/verificar_consistencia.py --estado` e exigir **0 falhas**. |
 | 6 | **Mostrar ao jogador:** (1) resumo completo; (2) tabela Arquivo → mudança (incluir linhas “sem delta” se quiser transparência); (3) cada nota com promove / fica / não promove / `?`. |
 | 7 | **Parar.** Pedir confirmação explícita: aplicar arquivos? commit/push? Linha `?` precisa de resposta antes do sim (promove para onde, fica, ou não promove). |
 | 8 | **Só após confirmação:** escrever arquivos no workspace. |
@@ -346,7 +349,7 @@ SoT: [echo_exposicao.md](echo_exposicao.md). Atualizar `heat.md` + `reputacao.md
 | 3 | Responder em **formato curto** (abaixo). **Não** narrar cena ainda, salvo o jogador ter pedido “e continue” / enviado ação no mesmo turno. |
 | 4 | Se houver ação no mesmo turno: narrar **já no ramo da cena**. N1b (resultado primeiro) e N8 **só** no ramo rádio/ops/combate; N9 se for viagem limpa; **N13** em todo ramo (situar — sem gavetas na tela). |
 | 5 | Mesmo se a ação for um **script longo de SOP** (ex. gerado em chat meta): **não ecoar** — outcomes no ramo 1. Script de tenda ou Pack social não vira SOP. |
-| 6 | Se o thread estiver muito contaminado por eco (>~40 msgs RP): **sugerir** chat novo com `logs/handoff_atual.md`. |
+| 6 | Se o thread estiver muito contaminado por eco: **sugerir** chat novo com `logs/handoff_atual.md`. A contagem é zona informativa (Controle de chat); o número sozinho não sugere. |
 | 7 | Se o jogador colar `[Voz: ramo antes da frase. Ryan pode cortar. NPC não copia o corte.]` ou a trava antiga `[Voz: Ryan pode cortar. NPC não copia o corte. Pack = conversa.]`: aplicar **já** neste turno (ramo da cena). Não discutir personagem. |
 
 ### Formato de resposta obrigatório
@@ -381,6 +384,8 @@ SoT: [echo_exposicao.md](echo_exposicao.md). Atualizar `heat.md` + `reputacao.md
 | `[Imagem do lugar]` | Não | — (opcional; ver política) |
 | `[Estoque]` / `[Recursos]` / `[O que tem: …]` | Não | — |
 | `[Anotar]` / `[Anotar: …]` | Sim, só `logs/notas_sessao.md` | Específico grava a frase. Genérico mostra e espera o `grava`. Não distribui. |
+
+Letras F e G: reservadas (sem uso).
 
 ---
 

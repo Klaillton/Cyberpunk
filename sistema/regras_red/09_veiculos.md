@@ -90,7 +90,7 @@ Skills de outros meios (Water / Air) só se a cena e a ficha tiverem.
 | ---- | ------------- |
 | SDP | 95 |
 | SP | 20 |
-| Speed | ~110 km/h normal; Vanisher modos +speed / −Handling |
+| Speed | ~130 km/h normal (MOVE 16); Vanisher modos +speed / −Handling |
 | Config | 8x8, blindagem, run-flat |
 | Armas | HMG teto · GL lateral · **MIAC-5** oculto |
 | Equipe | **Valk** comanda; Ryan mantém/upgrades |

@@ -67,7 +67,7 @@ Valores oficiais: [ficha Ryan](../../fichas/techie%20-%20ryan_wireghost_voss.md)
 
 ## 3. Especializações / x2
 
-- Se a ficha marcar x2 em skill: aplicar regra core (custo/nível).  
+- Custo x2 vale conforme o livro, salvo nota expressa na ficha (ex.: Ryan, H-IP-01).  
 - Performance / Beatbox: RP e social, não combate.
 
 ---

@@ -10,6 +10,16 @@
 **Contexto:** Ryan modifica a moto dela após ela aparecer na oficina pedindo upgrades. O diálogo de entrada já foi esboçado.  
 **Filosofia:** A moto é para chegar e sair. O Mule continua sendo a plataforma pesada de missão.
 
+## Proposta de ficha mínima (aprovada, ainda não canônica)
+
+- Base **Roadbike**: SDP 35, 2 assentos, MOVE 20, 161 km/h (livro pág. PDF 191).
+- **Armored Chassis SP 13** (ablaciona; rank 5, pág. PDF 164).
+- Para-brisa Kaneda = **vidro blindado fino, cobertura 15 HP** (pág. PDF 164).
+- Hardpoints: **2 × Heavy Pistol 3d6** (ou 1 Onboard MG do livro).
+- **Sem Heavy Chassis** (não vale para moto).
+- **Sem penalidades** de REF/DEX/MOVE (H-ARM-01).
+- Sem armadura, ~2,5 acertos de rifle destroem; com Armored Chassis, ~5,9.
+
 ---
 
 ## Referência visual

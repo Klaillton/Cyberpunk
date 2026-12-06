@@ -105,7 +105,7 @@ Se o colado for SOP de ops: narrador aplica **N1b + N8**. Se for tenda ou Pack s
 
 ## Chat longo
 
-Se o estilo eco já dominou o thread (>~40 msgs de RP): **preferir chat novo** com prompt de `logs/handoff_atual.md`.  
+Se o estilo eco já dominou o thread: **preferir chat novo** com prompt de `logs/handoff_atual.md`. A contagem é zona informativa (Controle de chat em [diretrizes_narrador.md](diretrizes_narrador.md)); o número sozinho não manda trocar.  
 Neste chat: `[Motor de cena]` + próximo turno no **ramo da cena**.
 
 ## Estoque (sem matar tier-0)

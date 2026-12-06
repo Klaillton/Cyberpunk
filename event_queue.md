@@ -3,16 +3,18 @@
 **Última atualização:** ~05 de Agosto de 2026 (pós-030) · Arco L1: [board/arco_ativo.md](board/arco_ativo.md)  
 **Norte no boot:** bloco **NORTE** em [logs/context_pack_atual.md](logs/context_pack_atual.md). Esta fila = inventário L2 — não copiar no pack.
 
+**Nota:** E002 e E003 nunca foram usados.
+
 ## Eventos Ativos / Pendentes
 
 | ID   | Evento                                           | Status       | Prioridade | Prazo Estimado   | Notas                                                      |
 | ---- | ------------------------------------------------ | ------------ | ---------- | ---------------- | ---------------------------------------------------------- |
 | E001 | Investigação da Biotechnica                      | Em andamento | Média      | 2~6 semanas      | Ainda sem confirmação de que sabem quem foi                |
 | E004 | Interesse de Alex em Valk                        | Em andamento | Média      | Contínuo         | Off-screen em NC; reavaliar ao reencontro crew             |
-| E005 | Resposta de Kaz após o job contra BT             | Pendente     | Média      | Próximas semanas | Job 001 concluído; sem contato desde ~25/06; **Kaz off-screen** |
+| E005 | Resposta de Kaz após o job contra BT             | **Resolvido (032)** | — | — | Ryan encontrou Kaz na 032 (quarto; ver E015 e `sessao_resumo_032.md` L19 e L55). Fechado a pedido do jogador em 21/11/2026. |
 | E006 | Possível retaliação ou abordagem da Biotechnica  | Potencial    | Alta       | Médio prazo      | Ainda não ativado                                          |
 | E007 | Implementação **Badlands Node** (Água + Biodigestor) | Em andamento | Alta | Curto prazo | Biodigestor + filtragem em progresso com autonomia         |
-| E008 | Vigilância pós-operação **Torre Raffen** | Em andamento | Média | Dias restantes | Residual + célula **Cutter**; **027:** corte Pack feito (recon, sem tiro). Intel 04/08: 7 quentes no leito (5 recosto + 2 montante); lona jusante = fogueira morta; conta 10–12 de 024 não fechou no aberto. Debrief Pack **ainda pendente**. |
+| E008 | Vigilância pós-operação **Torre Raffen** | Em andamento | Média | Dias restantes | Residual + célula **Cutter**; **027:** corte Pack feito (recon, sem tiro). Intel 04/08: 7 quentes no leito (5 recosto + 2 montante); lona jusante = fogueira morta; conta 10–12 de 024 não fechou no aberto. Debrief Pack **feito** na 033 (sem raid; base fora). Célula continua onde a recon deixou. |
 | E011 | Visita à **Doc Moreau** (Elisa) | Pendente | Média | Médio prazo | Ryan prometeu; Valk quer ir junto — **não** é Stitch; item de **E015** |
 | **E012** | Montagem protótipo casas + escala / revelação ao pack | Em andamento | Alta | Médio prazo | Externo OK; interno em modelagem; revelação pack geral parcial |
 | **E014** | **Resposta de Reyes** sobre protótipo casas modulares | **Resolvido (implícito)** | — | — | Revelação **pública** ao pack geral ainda em E012 |

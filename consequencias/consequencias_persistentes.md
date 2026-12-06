@@ -1,6 +1,8 @@
 # Consequências Persistentes
 
-**Última atualização:** 04 de Agosto de 2026 (sessão 028)
+**Verificado até:** sessão 033 · **Alterado em:** 05 de Dezembro de 2026
+
+**Última atualização:** 06 de Agosto de 2026 (sessão 033)
 
 ---
 
@@ -373,3 +375,19 @@ Volta ao Pack de manhã. Sono até ~almoço. Banho = espaço próprio da tenda (
 E015 resolvido: Kaz “The Broker” Takahashi chamou. Token de um uso = a pergunta na mão dele. Canal reserva (VPN + servidor de Ryan) configurado para os três Agents; mensagens ficam no servidor até conexão; sem tráfego direto. Sparrow levou ao motel. Kaz no quarto. Sem a clínica.
 
 **032, estado derivado:** a crew escrita já está contactada e à espera em NC. A safehouse está off-screen; Ryan não entrou. Não narrar no Pack. Kaz escondido alcança Ryan pelo canal reserva (mensagem no servidor, sem tráfego direto). Escondido não o põe no Pack. Steel sem contato, fora do canal, sem custo. Chip: payload em wipe; casca em branco no Warden.
+
+## 05 de Agosto de 2026 - Forja e estrada (sessão 029)
+
+Sem consequência persistente. E015 em trânsito, cidade à vista, ainda não era o ponto. Debrief Reyes ainda pendente (fecha na 033). Pack sem delta público além do aviso ao Rusty. A manhã na forja (flange, válvula, embreagem do torno) não promove.
+
+## 05 de Agosto de 2026 - Hop em Night City (sessão 030)
+
+Sem consequência persistente. Hop em andamento: primeiro pacote lido, segundo contato sem entrega. Debrief Reyes ainda pendente.
+
+## 05 de Agosto de 2026 - Hop fecha (sessão 031)
+
+Sem consequência persistente. Hop fecha sem contato. O stick aponta Kaz e o canal antigo fica mudo. Debrief Reyes ainda pendente.
+
+## 06 de Agosto de 2026 - Chegada, forja, destilaria e debrief (sessão 033)
+
+Debrief Reyes fechado no pátio: 8 hostis e tenda vazia no canyon reportados; vigilância de longe se precisar; sem raid; base militar fora. Forja: torno com avanço cedendo resolvido (inserto na rosca, acionamento alinhado), com Tio e dois alunos. Destilaria prática: linhas vapor/líquido separadas, alívio de peso (apito) e disco de ruptura; mecânica testada à mão; barril parado até o primeiro aquecimento sob Elias. Sem delta de heat, reputação ou caixa.

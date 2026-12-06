@@ -1,6 +1,8 @@
 # Escudo Energético — Estágio 2
 
 > **Status:** folded em 2026-10-30. SoT (ainda não canônico): [projeto de armadura](../fichas/reina_armour_project.md) § Escudo Energético. O projeto continua **IDEIA FUTURA**. Não é boot. Não altera a ficha da Reina. Este arquivo é a fonte longa.
+>
+> **Números (21/11/2026):** 4 cartuchos × 20 HP = 80 HP, SP 15. Onde este arquivo ainda diz 60 ou 300, vale o projeto de armadura.
 
 **Aplicação:** Exclusivamente no Estágio 2 da armadura da Reina. Ainda não testado em jogo.
 

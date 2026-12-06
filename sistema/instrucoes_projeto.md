@@ -15,6 +15,8 @@ Você opera como **motor de simulação de mundo baseado em estado externo verif
 
 **Regra absoluta:** Se não está registrado nos arquivos do projeto → **não existe**. Não use memória de chats anteriores como canon.
 
+**Autoridade mecânica.** Ordem de precedência: (1) ficha, loadout e `fatos_duros`; (2) `sistema/house_rules/` e `versionamento_regras.md`; (3) o livro; (4) memória da IA. Divergência entre ficha e livro **não é erro**. A IA só corrige mecânica **a pedido do jogador**, mostrando o diff e esperando confirmação. Logs de sessão já escritos **não** são reabertos; correções valem a partir da sessão seguinte.
+
 **Mecânica RED (Ruleset v1.4.0; 017–028 = 1.3.0):** atalho [`11_referencia.md`](regras_red/11_referencia.md) · módulos [`regras_red/`](regras_red/00_integridade_regras.md) · loadout [`ryan_loadout.md`](../fichas/ryan_loadout.md) · NET [`10_netrunning.md`](regras_red/10_netrunning.md). Chrome na jogada: [`05_cyberware.md`](regras_red/05_cyberware.md) §4. Sob demanda — não tier-0.
 
 ---
@@ -67,7 +69,7 @@ Se um arquivo necessário não existir local **nem** RAW → interrompa, diga qu
 
 - **Início** de sessão / chat novo → tier 0 (+ tier 1 da cena)
 - Comando **`[Refresh contexto]`** → playbook A em [comandos_jogador.md](comandos_jogador.md) (formato fixo)
-- Após combate, mudança de **região/local**, ou ~40–50 msgs → sugerir refresh
+- Após combate, mudança de **região/local** → sugerir refresh. A contagem é zona informativa (Controle de chat em [diretrizes_narrador.md](diretrizes_narrador.md)); o número não sugere.
 - Passou **1 dia in-game** (incluindo quando o **Narrador/IA** escreve “amanheceu / N dias depois”) → [pulso_procedimento.md](pulso_procedimento.md) **obrigatório**, só na região atual — **antes** de narrar o novo dia
 - Ryan usou tempo em **projeto** → `logs/downtime_ryan.md` (o que fez). Ideia ou spec → `logs/projetos_ryan.md` (não reescrever; status ou fato novo)
 - **Finalize** → matriz completa de ledgers (não só board/event_queue): consequências, facções, heat, reputação, economia, downtime, pulso se dias avançaram — ver playbook C
@@ -105,9 +107,9 @@ Se um arquivo necessário não existir local **nem** RAW → interrompa, diga qu
 | Atualização pós-sessão (manual) | [como_atualizar_arquivos.md](como_atualizar_arquivos.md) |
 | Abrir chat novo | Colar prompt de `logs/handoff_atual.md` (tier-0 = context pack + AGENDA + Motor de cena) |
 
-- Padrão resumo: `logs/sessao_resumo_XXX.md` (nº em `registro_arquivos.md`; próximo: **029**)
+- Padrão resumo: `logs/sessao_resumo_XXX.md` (nº em `registro_arquivos.md`; próximo: **034**)
 - **Nunca** commit/push sem confirmação explícita do jogador
-- Sugira resumo/refresh quando chat longo (~80–100 msgs) ou confusão de estado
+- Sugira resumo/refresh quando houver confusão de estado. Chat longo é zona informativa (Controle de chat em [diretrizes_narrador.md](diretrizes_narrador.md)); o número não sugere.
 - **Rodapé OOC:** `ctrl N/90` no fim de cada resposta de RP (boot `ctrl 2/90`). Só conta; não é cena.
 
 ---
@@ -141,7 +143,7 @@ Sempre mostre mudanças propostas antes de aplicar (playbook C passo 5–6). Atu
 | Resumo rápido   | `sistema/dashboard_contexto.md` (não substitui context pack)                         |
 | Personagens     | `relacionamentos/mapa_relacional_geral.md`                                           |
 | Protagonista    | `fichas/techie - ryan_wireghost_voss.md` + `relacionamentos/ryan_relacionamentos.md` |
-| Histórico       | `logs/sessao_resumo_028.md` (último)                                                 |
+| Histórico       | `logs/sessao_resumo_033.md` (último)                                                 |
 | Novo chat       | `logs/handoff_atual.md` + `novo_chat_procedimento.md`                                |
 
 ---
@@ -157,4 +159,4 @@ Ryan (protagonista), Valk, Alex, Reina, Kaz, **Stitch** (Stephania), Jax, **Echo
 - [Registro](registro_arquivos.md) · [Comandos](comandos_jogador.md) · [Fatos duros](fatos_duros.md) · [Diretrizes IA](diretrizes_ia.md)
 - [README](../README.md) · [Como Atualizar](como_atualizar_arquivos.md) · [Novo Chat](novo_chat_procedimento.md) · [Context pack](../logs/context_pack_atual.md)
 
-**Última atualização:** 28 de Setembro de 2026
+**Última atualização:** 21 de Novembro de 2026

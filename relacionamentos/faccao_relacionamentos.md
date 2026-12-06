@@ -1,5 +1,7 @@
 # Relacionamentos entre Facções
 
+**Verificado até:** sessão 033 · **Alterado em:** 03 de Agosto de 2026
+
 **Campanha:** Cyberpunk RED  
 **Última atualização:** 03 de Agosto de 2026 (pós-026 · hop NC)
 

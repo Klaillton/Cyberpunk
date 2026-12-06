@@ -238,6 +238,8 @@ ctrl 12/90
 
 Denominador **90** = teto prático deste modelo neste jogo. O jogador decide quando finalizar. O narrador **não** sugere troca, Finalizar ou anti-eco *por causa do número*.
 
+**Controle de chat.** O jogador decide quando trocar de chat (para evitar alucinação em chats longos). A IA mostra `ctrl N/90` no rodapé, fora da narração, sem interromper a cena e **sem sugerir** troca por causa do número. Unidade: `ctrl` conta mensagens (usuário + IA); cada resposta soma +2. Zonas **informativas**: **ctrl ≥ 40** (considerar `[Refresh]`) e **ctrl ≥ 80** (considerar `[Finalizar]` e chat novo). A IA pode exibir o nome da zona (ex.: `ctrl 44/90 · zona Refresh`), nunca uma recomendação dentro da narração.
+
 ### 7.1.0 Como o jogador escreve ação (OPERAÇÃO) — anti-loop meta/RP
 
 Ações longas em 1ª pessoa (SOP de 5–8 passos, sobretudo geradas em chat meta) **alimentam** o eco: o narrador reescreve o manual.

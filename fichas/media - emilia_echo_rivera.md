@@ -80,15 +80,19 @@ Enquanto a crew está no Pack ela segue em Night City: Void List, fonte, a cole�
 | LUCK     | 4     |
 | MOVE     | 6     |
 | BODY     | 5     |
-| EMP      | 9     |
+| EMP (base) | 9     |
 
-**HP Total:** 35  
-**Seriously Wounded:** 18  
+**HP Total:** 40  
+**Seriously Wounded:** 20 (SW com HP 19 ou menos)  
 **Death Save:** BODY 5  
-**EMP atual:** 6  
-**Humanidade base:** 90 · **HL:** 30 · **Humanidade atual:** 60
+**EMP atual:** 8  
+**Humanidade base:** 90 · **HL:** 30 (histórico) · **Humanidade atual:** 80
 
-`HP = 10 + 5 × floor((BODY + WILL) / 2)` → floor(11/2)=5 → 35.
+`HP = 10 + 5 × ⌈(BODY + WILL) / 2⌉` → ⌈11/2⌉=6 → 40.
+
+**Pontos de criação:** stats 62/65 · pts a distribuir: 3
+
+Teto do livro: 90 − 2×5; a terapia anterior recuperou o HL. O ledger de 30 fica como histórico.
 
 ---
 
@@ -144,7 +148,7 @@ Número e função: [05 §4](../sistema/regras_red/05_cyberware.md).
 | Neural Link | 7 | Função: comms e edição. Sem dado. |
 | Interface Plugs | 7 | Função: o jack do ofício. Sem dado. |
 
-**Total Humanity Loss:** 30 | **EMP atual:** 6 | **Humanidade:** 60
+**Total Humanity Loss:** 30 (histórico) | **EMP atual:** 8 | **Humanidade:** 80
 
 **Marca (visual, fashionware leve — não somar HL de novo):** Light Tattoo neon, Voice Modulator (entrevistas / não ser Emilia), Subdermal Pocket (o caderno virou carne). **Skinweave:** SP 7 se a mesa precisar de armadura implantada.
 

@@ -31,7 +31,7 @@
 - HL / chrome instalado: [delta ou **sem delta**]
 - NET (se run): [alarme / Heat / dano netrunner ou **sem delta**]
 - Luck gasta: [n ou **sem delta**]
-- Eddies: [delta ou **sem delta** · `economia.md`]
+- Eddies (caixa do Ryan): [±N eb · motivo | **sem delta**] — em mãos após: [X eb] · `economia.md`
 - Decisões provisórias → house rule?: [não / listar]
 - Ref: [11_referencia](../sistema/regras_red/11_referencia.md) · [auditoria combates](../plans/auditoria_combates_canonicos.md) (histórico only)
 
@@ -40,6 +40,11 @@
 - Reputação: [delta ou **sem delta**]
 - Heat: [delta ou **sem delta**]
 - Economia (macro): [delta ou **sem delta**]
+
+### IP da sessão (personagens ativos)
+
+- Ryan: [N IP · faixa do livro · motivo em 1 frase] — saldo após: [X]
+- Valk: [N IP · faixa do livro · motivo em 1 frase] — saldo após: [X]
 
 ### Estoque / produção
 

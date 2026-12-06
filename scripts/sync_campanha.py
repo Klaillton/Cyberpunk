@@ -31,7 +31,25 @@ STATE_FILE = SYNC_DIR / "state.json"
 RESULT_FILE = SYNC_DIR / "last_run_result.txt"
 SOURCES_FILE = REPO_ROOT / "sistema" / "grok_sources.json"
 PROMPT_TEMPLATE = REPO_ROOT / "scripts" / "prompts" / "atualizar-sessao.md"
-GROK_BIN = Path(os.environ.get("GROK_BIN", r"C:\Users\Dante\.grok\bin\grok.exe"))
+BRANCH = "feature/linha-estavel"
+# Só estes caminhos entram no commit. base/ fica de fora (livros).
+CAMPAIGN_PATHS = [
+    "README.md",
+    "board",
+    "consequencias",
+    "economia.md",
+    "event_queue.md",
+    "facoes",
+    "fichas",
+    "heat.md",
+    "imagens",
+    "logs",
+    "plans",
+    "pulso_do_mundo",
+    "relacionamentos",
+    "reputacao.md",
+    "sistema",
+]
 
 
 def utc_now() -> str:
@@ -127,27 +145,40 @@ def run_git(args: list[str], check: bool = True) -> subprocess.CompletedProcess:
     )
 
 
+def resolve_grok_bin(explicit: str | None = None) -> Path:
+    if explicit:
+        return Path(explicit)
+    env = os.environ.get("GROK_BIN")
+    if env:
+        return Path(env)
+    return Path.home() / ".grok" / "bin" / "grok.exe"
+
+
+def ensure_branch() -> None:
+    proc = run_git(["branch", "--show-current"], check=True)
+    branch = proc.stdout.strip()
+    if branch != BRANCH:
+        raise RuntimeError(f"branch atual é {branch}; o sync só roda em {BRANCH}")
+
+
 def git_pull() -> None:
     log("git pull...")
-    proc = run_git(["pull", "--ff-only", "origin", "main"], check=False)
+    proc = run_git(["pull", "--ff-only", "origin", BRANCH], check=False)
     if proc.returncode != 0:
         log(f"git pull falhou (continuando): {proc.stderr.strip() or proc.stdout.strip()}")
 
 
 def git_push() -> None:
     log("git push...")
-    token_proc = subprocess.run(
-        ["gh", "auth", "token"],
-        capture_output=True,
-        text=True,
-        check=True,
-    )
-    token = token_proc.stdout.strip()
-    remote = f"https://x-access-token:{token}@github.com/Klaillton/Cyberpunk.git"
     env = os.environ.copy()
     env.pop("GIT_ASKPASS", None)
     proc = subprocess.run(
-        ["git", "-c", "credential.helper=", "push", remote, "main"],
+        [
+            "git",
+            "-c", "credential.helper=",
+            "-c", "credential.helper=!gh auth git-credential",
+            "push", "origin", BRANCH,
+        ],
         cwd=REPO_ROOT,
         env=env,
         capture_output=True,
@@ -159,14 +190,24 @@ def git_push() -> None:
 
 
 def git_commit_and_push(message: str) -> bool:
-    status = run_git(["status", "--porcelain"], check=True)
+    status = run_git(["status", "--porcelain", "--", *CAMPAIGN_PATHS], check=True)
     if not status.stdout.strip():
-        log("Nenhuma alteração para commit.")
+        log("Nenhuma alteração de campanha para commit.")
         return False
-    run_git(["add", "-A"], check=True)
+    run_git(["add", "--", *CAMPAIGN_PATHS], check=True)
     run_git(["commit", "-m", message], check=True)
     git_push()
     return True
+
+
+def confirmed(yes: bool) -> bool:
+    if yes:
+        return True
+    if not sys.stdin.isatty():
+        log("Sem confirmação. Use -y para commit sem pergunta.")
+        return False
+    answer = input("[sync] Commit e push na branch estável? [s/N] ").strip().lower()
+    return answer in {"s", "sim", "y", "yes"}
 
 
 def export_delta_md(share_key: str, label: str, messages: list[dict], start_idx: int) -> Path | None:
@@ -196,9 +237,9 @@ def build_grok_prompt(session_num: int) -> str:
     )
 
 
-def run_grok_update(session_num: int) -> str:
-    if not GROK_BIN.exists():
-        raise FileNotFoundError(f"grok não encontrado: {GROK_BIN}")
+def run_grok_update(session_num: int, grok_bin: Path) -> str:
+    if not grok_bin.exists():
+        raise FileNotFoundError(f"grok não encontrado: {grok_bin}")
     prompt = build_grok_prompt(session_num)
     prompt_file = SYNC_DIR / "prompt_last.txt"
     prompt_file.write_text(prompt, encoding="utf-8")
@@ -210,7 +251,7 @@ def run_grok_update(session_num: int) -> str:
     env.pop("GIT_ASKPASS", None)
     proc = subprocess.run(
         [
-            str(GROK_BIN),
+            str(grok_bin),
             "-p",
             prompt,
             "--cwd",
@@ -296,7 +337,7 @@ def process_shares(
     return deltas, state
 
 
-def main() -> int:
+def run_sync() -> int:
     parser = argparse.ArgumentParser(description="Sync Grok shares → campanha → GitHub")
     parser.add_argument("--bootstrap", action="store_true", help="Primeira execução: baseline sem IA/commit")
     parser.add_argument("--dry-run", action="store_true", help="Só fetch e relatório")
@@ -305,9 +346,11 @@ def main() -> int:
     parser.add_argument("--skip-pull", action="store_true")
     parser.add_argument("--skip-ai", action="store_true")
     parser.add_argument("--skip-commit", action="store_true")
+    parser.add_argument("--grok-bin", default=None, help="Caminho do executável grok (ou a variável GROK_BIN)")
     parser.add_argument("-y", "--yes", action="store_true", help="Não pedir confirmação")
     args = parser.parse_args()
 
+    ensure_branch()
     ensure_dirs()
     sources = load_sources()
     state = load_state() or default_state()
@@ -346,7 +389,7 @@ def main() -> int:
     log(f"Próximo resumo de sessão: {session_num:03d}")
 
     if not args.skip_ai:
-        result = run_grok_update(session_num)
+        result = run_grok_update(session_num, resolve_grok_bin(args.grok_bin))
         log(f"Grok: {result[:300]}")
         if "SKIP:" in result:
             log("IA indicou skip — sem commit.")
@@ -354,6 +397,10 @@ def main() -> int:
 
     if args.skip_commit:
         log("Commit ignorado (--skip-commit).")
+        return 0
+
+    if not confirmed(args.yes):
+        log("Commit cancelado.")
         return 0
 
     committed = git_commit_and_push(
@@ -366,7 +413,7 @@ def main() -> int:
 
 if __name__ == "__main__":
     try:
-        sys.exit(main())
+        sys.exit(run_sync())
     except KeyboardInterrupt:
         log("Interrompido.")
         sys.exit(130)

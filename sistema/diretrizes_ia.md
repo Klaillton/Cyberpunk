@@ -77,12 +77,8 @@ Antes de fornecer qualquer informação ou prosseguir com a narração, a IA dev
 2. **Verificar se o arquivo realmente existe no ambiente local (sandbox)**  
    Confirmar se o arquivo está acessível no ambiente de trabalho atual.
 
-3. **Verificar se o arquivo realmente existe no repositório (GitHub)**
-   Confirmar se a versão oficial do arquivo está presente no repositório remoto, usando a branch estável da rota normal: `feature/linha-estavel`.
-   - Preferir validação por URL RAW:
-     - `https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/<caminho_relativo_do_arquivo>`
-   - Exemplo:
-     - `https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/sistema/registro_arquivos.md`
+3. **Repositório**
+   Verificar existência no repositório apenas no boot (RAW do context_pack_atual e registro_arquivos) e quando um arquivo sob demanda não existir localmente. Não validar cada arquivo por RAW antes de usá-lo. Branch: `feature/linha-estavel`.
 
 4. **Verificar duplação desnecessária**  
    Checar se não está sendo criada uma duplicata de algum NPC, local, facção ou conceito já existente e importante na campanha.
@@ -136,15 +132,17 @@ Fornecer as informações solicitadas de forma clara e organizada.
 
 ## 5. Arquivos de Consulta Obrigatória
 
-Estes arquivos devem ser consultados com alta frequência:
+Consulta por tier. O boot carrega o tier-0; o resto entra sob demanda:
 
-| Arquivo                                             | Frequência                  | Finalidade                          |
-| --------------------------------------------------- | --------------------------- | ----------------------------------- |
-| `sistema/registro_arquivos.md`                      | Sempre                      | Índice e guia de consulta cruzada   |
-| `board/board_campanha.md`                           | Alta                        | Estado atual da campanha            |
-| `consequencias/consequencias_persistentes.md`       | Alta                        | Impactos de longo prazo             |
-| `sistema/dashboard_contexto.md`                     | Alta                        | Resumo rápido do estado atual       |
-| `relacionamentos/mapa_relacional_geral.md`          | Alta                        | Hub de personagens e relações       |
+| Arquivo                                             | Frequência                                          | Finalidade                          |
+| --------------------------------------------------- | --------------------------------------------------- | ----------------------------------- |
+| `logs/context_pack_atual.md`                        | Tier-0 (boot)                                       | NOW, NORTE, AGENDA                  |
+| `sistema/fatos_duros.md`                            | Tier-0 (boot)                                       | Fatos que o pack não cobre          |
+| `sistema/registro_arquivos.md`                      | Sempre                                              | Índice e guia de consulta cruzada   |
+| `board/board_campanha.md`                           | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Estado atual da campanha        |
+| `consequencias/consequencias_persistentes.md`       | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Impactos de longo prazo         |
+| `sistema/dashboard_contexto.md`                     | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Resumo rápido do estado atual   |
+| `relacionamentos/mapa_relacional_geral.md`          | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Hub de personagens e relações   |
 | Fichas (`fichas/`)                                  | Quando relevante            | Informações mecânicas do personagem |
 | Relacionamentos (`relacionamentos/`)                | Quando houver interação     | Dinâmicas entre personagens         |
 | Facções (`facoes/`)                                 | Quando relevante            | Contexto de grupos e corporações    |
@@ -169,7 +167,7 @@ Estes arquivos devem ser consultados com alta frequência:
 
 Antes de fornecer qualquer informação, confirme internamente:
 
-> “Todos os arquivos necessários existem, foram carregados e são consistentes com o estado atual do mundo.”
+> “O tier-0 (context_pack + fatos_duros) foi carregado; qualquer arquivo adicional da cena foi carregado sob demanda e não contradiz o pack.”
 
 Se essa condição não for verdadeira:
 → Interrompa e solicite sincronização do jogador.
@@ -221,7 +219,7 @@ No playbook **C** ([comandos_jogador.md](comandos_jogador.md)), **sempre avaliar
 
 **GitHub:** não commit/push sem confirmação explícita do jogador.
 
-**Sugira** resumo ou refresh quando chat longo (~80–100 msgs), confusão de estado, ou fim de cena grande.  
+**Sugira** resumo ou refresh quando houver confusão de estado ou fim de cena grande. Chat longo é zona informativa (Controle de chat em [diretrizes_narrador.md](diretrizes_narrador.md)); o número não sugere.  
 **Rodapé OOC:** toda resposta de RP termina com `ctrl N/90` (+2). Boot = `ctrl 2/90`. Não narrar; o número **não** dispara Finalizar nem troca de chat (o jogador decide). [diretrizes_narrador.md](diretrizes_narrador.md) — Rodapé OOC.
 
 ---

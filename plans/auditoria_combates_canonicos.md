@@ -164,6 +164,7 @@ HISTÓRICO: Scavs limpas, containers, sem contato hostil — intacto.
 OBSERVAÇÃO: HL 78 + EMP 7 é inconsistência leve de ficha; Fase 5 não retcona.
 Opcional: sessão de “auditoria de ficha” com o jogador (EMP efetivo / Humanity atual).
 HISTÓRICO: chrome e HL total permanecem como na ficha.
+NOTA 21/11/2026 (H-SP-01): a regra vigente é corpo 15 / cabeça 13. A linha "SP 19 corpo" desta tabela é o registro histórico da auditoria. Não reescrever.
 ```
 
 ---

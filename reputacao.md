@@ -1,5 +1,7 @@
 # Sistema de Reputação
 
+**Verificado até:** sessão 033 · **Alterado em:** 02 de Agosto de 2026
+
 **Última atualização:** 02 de Agosto de 2026 (pós-024; caça protegida / Cutter)
 
 **Vazamentos da Echo** (reputação anti-corp / rua vs Heat): [sistema/echo_exposicao.md](sistema/echo_exposicao.md).  

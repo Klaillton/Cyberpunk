@@ -1,6 +1,8 @@
 # Economia Persistente
 
-**Última atualização:** 2026-08-05 in-game / 2026-10-14 real (pós-029 · sem delta cash)
+**Verificado até:** sessão 033 · **Alterado em:** 21 de Novembro de 2026
+
+**Última atualização:** 2026-08-06 in-game / 2026-11-21 real (caixa fechado)
 
 > **Dinheiro / macro** = seções abaixo.  
 > **Micro-recursos** = [Atores · Estoque · Ryan mínimo](#atores-produtores--consumidores).  
@@ -11,9 +13,9 @@
 
 | Item | Valor / Status | Observações |
 | ---- | -------------- | ----------- |
-| **Eddies (eb) em mãos** | **~1.200–3.700 eb** *(estimado após débito)* | Débito de **300 eb** (ad anônimo, 3 dias × 100) aplicado em 30/07 (sessão 021). Valor base ainda estimado. |
+| **Eddies (eb) em mãos** | **2.200 eb** | Reserva de **despesas mensais pessoais** do Ryan: base **2.500 eb** (fechada pelo jogador em 21/11/2026) − **300 eb** do ad anônimo (3 dias × 100), já gasto. No Pack ele paga com **trabalho**, não com dinheiro; a riqueza real dele é **recurso para alocar em projeto** (material em off do jogador, a incorporar; ver `fichas/notas_narrador/ryan_valor_pack.md`). |
 | Dívidas | Nenhuma registrada | — |
-| Contratos pendentes | **Ad anônimo (E015)** — 100 ed/dia | 1º pacote 30/07; 2º+3º salto 02/08; caixa 03/08; token gasto 05/08 (032). **1º débito (300 eb) pago**. Sem delta cash 026–032. |
+| Contratos pendentes | Ad anônimo (E015): **encerrado** após ~3 dias (300 eb pagos). Sem débito recorrente. | 1º pacote 30/07; 2º+3º salto 02/08; caixa 03/08; token gasto 05/08 (032). |
 | Custos operacionais | Baixos no Pack | Hospedagem × trabalho técnico |
 | Lifestyle atual | Pack (subsistência + oficina) | Em NC: ver [Lifestyle](#lifestyle-atalho-red) |
 

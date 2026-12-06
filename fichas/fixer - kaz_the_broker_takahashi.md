@@ -68,17 +68,19 @@ INT 8 = o grafo na cabeça (quem, o quê, quando). EMP 7 = atenção a gente; o 
 | LUCK     | 6     |
 | MOVE     | 5     |
 | BODY     | 5     |
-| EMP      | 7     |
+| EMP (base) | 7     |
 
-**HP Total:** 35  
-**Seriously Wounded:** 18  
+**HP Total:** 40  
+**Seriously Wounded:** 20 (SW com HP 19 ou menos)  
 **Death Save:** BODY 5  
-**EMP atual:** 4  
-**Humanidade base:** 70 · **HL:** 30 · **Humanidade atual:** 40
+**EMP atual:** 6  
+**Humanidade base:** 70 · **HL:** 30 (histórico) · **Humanidade atual:** 60
 
-`HP = 10 + 5 × floor((BODY + WILL) / 2)` → floor(11/2)=5 → 35.
+`HP = 10 + 5 × ⌈(BODY + WILL) / 2⌉` → ⌈11/2⌉=6 → 40.
 
-EMP atual 4 = o sorriso que não chega aos olhos. Não é tema de cyberpsychosis.
+**Pontos de criação:** stats 62/65 · pts a distribuir: 3
+
+EMP atual 6 = o sorriso que não chega aos olhos. Não é tema de cyberpsychosis. Teto do livro: 70 − 2×5; a terapia anterior recuperou o HL. O ledger de 30 fica como histórico.
 
 ---
 
@@ -172,7 +174,7 @@ Número e função: [05 §4](../sistema/regras_red/05_cyberware.md).
 | Cyberaudio Suite | 7 | Função: scrambler. Na negociação, ouve o estresse na voz. Sem dado. |
 | Biomonitor | 2 | Função: lê os próprios sinais. Sem dado. |
 
-**Total Humanity Loss:** 30 | **EMP atual:** 4 | **Humanidade:** 40
+**Total Humanity Loss:** 30 (histórico) | **EMP atual:** 6 | **Humanidade:** 60
 
 **Visual / ofício (não somar HL de novo):** tatuagem da mão (Light Tattoo); Subdermal Pocket (credchips, data). Terno com reforço sutil ≠ skinweave até a mesa pedir SP.
 
