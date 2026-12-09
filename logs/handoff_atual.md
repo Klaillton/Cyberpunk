@@ -1,16 +1,16 @@
 # Handoff atual — Continuidade para novo chat
-**Gerado após:** sessão **033**  
-**Próxima sessão:** **034** → `logs/sessao_resumo_034.md`  
-**Data in-game ao fechar:** ~06 de Agosto de 2026 · tarde · tenda Pack  
+**Gerado após:** sessão **034**  
+**Próxima sessão:** **035** → `logs/sessao_resumo_035.md`  
+**Data in-game ao fechar:** ~10 de Agosto de 2026 · noite · tenda Pack  
 **Branch canônica:** `feature/linha-estavel`  
-**Última atualização deste handoff:** 17 de Novembro de 2026
+**Última atualização deste handoff:** 09 de Dezembro de 2026
 
 > **Primeiro arquivo a ler:** `logs/context_pack_atual.md`  
 > **Obrigatório no boot:** `sistema/fatos_duros.md`  
 > **Boca:** ramo antes da frase — bloco abaixo e no context pack  
 > **Canon:** repo/RAW > handoff > memória de chat
 
-**Não continuar o chat da 033.** Chat novo = 034.
+**Não continuar o chat da 034.** Chat novo = 035.
 
 ---
 
@@ -20,11 +20,11 @@
 2. `sistema/fatos_duros.md` (obrigatório)
 3. `sistema/vozes.md` (referência de boca; não é estado)
 4. Este handoff
-5. `logs/sessao_resumo_033.md`
+5. `logs/sessao_resumo_034.md`
 
 **Confirmação (1 linha):**
 ```
-Boot OK · ~06/08/2026 tarde · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · destilaria pronta · canal reserva · próximo resumo: 034 · Ruleset 1.4.0
+Boot OK · ~10/08/2026 noite · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · olaria concluída · destilaria pronta · canal reserva · próximo resumo: 035 · Ruleset 1.4.0
 ```
 
 ---
@@ -33,7 +33,7 @@ Boot OK · ~06/08/2026 tarde · tenda Pack · Valk = residual · boca ramo 3 (a 
 
 | Campo | Valor |
 | ----- | ----- |
-| Data | **~06/08/2026**, tarde |
+| Data | **~10/08/2026**, noite |
 | Local | Tenda Pack. Residual alto. |
 | Chip E015 | Token gasto. Casca em branco no Warden. Sem token. |
 | Cutter | Corte 04/08 **feito**. Debrief **feito**. Vigilância se precisar. Sem raid. |
@@ -45,11 +45,12 @@ Boot OK · ~06/08/2026 tarde · tenda Pack · Valk = residual · boca ramo 3 (a 
 | Steel | Sem contato. Sem custo escrito |
 | Base militar | **Não entra agora** |
 | Destilaria | Alívio de peso + disco prontos. Primeiro ciclo sob Elias. |
+| Olaria | Cinco câmaras concluídas na oficina (serpentina residual). Técnica de peças com o Pack. |
 | Ruleset | **v1.4.0** |
 
-### Cena de abertura (034)
+### Cena de abertura (035)
 
-Tenda, tarde. Porta fechada: `tenda`, só Ryan e Valk. Residual íntimo alto. Debrief feito. Destilaria pronta. Não reabrir jantar 023 / SOP Condor / caixa 101 / canyon / base.
+Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Residual íntimo alto. Debrief feito. Olaria concluída. Destilaria pronta. Não reabrir jantar 023 / SOP Condor / caixa 101 / canyon / base.
 
 ### AGENDA
 
@@ -79,28 +80,29 @@ NOW = tenda a sós → **ramo 3**. Reyes / refeitório / pátio → **ramo 2**. 
 ## Prompt de abertura (copiar no novo chat)
 
 ```markdown
-# Cyberpunk RED — Continuidade (Sessão 034)
+# Cyberpunk RED — Continuidade (Sessão 035)
 
 ## Boot (tier-0)
 - Repo: https://github.com/Klaillton/Cyberpunk · branch `feature/linha-estavel`
 - Canon = arquivos do repo após sync / RAW
-- **Não continuar o chat da 033.**
+- **Não continuar o chat da 034.**
 - Leia primeiro: https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/logs/context_pack_atual.md
 - Leia obrigatório: https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/sistema/fatos_duros.md
 - Vozes (referência de boca, não é estado): https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/sistema/vozes.md
-- Resumo 033: https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/logs/sessao_resumo_033.md
+- Resumo 034: https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/logs/sessao_resumo_034.md
 - Handoff: https://raw.githubusercontent.com/Klaillton/Cyberpunk/feature/linha-estavel/logs/handoff_atual.md
 
 ## Mecânica
 - Ruleset **1.4.0** (F18); loadout sob demanda; chrome na jogada = número ou função; sem inventar mods
 
 ## Estado
-- **~06/08/2026 tarde** · tenda Pack · residual alto · debrief feito · destilaria pronta
+- **~10/08/2026 noite** · tenda Pack · residual alto · debrief feito · olaria concluída · destilaria pronta
 - E015 resolvido (Kaz chamou; token gasto; casca do chip no Warden, sem token)
 - Canal reserva existe (Ryan, Kaz, Sparrow). Mensagem fica no servidor. Sem tráfego direto. Steel fora
 - Crew escrita e safehouse esperam em NC. Ryan não viu. Não narrar no Pack
 - Corte Cutter 027 feito (recon, sem tiro). Debrief feito. Sem raid. Base militar fora.
 - Condor unmanned (F16)
+- Olaria: cinco câmaras na oficina (serpentina residual). Técnica de peças com o Pack.
 
 ## Sandbox
 - O que não está no arquivo não entra na cena.
@@ -125,7 +127,7 @@ NOW = tenda a sós → ramo 3. Reyes / Pack social → ramo 2. O ramo de cima n�
 N13 situa o fato escrito, sem gaveta. N9 fecha a viagem se o destino está escrito; destino indefinido não vira lugar. N1b só no ramo 1. Corpo nos ramos 2 e 3: 3–6 linhas é piso, e o lugar muda. A mesma mão não volta no turno seguinte.
 
 ## Cena
-Tenda, tarde. Porta fechada: `tenda`, só Ryan e Valk. Sem corpo de fora. Residual íntimo alto. Debrief feito. Destilaria pronta. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot.
+Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Sem corpo de fora. Residual íntimo alto. Debrief feito. Olaria concluída. Destilaria pronta. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot.
 
 ## Narração
 - N1–N13
