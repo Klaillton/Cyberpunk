@@ -1,6 +1,6 @@
 # Downtime Ryan — Log
 
-**Última atualização:** 05/08/2026 (sessão 029)
+**Última atualização:** 10/08/2026 (sessão 034)
 
 **Ideias e spec:** [projetos_ryan.md](projetos_ryan.md). Este arquivo é o que foi feito. A spec não volta para cá.
 
@@ -44,7 +44,7 @@
 - Specs: Agent de base + versão mais básica da IA de Ryan; capacidade computacional distribuída se possível.  
 - Status: **conceito apenas**. Tempo livre.
 
-**Olaria (E019):** spec em [projetos_ryan.md](projetos_ryan.md). Não está neste diário.
+**Olaria (E019):** spec em [projetos_ryan.md](projetos_ryan.md). Trabalho feito em 034.
 
 ---
 
@@ -99,3 +99,20 @@
 - Extrusora: resistência térmica recalibrada. Serra, lixadeira e furadeira de bancada: correias apertadas, lubrificadas (grafite), discos gastos trocados. Bancada arrumada.
 
 **Estado ao fechar 029:** Peças Pack fechadas. Uso de material já na oficina (qty anterior não definida; registrado sem número). Ideia 024 (torre remota HMG) ainda sem corpo; traço de pintle na estrada.
+
+---
+
+## 07–10/08/2026 — Olaria de cinco câmaras (sessão 034)
+
+**Projeto:** Estrutura de olaria aproveitando calor residual da forja (E019).
+
+**Trabalho realizado:**
+- Construção com aluno e Tio Gringo na oficina.
+- Cinco câmaras: defumação, secagem de alimento, pré-aquecimento, queima, resfriamento controlado.
+- Serpentina de argila na chaminé da forja para circular o calor residual.
+- Caixa de secagem de terra ao lado da forja.
+- Argila do poço. Segmentos moldados à mão. Canos finos de lata e madeira para reforço estrutural cobertos de argila. Dobradiças.
+- Primeiro teste: copos simples. Ciclo completo (circulação, válvulas, estrutura segura). Peças imperfeitas (tortas/rachadas).
+- Técnica de cerâmica deixada ao Pack (tentativa e erro). Defumador e secador de alimento avisados à cozinha (forja ligada ao mesmo tempo).
+
+**Estado ao fechar 034:** Estrutura operacional. Ajustes de peças com o Pack. Sem gasto de eddies. Material da própria oficina e do poço.
