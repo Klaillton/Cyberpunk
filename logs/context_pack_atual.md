@@ -1,9 +1,9 @@
 # Context Pack atual (tier-0)
 
 **Finalidade:** único arquivo **mínimo** que a IA deve ler/re-ler para não esquecer o estado.  
-**Gerado após:** sessão **033** · **Próxima:** **034** (`sessao_resumo_034.md`)  
+**Gerado após:** sessão **034** · **Próxima:** **035** (`sessao_resumo_035.md`)  
 **Branch:** `feature/linha-estavel`  
-**Atualizado:** ~06 de Agosto de 2026 (tarde) — tenda · Pack
+**Atualizado:** ~10 de Agosto de 2026 (noite) — tenda · Pack
 
 > **Não é o board.** Detalhe em `board/board_campanha.md`.  
 > **Arco + off-screen (L1):** [board/arco_ativo.md](../board/arco_ativo.md) — sob demanda / se estagnar.  
@@ -37,10 +37,10 @@ Detalhe: [motor_cena_1pager.md](../sistema/motor_cena_1pager.md) · N13: [diretr
 
 | Campo | Valor |
 | ----- | ----- |
-| Data in-game | **~06/08/2026** |
-| Período | Tarde |
+| Data in-game | **~10/08/2026** |
+| Período | Noite |
 | Região | **Pack Badlands** |
-| Local específico | Tenda dos dois. Residual íntimo alto. Dia passado quieto com Valk. Debrief Reyes feito. Destilaria com alívio pronta (primeiro ciclo sob Elias). |
+| Local específico | Tenda dos dois. Residual íntimo alto. Olaria de cinco câmaras concluída na oficina (serpentina no calor residual da forja; primeiro teste de copos feito; técnica com o Pack). Destilaria pronta (primeiro ciclo ainda pendente). |
 | Facção / base local | Pack |
 | Cena / gancho | Descanso residual. Rotina Pack. |
 | Prioridade | (1) Descanso (2) Destilaria primeiro aquecimento se puxar (3) Canal reserva quieto |
@@ -48,7 +48,7 @@ Detalhe: [motor_cena_1pager.md](../sistema/motor_cena_1pager.md) · N13: [diretr
 
 ### SET NOW
 
-Tenda. Porta fechada: Ryan e Valkirya. Residual alto. Warden perto. Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Destilaria parada até primeiro ciclo.
+Tenda. Porta fechada: Ryan e Valkirya. Residual alto. Warden perto. Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Olaria prática na oficina. Destilaria parada até primeiro ciclo.
 
 Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** abrir no boot nem no Refresh.
 
@@ -63,10 +63,10 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 | **Longo** (campanha) | Pack casas/Node/olaria. Doc E011. Crew NC. |
 | **Fora agora** | Base militar. Raid Cutter. Reabrir jantar 023 / SOP Condor / caixa 101 / canyon. |
 
-### Cena de abertura sugerida (034)
+### Cena de abertura sugerida (035)
 
-**Não continuar o chat da 033.**  
-06/08 tarde, tenda. Residual íntimo alto. Dia passou quieto. Debrief feito. Destilaria pronta. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
+**Não continuar o chat da 034.**  
+10/08 noite, tenda. Residual íntimo alto. Olaria concluída. Destilaria pronta. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
 
 ---
 
@@ -83,7 +83,7 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 | **Modo atual** | Descanso Pack |
 | **Turnos sem delta (estimado)** | 0 |
 | **Região / local (NOW)** | Pack · tenda |
-| **Arco L1** | Debrief feito · destilaria prática · [arco_ativo.md](../board/arco_ativo.md) |
+| **Arco L1** | Debrief feito · olaria prática · destilaria pronta · [arco_ativo.md](../board/arco_ativo.md) |
 
 ## META-ROTEIRO (regra estável)
 
@@ -118,7 +118,7 @@ Vida já na ficha, e viagem cujo destino já está escrito, não ganham nó chei
 
 Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § rotina. Debrief fechado.
 
-**Estado.** Fato: 06/08 tarde, tenda. Residual alto. Debrief Reyes feito (8 hostis reportados, sem raid, base fora). Destilaria com alívio de peso + disco, pronta, barril parado. Canal reserva existe, não usado. Crew/safehouse off-screen NC.
+**Estado.** Fato: 10/08 noite, tenda. Residual alto. Debrief Reyes feito. Olaria de cinco câmaras concluída na oficina (serpentina residual; primeiro teste feito; técnica com o Pack). Destilaria pronta, barril parado. Canal reserva existe, não usado. Crew/safehouse off-screen NC.
 
 **Porta.** Fechada. `tenda`. Ryan e Valkirya.
 
@@ -183,24 +183,24 @@ Lista completa: [fatos_duros.md](../sistema/fatos_duros.md).
 | **Crew / safehouse** | Off-screen em NC, à espera. Ryan não viu. Não narrar no Pack |
 | **Cutter / E008** | Corte 04/08 feito (recon). Debrief **feito**. Célula onde deixou. |
 | **Base militar** | Perímetro externo mapeado; **não entra agora**; gatilho = mensagem → manhã seguinte |
-| **E019** | Olaria — plano em `logs/projetos_ryan.md`. Não está no chão. Oficina quando a cena for para lá |
+| **E019** | Olaria — estrutura de cinco câmaras concluída na oficina (serpentina residual). Técnica de peças com o Pack. |
 | **E012** | Casas interno / revelação pack |
 | **Destilaria** | Alívio + disco prontos. Primeiro ciclo sob Elias. |
 
 ---
 
-## O que acabou de acontecer (033 — 1 parágrafo)
+## O que acabou de acontecer (034 — 1 parágrafo)
 
-05/08 noite: volta quieta. Carregou Valk pra tenda. 06/08: forja (torno resolvido com alunos), destilaria (alívio de pressão), debrief Reyes fechado (sem raid, sem base). Resto do dia na tenda. Residual alto.
+06/08 noite residual na tenda. 07–10/08: construção da olaria de cinco câmaras na oficina (serpentina no calor residual da forja; primeiro teste de copos feito; técnica entregue ao Pack). Volta à tenda. Residual alto.
 
-Detalhe: [sessao_resumo_033.md](sessao_resumo_033.md)
+Detalhe: [sessao_resumo_034.md](sessao_resumo_034.md)
 
 ---
 
 ## Confirmação de boot (formato fixo)
 
 ```
-Boot OK · ~06/08/2026 tarde · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · destilaria pronta · canal reserva · próximo resumo: 034 · Ruleset 1.4.0
+Boot OK · ~10/08/2026 noite · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · olaria concluída · destilaria pronta · canal reserva · próximo resumo: 035 · Ruleset 1.4.0
 ```
 
 Hierarquia: **RAW/repo > sandbox > memória de chat**.
