@@ -3,39 +3,40 @@
 **Finalidade:** Arquivo auxiliar para consulta rápida da IA durante a narração.  
 **Não é o Board oficial** (ver `board/board_campanha.md`).  
 **Não é o tier-0** — use primeiro `logs/context_pack_atual.md`.  
-**Última atualização:** ~06 de Agosto de 2026 (tarde · tenda do Pack · pós-033)
+**Última atualização:** ~10 de Agosto de 2026 (noite · tenda do Pack · pós-034)
 
 ---
 
 ## 1. Situação Atual
 
-**Última verificação:** ~06/08/2026 (tarde · tenda do Pack · pós-033)
+**Última verificação:** ~10/08/2026 (noite · tenda do Pack · pós-034)
 
 **Resumo:**
 
-- **Tenda do Pack.** Porta fechada: Ryan e Valkirya. Residual íntimo alto. Warden perto. Pill no fundo do Mule. Vespas no Mule.
+- **Tenda do Pack.** Porta fechada: Ryan e Valkirya. Residual íntimo alto. Warden perto. Pill no fundo do Mule. Vespas no Mule. Ciclo do Pack encerrado. Partida disponível; ninguém cobra.
 - E015 resolvido. Kaz chamou. Casca do chip no Warden, sem token. Canal reserva existe (Ryan, Kaz, Sparrow), não usado nesta tenda.
 - Cutter: corte 04/08 feito (recon, sem tiro). Intel: 7 quentes; lona = fogueira morta. Debrief Reyes feito (sem raid, base fora).
-- **Lina “Sparrow” Park:** falou na 032; no canal reserva. **Marcus “Steel” Rivera:** sem contato, fora do canal, sem custo. Kaz escondido em NC.
-- Crew escrita e safehouse esperam em NC. Ryan não viu. Não narrar no Pack.
+- **Lina “Sparrow” Park:** falou na 032; no canal reserva. **Marcus “Steel” Rivera:** sem contato, fora do canal, sem custo. Kaz escondido em NC. Não oferece job pelo retorno.
+- A casa existe em NC. A crew escrita está na cidade, cada um na própria rotina. Ryan não ocupou. Não narrar até o NOW ser a casa. Chegada não é reunião.
 - Porta NC de Sasha/Lira fechada por Valkirya.
-- Destilaria com alívio pronta. Primeiro ciclo sob Elias, barril parado.
+- Olaria de cinco câmaras concluída na oficina. Técnica com o Pack.
+- Destilaria com alívio pronta. Primeiro ciclo sob Elias. Ryan não precisa ficar.
 
 ---
 
 ## 2. Relação com Lena “Valkirya” Kane
 
-**Última verificação:** ~06/08/2026 (pós-033)
+**Última verificação:** ~10/08/2026 (pós-034)
 
 **Resumo:**
 
-- Consolidada; acordo 019. Residual íntimo alto (tenda, 06/08). Intimidade 028–033. **F15**.
+- Consolidada; acordo 019. Residual íntimo alto (tenda, 10/08). Intimidade 028–034. **F15**.
 
 ---
 
 ## 3. Nível de Heat
 
-**Heat Global:** Média. Residual Raffen (Cutter). Sem delta 027–033 (sem tiro; hop sem run; debrief sem raid).
+**Heat Global:** Média. Residual Raffen (Cutter). Sem delta 027–034 (sem tiro; hop sem run; debrief sem raid; olaria sem contato hostil).
 
 ---
 
@@ -43,15 +44,15 @@
 
 - **Norte:** bloco NORTE no [context pack](../logs/context_pack_atual.md).
 - **L2:** [event_queue.md](../event_queue.md).
-- Descanso na tenda · destilaria se puxar · canal reserva (não nesta tenda) · base gatilhada · crew à espera em NC
+- Descanso na tenda · partida disponível, ninguém cobra · canal reserva (não nesta tenda) · base gatilhada · casa em NC fora desta cena
 
 ---
 
 ## 5. Localização
 
 - **Local:** tenda do Pack
-- **Data:** ~06/08/2026 tarde
-- **Prioridade:** descanso residual · destilaria se puxar · canal reserva sem chamada nesta tenda
+- **Data:** ~10/08/2026 noite
+- **Prioridade:** descanso residual · partida quando ele quiser · canal reserva sem chamada nesta tenda
 
 ---
 
@@ -65,4 +66,4 @@
 
 ---
 
-**Referências:** [Context pack](../logs/context_pack_atual.md) · [Board](../board/board_campanha.md) · [Sessão 033](../logs/sessao_resumo_033.md) · [Arco](../board/arco_ativo.md)
+**Referências:** [Context pack](../logs/context_pack_atual.md) · [Board](../board/board_campanha.md) · [Sessão 034](../logs/sessao_resumo_034.md) · [Arco](../board/arco_ativo.md)

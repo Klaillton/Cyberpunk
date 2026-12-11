@@ -4,7 +4,7 @@
 **SET NOW** vive no `logs/context_pack_atual.md`. `[Carregar cena: <tag>]` abre só o § da tag.  
 **Onde achar:** a tabela abaixo. Até três tags por pessoa. O principal entra pela nota de saída. A porta do card diz se há corpos. O card não puxa principal. Se a pessoa não está na tabela e a nota não a pôs, dizer isso uma vez.  
 **Porta.** `fechada` ou `aberta`. Fechada: só quem a nota pôs. Aberta: a linha **Corpos** (função, sem nome, sem trama). Sem corpos, a abertura para. A nota desta cena pode inverter o padrão. Corpo não vira pessoa no meio do turno. Se o jogador falar com um corpo e isso importar, o fecho promove: “não volta”, ou essa função vira o principal da nota seguinte.  
-**Fora deste arquivo:** a safehouse da crew em NC ainda não foi ocupada. A planta futura está em `fichas/notas_narrador/safehouse_planta_futura.md`. Não é tag e não é SET NOW. A “casa” da sessão 011 neste arquivo é o protótipo do Pack, outro lugar.  
+**Fora deste arquivo:** a safehouse da crew em NC ainda não foi ocupada. A planta futura está em `fichas/notas_narrador/safehouse_planta_futura.md`. Não é tag e não é SET NOW. A planta abre quando o NOW for a casa. A “casa” da sessão 011 neste arquivo é o protótipo do Pack, outro lugar.  
 **Não é tag até a revelação:** `deposito_ryan`. A Valk não sabe. Não contar na boca.  
 **Job:** lugar de job que não é porta de crew ganha um card curto aqui quando o job é preparado, ou no fechamento da sessão que o usou. Sem card, a porta trava.  
 **Distrito** do atlas, ou da lista abaixo, não é card. Cor dentro do distrito não promove.  

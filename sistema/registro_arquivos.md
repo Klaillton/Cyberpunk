@@ -23,7 +23,7 @@ Use esta tabela para saber **qual arquivo abrir** conforme o tipo de informaçã
 | Ambientação / ganchos / imagem opcional | `sistema/cena_ambientacao_ganchos.md` | `motor_cena_1pager.md`, `arco_ativo.md` §7 |
 | Planta curta de lugar recorrente | `sistema/set_lugares.md` | O pack traz só o § do NOW. `[Carregar cena: <tag>]` abre esse §. Tabela `Onde achar` no topo. A safehouse de NC **não** é tag. `deposito_ryan` **não** abre até a revelação |
 | Nota de saída (como a pendência ou o job pode fechar) | `sistema/roteiro_pendencias.md` | **Não é boot.** `[Carregar cena: e015]` abre o §. A saída ativa também está no nó do pack. Finalizar reescreve. Job: seção no `logs/job_template.md` |
-| **Safehouse da crew (planta futura, não ocupada)** | `fichas/notas_narrador/safehouse_planta_futura.md` | **Não é SET NOW.** Crew ainda não se reuniu. Não é boot. Não abre com `[Carregar cena]`. ≠ casa-protótipo da sessão 011 · ≠ Red Mercury |
+| **Safehouse da crew (planta futura, não ocupada)** | `fichas/notas_narrador/safehouse_planta_futura.md` | **Não é SET NOW.** Crew ainda não se reuniu. Não é boot. `[Carregar cena]` abre só quando o NOW for a casa. ≠ casa-protótipo da sessão 011 · ≠ Red Mercury |
 | Soft-canon / refinamentos futuros (não tier-0) | `ideas_concepts/README.md` | polycule, gatilhos, Moreau — **não** boot |
 | Situação financeira | `economia.md` | `board/board_campanha.md`, `logs/downtime_ryan.md` |
 | Relações do protagonista | `relacionamentos/ryan_relacionamentos.md` | `relacionamentos/mapa_relacional_geral.md`, `relacionamentos/crew_relacionamentos.md` |
@@ -100,6 +100,7 @@ Use esta tabela para saber **qual arquivo abrir** conforme o tipo de informaçã
 | Planos de trabalho (sistema) | `plans/README.md` | `plans/add-cyberpunk-red-mechanics.md` |
 | Auditoria combates pré-017 (só leitura) | `plans/auditoria_combates_canonicos.md` | F18 — **não** retcon |
 | Agents OPSEC Ryan (Vault/Honeypot/…) | `plans/agent_security.md` | F19 · `ryan_loadout` · ≠ Warden drone |
+| Brief de continuidade 035 (não cânone) | `plans/CONTEXTO E DIRETRIZES — CONTINUID.md` | Não é boot. O NOW vive no pack. Retrato da 034 |
 
 **Padrão de resumos de sessão:** `logs/sessao_resumo_XXX.md` (ex.: `001` … `034`). Próximo número disponível: **035**.
 

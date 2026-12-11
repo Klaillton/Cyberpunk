@@ -4,7 +4,7 @@
 **Não é tier-0 completo** — o narrador lê sob demanda quando a cena estagna ou o arco avança.  
 **Índice no boot:** bloco **NORTE** em [context_pack_atual.md](../logs/context_pack_atual.md) (curto / médio / longo / fora). Este arquivo = operação L1. **Não** copiar os bullets do pack aqui.  
 **Inventário longo prazo:** [event_queue.md](../event_queue.md).  
-**Atualizado:** ~06/08/2026 (pós-033) · sessão vigente **033** · próxima **034**
+**Atualizado:** ~10/08/2026 (pós-034) · sessão vigente **034** · próxima **035**
 
 ---
 
@@ -73,15 +73,15 @@
 
 ---
 
-## 3. L1 — Arco em foco agora: **debrief Reyes** (E015 fechado)
+## 3. L1 — Arco em foco agora: **ciclo do Pack encerrado** (debrief fechado)
 
 | Campo | Valor |
 | ----- | ----- |
-| **ID** | E015 resolvido. E008 debrief é a cena. E011 continua no pacote NC, off-screen |
-| **Fase** | 05/08 noite. Kaz chamou. Token gasto. Casca do chip sem token. Canal reserva existe (Ryan, Kaz, Sparrow) |
-| **Local do PC** | Estrada de volta ao Pack. Mule. Ryan no volante. Valkirya no carona |
-| **Objetivo do arco** | Chegar. Debrief na chegada. Crew e safehouse esperam em NC e não entram nesta cena. Acordo 019 = **perguntar**, não cobrar |
-| **Fora de foco (1 linha)** | Steel sem contato, fora do canal, sem custo · Pack Node/casas/olaria · BT latente · E020 cobra Reyes · **não** reabrir caixa 101 / canyon |
+| **ID** | E015 resolvido. Debrief Reyes feito. E019 olaria concluída. E011 continua no pacote NC, off-screen |
+| **Fase** | 10/08 noite. Tenda. Olaria entregue. Destilaria com o Elias. Sem pendência que prenda o Ryan |
+| **Local do PC** | Tenda do Pack. Ryan e Valkirya. Porta fechada |
+| **Objetivo do arco** | Nenhum obrigatório. A partida está disponível e é dele. A casa não entra nesta cena. Acordo 019 = **perguntar**, não cobrar |
+| **Fora de foco (1 linha)** | Steel sem contato, fora do canal, sem custo · BT latente · E020 cobra Reyes · **não** reabrir debrief / caixa 101 / canyon / base |
 
 ### 3.1 Batidas possíveis (ordem flexível)
 
@@ -101,22 +101,22 @@
 
 Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 
-1. **Debrief Reyes** do corte 027, na chegada. Não na estrada.  
-2. **Canal reserva:** existe. Não chama ninguém nesta estrada.  
-3. **Valk:** no primeiro turno, braço no volante, fome, o Mule, ou cuidar dele. Uma coisa. **Sem** hop na boca. **Sem** caderno. **Sem** reabrir a caixa.  
+1. **Ninguém cobra a partida.** Se ele ficar na tenda, a Valk traz braço, fome, ou cuidar dele. Uma coisa. **Sem** hop na boca. **Sem** caderno. **Sem** reabrir a caixa.  
+2. **Canal reserva:** existe. Não chama ninguém nesta tenda.  
+3. **Pátio ou oficina:** se ele for, quem já está no lugar pode falar. Sem discurso de despedida.  
 4. **Cutter:** camp leste ainda lá; **não** raid hoje.
 
 ### 3.3 Off-screen agora (E015) — instância da §2.1
 
 | NPC / canal | Onde | O que está fazendo | Por que sem resposta (ainda) | Relógio | Como Ryan percebe | Default se idle |
 | ----------- | ---- | ------------------ | ---------------------------- | ------- | ----------------- | --------------- |
-| **Kaz “The Broker”** | Night City, **escondido** | Crew escrita à espera. Canal reserva com Ryan e Sparrow | Não aparece no Pack | Quando conectar no servidor | Mensagem no canal reserva | Não puxar para a estrada |
+| **Kaz “The Broker”** | Night City, **escondido** | Canal reserva com Ryan e Sparrow. Não oferece job pelo retorno | Não aparece no Pack | Quando conectar no servidor | Mensagem no canal reserva | Não puxar para a estrada nem para a tenda |
 | **Marcus “Steel” Rivera** ([ficha](../fichas/npc/marcus_steel_rivera.md)) | NC | Sem contato na 032 | Fora do canal reserva. Sem custo escrito | Lacuna | Não inventar o motivo | **Pessoa**, não sistema; ≠ Echo Rivera |
 | **Lina “Sparrow” Park** ([ficha](../fichas/npc/lina_park.md)) | NC | Falou na 032 e levou ao motel | No canal reserva. Não está no Pack | Quando conectar no servidor | Mensagem no canal reserva | **Pessoa** (handle Sparrow); **não** drone/sistema |
-| **Crew NC** (Alex, Reina, Stitch, Jax, Echo, Leopold) | NC (off) | Contactados. Esperam a volta. Safehouse off-screen | Ryan não viu | Até ele voltar a NC | Não narrar no Pack | Não puxar para a estrada |
-| **Pack** (Reyes, Tio Gringo, Node) | Badlands | Rotina. E019: plano em [projetos_ryan.md](../logs/projetos_ryan.md); não está no chão | Ryan a caminho | Debrief na chegada | Reyes puxa no pátio ou na oficina | Não compete com a estrada |
+| **Crew NC** (Alex, Reina, Stitch, Jax, Echo, Leopold) | NC (off) | Cada um na própria rotina. A casa existe. Não estão reunidos à espera | Ryan não ocupou a casa | Até o NOW ser a casa | Não narrar no Pack nem no caminho | Não puxar para a estrada nem para a sala |
+| **Pack** (Reyes, Tio Gringo, Node) | Badlands | Rotina. Olaria de cinco câmaras na oficina, técnica com o Pack. Destilaria com o Elias | Ryan está na tenda | Sem debrief pendente | Se ele for ao pátio ou à oficina, quem já está pode falar. Sem discurso | Não cobra a partida |
 
-**Nota de mestragem:** **Steel** e **Sparrow** são **NPCs humanos**. Sparrow já falou. Steel segue sem contato, fora do canal, sem custo: não inventar o motivo. Kaz segue escondido e alcançável pelo canal reserva, não em pessoa no Pack. A cena desta volta é o debrief, na nota Reyes, e só na chegada. Não narrar “Sparrow” como modo/Agent/protocolo.
+**Nota de mestragem:** **Steel** e **Sparrow** são **NPCs humanos**. Sparrow já falou. Steel segue sem contato, fora do canal, sem custo: não inventar o motivo. Kaz segue escondido e alcançável pelo canal reserva, não em pessoa no Pack. O debrief fechou na chegada ao Pack. A cena agora é a tenda. A partida não é missão. Não narrar “Sparrow” como modo/Agent/protocolo.
 
 ### 3.4 O que **não** fazer neste arco (agora)
 
@@ -172,17 +172,17 @@ Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 
 ---
 
-## 7. Batidas-modelo relacionais (estado 033 — SHOW)
+## 7. Batidas-modelo relacionais (estado 034 — SHOW)
 
 > **Uso:** quando o PC abre espaço ou no primeiro turno. **Um assunto por resposta:** o corpo dela ou uma vontade já escrita. O assunto pode ser uma fala inteira do ramo. Chip, Reyes e hop ficam fora da boca do ramo 3. Não empilhar três agendas.  
 > Valk **não** resume o progresso das outras — elas **mostram**.  
 > Ambientação de lugar: [cena_ambientacao_ganchos.md](../sistema/cena_ambientacao_ganchos.md).
 
-### 7.0 Estado emocional (SoT curto pós-033)
+### 7.0 Estado emocional (SoT curto pós-034)
 
 | Quem | Onde está na cabeça | O que já aconteceu | Próximo passo orgânico |
 | ---- | ------------------- | ----------------- | ---------------------- |
-| **Valk** | Residual íntimo alto; tenda 06/08; dia quieto | Debrief feito; destilaria pronta | Ramo 3 na tenda; descanso; destilaria se puxar; **não** reabrir jantar/caixa/canyon |
+| **Valk** | Residual íntimo alto; tenda 10/08; noite quieta | Debrief feito; olaria entregue; destilaria com o Elias | Ramo 3 na tenda; descanso; ninguém cobra a partida; **não** reabrir jantar/caixa/canyon |
 | **Lira** | Residual positivo; porta NC fechada 029 | Off-screen no Condor | **Fala própria** quando pousar |
 | **Sasha** | Residual positivo; porta NC fechada 029 | Off-screen no Condor | Residual (ajuda/distância) — não sumir |
 
