@@ -42,13 +42,13 @@ Detalhe: [motor_cena_1pager.md](../sistema/motor_cena_1pager.md) · N13: [diretr
 | Região | **Pack Badlands** |
 | Local específico | Tenda dos dois. Residual íntimo alto. Olaria de cinco câmaras concluída na oficina (serpentina no calor residual da forja; primeiro teste de copos feito; técnica com o Pack). Destilaria pronta (primeiro ciclo ainda pendente). |
 | Facção / base local | Pack |
-| Cena / gancho | Descanso residual. Rotina Pack. |
-| Prioridade | (1) Descanso (2) Destilaria primeiro aquecimento se puxar (3) Canal reserva quieto |
+| Cena / gancho | Descanso residual. Ciclo do Pack encerrado. Partida disponível. |
+| Prioridade | (1) Descanso (2) Partida quando ele quiser (3) Canal reserva quieto |
 | Segredos ativos | Casas modulares — pack geral sem revelação completa; convite NC a Sasha/Lira fechado por Valkirya |
 
 ### SET NOW
 
-Tenda. Porta fechada: Ryan e Valkirya. Residual alto. Warden perto. Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Olaria prática na oficina. Destilaria parada até primeiro ciclo.
+Tenda. Porta fechada: Ryan e Valkirya. Residual alto. Warden perto. Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Olaria prática na oficina. Destilaria pronta; o primeiro ciclo é do Elias. Sem pendência que prenda o Ryan. A casa em NC não se narra aqui.
 
 Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** abrir no boot nem no Refresh.
 
@@ -58,15 +58,15 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 
 | Horizonte | Norte |
 | --------- | ----- |
-| **Curto** (hoje / sessão) | Descanso residual na tenda. Destilaria primeiro ciclo se puxar. |
-| **Médio** (1–3 sessões) | Canal reserva com Kaz e Sparrow. Crew e safehouse esperam em NC, fora desta cena. |
+| **Curto** (hoje / sessão) | Ciclo do Pack encerrado. A partida é dele. A viagem, se houver, fecha no destino escrito. |
+| **Médio** (1–3 sessões) | Canal reserva com Kaz e Sparrow. Crew e safehouse em NC, fora desta cena. |
 | **Longo** (campanha) | Pack casas/Node/olaria. Doc E011. Crew NC. |
 | **Fora agora** | Base militar. Raid Cutter. Reabrir jantar 023 / SOP Condor / caixa 101 / canyon. |
 
 ### Cena de abertura sugerida (035)
 
 **Não continuar o chat da 034.**  
-10/08 noite, tenda. Residual íntimo alto. Olaria concluída. Destilaria pronta. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
+10/08 noite, tenda. Residual íntimo alto. Olaria concluída. Destilaria pronta; o primeiro ciclo é do Elias. Sem pendência que prenda o Ryan. Partir é dele. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
 
 ---
 
@@ -75,8 +75,8 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 | # | Gancho (1 linha) | Quem age se idle | Se Ryan idle / mood ≥3 turnos → o narrador faz |
 | - | ---------------- | ---------------- | ---------------------------------------------- |
 | 1 | Descanso residual | Valk | Na tenda: braço, fome, ou cuidar dele. Sem hop na boca. |
-| 2 | Destilaria primeiro ciclo | Elias | Se puxar: observa o peso/apito. Não força. |
-| 3 | Canal reserva | ninguém nesta tenda | Existe. Mensagem fica no servidor. Não chama aqui. |
+| 2 | Conversa casual, se ele for ao pátio ou à oficina | quem já está no lugar | Sem discurso de despedida. |
+| 3 | Partida disponível | ninguém cobra | Se ele nomear um destino já escrito, a viagem fecha nesse destino. |
 
 | Campo | Valor |
 | ----- | ----- |
@@ -118,11 +118,13 @@ Vida já na ficha, e viagem cujo destino já está escrito, não ganham nó chei
 
 Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § rotina. Debrief fechado.
 
-**Estado.** Fato: 10/08 noite, tenda. Residual alto. Debrief Reyes feito. Olaria de cinco câmaras concluída na oficina (serpentina residual; primeiro teste feito; técnica com o Pack). Destilaria pronta, barril parado. Canal reserva existe, não usado. Crew/safehouse off-screen NC.
+**Estado.** Fato: 10/08 noite, tenda. Residual alto. Debrief Reyes feito. Olaria de cinco câmaras concluída na oficina (serpentina residual; primeiro teste feito; técnica com o Pack). Destilaria pronta; o primeiro ciclo é do Elias. Não há pendência que obrigue o Ryan a ficar. Canal reserva existe, não usado. Oculto, fora da boca: a casa em NC existe; a crew escrita está na cidade, cada um na própria rotina; o Ryan não a ocupou. Indefinido: quando parte, como se despede, o que faz antes, como viaja, quem está na casa quando o NOW for a casa.
+
+**Motor.** A cena existe porque o ciclo no Pack fechou. Partir, ficar ou tratar de uma coisa antes são dele. Não escrever o que ele pensa, sente, responde ou faz. Se ele nomear um destino já escrito, a viagem fecha nesse destino: paisagem, calor e trânsito. Emboscada, pane, chamado do Kaz e job não estão no nó. Night City sem lugar nomeado não vira rua: dizer uma vez e parar. A casa só entra no NOW quando ele chegar nela. Até lá não se narra. Na chegada, a planta manda: residência, privacidade por divisão, ninguém à espera na sala, oficina e medbay com convite. A planta abre só quando o NOW for a casa.
 
 **Porta.** Fechada. `tenda`. Ryan e Valkirya.
 
-**Saída.** Nenhuma obrigatória. Destilaria primeiro ciclo se Elias puxar ou Ryan for. Rotina Pack.
+**Saída.** Nenhuma obrigatória.
 
 **Trava 023 (não reabrir):** base = mensagem → manhã seguinte; 019 em vigor. **Não** reabrir o jantar como briga. **Não** reabrir SOP Condor como tutorial. **Não** reabrir o canyon do corte.
 
@@ -180,12 +182,12 @@ Lista completa: [fatos_duros.md](../sistema/fatos_duros.md).
 | **Debrief** | **Feito**. Vigilância se precisar. Sem raid. Base fora. |
 | **Canal reserva** | Existe. Ryan, Kaz, Sparrow. Mensagem fica no servidor. Steel fora |
 | **Steel** | Sem contato. Sem custo escrito |
-| **Crew / safehouse** | Off-screen em NC, à espera. Ryan não viu. Não narrar no Pack |
+| **Crew / safehouse** | Off-screen em NC. Ryan não ocupou. Não narrar até o NOW ser a casa. Chegada não é reunião |
 | **Cutter / E008** | Corte 04/08 feito (recon). Debrief **feito**. Célula onde deixou. |
 | **Base militar** | Perímetro externo mapeado; **não entra agora**; gatilho = mensagem → manhã seguinte |
 | **E019** | Olaria — estrutura de cinco câmaras concluída na oficina (serpentina residual). Técnica de peças com o Pack. |
 | **E012** | Casas interno / revelação pack |
-| **Destilaria** | Alívio + disco prontos. Primeiro ciclo sob Elias. |
+| **Destilaria** | Alívio + disco prontos. Primeiro ciclo sob Elias. Ryan não precisa ficar. |
 
 ---
 
@@ -200,7 +202,7 @@ Detalhe: [sessao_resumo_034.md](sessao_resumo_034.md)
 ## Confirmação de boot (formato fixo)
 
 ```
-Boot OK · ~10/08/2026 noite · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · olaria concluída · destilaria pronta · canal reserva · próximo resumo: 035 · Ruleset 1.4.0
+Boot OK · ~10/08/2026 noite · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · olaria concluída · destilaria com Elias · ciclo encerrado · partida dele · canal reserva · próximo resumo: 035 · Ruleset 1.4.0
 ```
 
 Hierarquia: **RAW/repo > sandbox > memória de chat**.

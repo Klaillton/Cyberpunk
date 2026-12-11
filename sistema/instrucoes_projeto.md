@@ -107,7 +107,7 @@ Se um arquivo necessário não existir local **nem** RAW → interrompa, diga qu
 | Atualização pós-sessão (manual) | [como_atualizar_arquivos.md](como_atualizar_arquivos.md) |
 | Abrir chat novo | Colar prompt de `logs/handoff_atual.md` (tier-0 = context pack + AGENDA + Motor de cena) |
 
-- Padrão resumo: `logs/sessao_resumo_XXX.md` (nº em `registro_arquivos.md`; próximo: **034**)
+- Padrão resumo: `logs/sessao_resumo_XXX.md` (nº em `registro_arquivos.md`; próximo: **035**)
 - **Nunca** commit/push sem confirmação explícita do jogador
 - Sugira resumo/refresh quando houver confusão de estado. Chat longo é zona informativa (Controle de chat em [diretrizes_narrador.md](diretrizes_narrador.md)); o número não sugere.
 - **Rodapé OOC:** `ctrl N/90` no fim de cada resposta de RP (boot `ctrl 2/90`). Só conta; não é cena.
@@ -143,7 +143,7 @@ Sempre mostre mudanças propostas antes de aplicar (playbook C passo 5–6). Atu
 | Resumo rápido   | `sistema/dashboard_contexto.md` (não substitui context pack)                         |
 | Personagens     | `relacionamentos/mapa_relacional_geral.md`                                           |
 | Protagonista    | `fichas/techie - ryan_wireghost_voss.md` + `relacionamentos/ryan_relacionamentos.md` |
-| Histórico       | `logs/sessao_resumo_033.md` (último)                                                 |
+| Histórico       | `logs/sessao_resumo_034.md` (último)                                                 |
 | Novo chat       | `logs/handoff_atual.md` + `novo_chat_procedimento.md`                                |
 
 ---

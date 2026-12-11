@@ -24,7 +24,7 @@
 
 **Confirmação (1 linha):**
 ```
-Boot OK · ~10/08/2026 noite · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · olaria concluída · destilaria pronta · canal reserva · próximo resumo: 035 · Ruleset 1.4.0
+Boot OK · ~10/08/2026 noite · tenda Pack · Valk = residual · boca ramo 3 (a sós; Pack = ramo 2) · debrief feito · olaria concluída · destilaria com Elias · ciclo encerrado · partida dele · canal reserva · próximo resumo: 035 · Ruleset 1.4.0
 ```
 
 ---
@@ -41,22 +41,23 @@ Boot OK · ~10/08/2026 noite · tenda Pack · Valk = residual · boca ramo 3 (a 
 | Ryan × Valk | 019 + residual alto |
 | Reyes | Debrief **feito**. Sem base. |
 | Canal reserva | Existe. Ryan, Kaz, Sparrow. Mensagem fica no servidor. Não é rádio ao vivo. Steel fora |
-| Crew / safehouse | Off-screen em NC, à espera. Ryan não viu. Não narrar no Pack |
+| Crew / safehouse | Off-screen em NC. Ryan não ocupou. Não narrar até o NOW ser a casa. Chegada não é reunião |
 | Steel | Sem contato. Sem custo escrito |
 | Base militar | **Não entra agora** |
-| Destilaria | Alívio de peso + disco prontos. Primeiro ciclo sob Elias. |
+| Destilaria | Alívio de peso + disco prontos. Primeiro ciclo sob Elias. Ryan não precisa ficar. |
+| Partida | Disponível. É dele. Sem pendência que prenda |
 | Olaria | Cinco câmaras concluídas na oficina (serpentina residual). Técnica de peças com o Pack. |
 | Ruleset | **v1.4.0** |
 
 ### Cena de abertura (035)
 
-Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Residual íntimo alto. Debrief feito. Olaria concluída. Destilaria pronta. Não reabrir jantar 023 / SOP Condor / caixa 101 / canyon / base.
+Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Residual íntimo alto. Debrief feito. Olaria concluída. Destilaria pronta; o primeiro ciclo é do Elias. Ciclo do Pack encerrado. Partir é dele. Não reabrir jantar 023 / SOP Condor / caixa 101 / canyon / base.
 
 ### AGENDA
 
 1. Descanso residual.  
-2. Destilaria primeiro ciclo se puxar.  
-3. Canal reserva existe. Não chama nesta tenda.
+2. Conversa casual se ele for ao pátio ou à oficina. Sem discurso de despedida.  
+3. Partida disponível. Ninguém cobra.
 
 ### Trava
 
@@ -96,13 +97,17 @@ NOW = tenda a sós → **ramo 3**. Reyes / refeitório / pátio → **ramo 2**. 
 - Ruleset **1.4.0** (F18); loadout sob demanda; chrome na jogada = número ou função; sem inventar mods
 
 ## Estado
-- **~10/08/2026 noite** · tenda Pack · residual alto · debrief feito · olaria concluída · destilaria pronta
+- **~10/08/2026 noite** · tenda Pack · residual alto · debrief feito · olaria concluída · destilaria pronta; o primeiro ciclo é do Elias
 - E015 resolvido (Kaz chamou; token gasto; casca do chip no Warden, sem token)
 - Canal reserva existe (Ryan, Kaz, Sparrow). Mensagem fica no servidor. Sem tráfego direto. Steel fora
-- Crew escrita e safehouse esperam em NC. Ryan não viu. Não narrar no Pack
+- A casa existe em NC. A crew escrita está na cidade, fora desta cena. Ryan não a ocupou. Não narrar até o NOW ser a casa
 - Corte Cutter 027 feito (recon, sem tiro). Debrief feito. Sem raid. Base militar fora.
 - Condor unmanned (F16)
 - Olaria: cinco câmaras na oficina (serpentina residual). Técnica de peças com o Pack.
+- Não há pendência que prenda o Ryan no Pack. Partir, despedir-se, o que fazer antes e como viajar são dele.
+- Não escrever o que o Ryan pensa, sente, responde ou faz. A cena fecha num ponto em que ele reage.
+- Se ele nomear um destino já escrito, a viagem fecha nesse destino, sem emboscada, pane, chamado do Kaz ou job. Night City sem lugar nomeado não vira rua.
+- A casa não se narra até o NOW ser a casa. A chegada não é reunião.
 
 ## Sandbox
 - O que não está no arquivo não entra na cena.
@@ -127,7 +132,7 @@ NOW = tenda a sós → ramo 3. Reyes / Pack social → ramo 2. O ramo de cima n�
 N13 situa o fato escrito, sem gaveta. N9 fecha a viagem se o destino está escrito; destino indefinido não vira lugar. N1b só no ramo 1. Corpo nos ramos 2 e 3: 3–6 linhas é piso, e o lugar muda. A mesma mão não volta no turno seguinte.
 
 ## Cena
-Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Sem corpo de fora. Residual íntimo alto. Debrief feito. Olaria concluída. Destilaria pronta. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot.
+Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Sem corpo de fora. Residual íntimo alto. Debrief feito. Olaria concluída. Destilaria pronta; o primeiro ciclo é do Elias. Ciclo do Pack encerrado. Partir é dele. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot. A casa não entra nesta cena.
 
 ## Narração
 - N1–N13
