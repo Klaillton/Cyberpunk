@@ -1,6 +1,6 @@
 # Registro de Arquivos do Projeto - Cyberpunk RED
 
-**Última atualização:** 2026-12-09 (sessão 034: olaria de cinco câmaras concluída, residual tenda; sessão jogável 035)
+**Última atualização:** 2026-12-20 (sessão 035: residual alto, decisão de ficar mais uma semana para despedida; sessão jogável 036)
 
 Este arquivo é o **índice central** do projeto. A IA deve consultá-lo primeiro para identificar onde buscar cada tipo de informação.
 
@@ -102,19 +102,19 @@ Use esta tabela para saber **qual arquivo abrir** conforme o tipo de informaçã
 | Agents OPSEC Ryan (Vault/Honeypot/…) | `plans/agent_security.md` | F19 · `ryan_loadout` · ≠ Warden drone |
 | Brief de continuidade 035 (não cânone) | `plans/CONTEXTO E DIRETRIZES — CONTINUID.md` | Não é boot. O NOW vive no pack. Retrato da 034 |
 
-**Padrão de resumos de sessão:** `logs/sessao_resumo_XXX.md` (ex.: `001` … `034`). Próximo número disponível: **035**.
+**Padrão de resumos de sessão:** `logs/sessao_resumo_XXX.md` (ex.: `001` … `035`). Próximo número disponível: **036**.
 
 ---
 
 ## Estrutura Geral do Projeto
 
-A tabela acima é o índice. Não há árvore de pastas neste arquivo. **2026-09-05:** Leopold / **Prometheus**. **2026-09-09:** Kaz — origem The Broker em `notas_narrador/kaz_broker_takahashi_background.md` (matching; vence “traído por corp” da ficha). **2026-09-12:** sessão **026** no índice. **2026-09-14:** fichas Condor e Corujas. **2026-09-28:** sessão **028**. **2026-10-14:** sessão **029**. **2026-10-14:** Pill, Warden e Vespas com ficha própria; `sistema/vozes.md`; freeze `logs/context_pack_pack.md` (não é boot). **2026-10-30:** sessão **030**. **2026-11-03:** sessão **032**. **2026-11-17:** sessão **033**. **2026-12-09:** sessão **034** (olaria concluída). Próximo resumo: **035**. **2026-11-20:** ideias do Ryan em `logs/projetos_ryan.md` (E019 olaria). O downtime continua sendo só o que foi feito. Manual de criação na nota de saída. Canal reserva, casca do chip, crew e safehouse à espera em NC. Debrief feito. Destilaria com alívio. Olaria de cinco câmaras na oficina.
+A tabela acima é o índice. Não há árvore de pastas neste arquivo. **2026-09-05:** Leopold / **Prometheus**. **2026-09-09:** Kaz — origem The Broker em `notas_narrador/kaz_broker_takahashi_background.md` (matching; vence “traído por corp” da ficha). **2026-09-12:** sessão **026** no índice. **2026-09-14:** fichas Condor e Corujas. **2026-09-28:** sessão **028**. **2026-10-14:** sessão **029**. **2026-10-14:** Pill, Warden e Vespas com ficha própria; `sistema/vozes.md`; freeze `logs/context_pack_pack.md` (não é boot). **2026-10-30:** sessão **030**. **2026-11-03:** sessão **032**. **2026-11-17:** sessão **033**. **2026-12-09:** sessão **034** (olaria concluída). **2026-12-20:** sessão **035** (residual alto, decisão de ficar mais uma semana para despedida). Próximo resumo: **036**. **2026-11-20:** ideias do Ryan em `logs/projetos_ryan.md` (E019 olaria). O downtime continua sendo só o que foi feito. Manual de criação na nota de saída. Canal reserva, casca do chip, crew e safehouse à espera em NC. Debrief feito. Destilaria com alívio. Olaria de cinco câmaras na oficina.
 
 ---
 
 ## Observações Gerais
 
 - O `registro_arquivos.md` é o **arquivo de referência central**.
-- **Resumos de Sessão:** Padrão `logs/sessao_resumo_XXX.md`. Próximo número: **035**.
+- **Resumos de Sessão:** Padrão `logs/sessao_resumo_XXX.md`. Próximo número: **036**.
 - **Ruleset:** v1.4.0 em `sistema/regras_red/` (atual; 017–028 = 1.3.0; F18).
 - O **Source of Truth** permanece nos arquivos do repo (`feature/linha-estavel`).
