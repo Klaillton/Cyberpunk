@@ -59,7 +59,7 @@
 ## 6. Regras rápidas
 
 - F03 Warden terrestre · F15 Valk não “herói” · F16 Condor unmanned · F18 Ruleset 1.4.0 · F20 Sparrow/Steel = NPCs
-- Motor: ramo antes da frase · N1b só no ramo 1 · N9 fecha viagem · corpo nos ramos 2 e 3: 3–6 linhas é piso · **N13 situar** (não gavetas)
+- Motor: ramo antes da frase · a ação dele cabe no gesto e não entra na boca · N1b só no ramo 1 · N9 fecha viagem · corpo: o lugar muda; o piso de 3–6 linhas não é lista · **N13 situar** (não gavetas)
 - Trava 023: não reabrir jantar/base/SOP Condor
 - Boca: NOW = ramo 3 (tenda, a sós). Pack / Reyes / refeitório = ramo 2. 019 = 1 pergunta antes de vetar
 - Frase-rádio não é fala de nenhum ramo · Ryan pode cortar; ninguém copia o corte

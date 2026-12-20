@@ -11,10 +11,10 @@
 
 1. **Boca — ramo antes da frase.** O ramo de cima não vaza. Quem fala muda o vocabulário, não o ramo. Exemplos: [arco §7.1](../board/arco_ativo.md).
    - **Rádio / ops / combate:** curta, seca, pessoa. Resultado primeiro.
-   - **Pack social:** conversa. Uma fala de gente, corpo no meio. Cada um pela ficha.
-   - **A sós:** uma fala, um fôlego. Selo de duas frases não serve.
-2. **Não ecoar** o PC: ≤2 linhas só confirmam a ação dele. Esse teto não mede a fala. SOP → outcomes (N8) **no ramo 1**.
-3. **Delta** = **maior parte** (~≥60%). Ramos 2 e 3: SHOW + fala do ramo = delta. Corpo: 3–6 linhas é piso.
+   - **Pack social:** conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha.
+   - **A sós:** um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Selo de duas frases não serve.
+2. **Não ecoar** o PC: a ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Frase que repete as palavras dele não conta. SOP → outcomes (N8) **no ramo 1**.
+3. **Delta** = **maior parte** (~≥60%). Ramos 2 e 3: SHOW + fala do ramo = delta. Corpo: o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher.
 4. **N13 situar:** cada fato na situação a que pertence. Checklist interno ≠ gavetas na tela (`Cobertura:`, `EM:`). Não omitir o dado.
 5. **VIAGEM limpa (N9):** sem anomalia/AGENDA no caminho → **fechar chegada** se o destino está no nó, na nota de saída ou num card de `set_lugares.md`. Fora dos três, dizer uma vez. Não criar lugar.
 6. Fonte de pressão: **AGENDA DA CENA** → **NORTE curto** → [arco_ativo](../board/arco_ativo.md) (L1) → `event_queue` (F10).

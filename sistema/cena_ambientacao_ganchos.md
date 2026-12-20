@@ -119,7 +119,7 @@ Equilíbrio por modo:
 | Evitar | Fazer |
 | ------ | ----- |
 | Valk resume “Lira solta / Sasha segura” | Lira **fala** ou age; Sasha **escolhe** distância/ajuda |
-| Abraço em 6 linhas sem info | ≤2 linhas de corpo + **1 fala com delta** |
+| Abraço em 6 linhas sem info | o lugar muda + **1 fala que traz coisa que ele não disse** |
 | NPC “presente” sem voz o turno inteiro | Se em cena e relevante: **≥1** voz **ou** escolha por bloco |
 | Cena emocional e sumiço | **1 residual** em ≤2 turnos (gesto, silêncio diferente, pergunta) |
 
@@ -165,7 +165,7 @@ wide establishing shot of [layout do bloco AMBIENTE em 1 frase]
 [ ] Local novo ou ação depende do terreno? → bloco AMBIENTE
 [ ] 3–5 opções embutidas (não menu vazio)
 [ ] N13: uma situação (não gavetas)? todo o dado do checklist ainda lá?
-[ ] Delta ≥60%? Eco ≤2 linhas?
+[ ] Delta ≥60%? A ação dele cabe no gesto? A frase não repete as palavras dele?
 [ ] SHOW relacional se NPCs em foco
 [ ] Gancho final com conteúdo
 [ ] Imagem só se pedido / landmark — texto já basta para jogar
