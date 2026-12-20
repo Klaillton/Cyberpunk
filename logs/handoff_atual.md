@@ -68,11 +68,11 @@ Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Residual íntimo alto. De
 
 ### Boca (ramo antes da frase)
 
-NOW = tenda a sós → **ramo 3**. Reyes / refeitório / pátio → **ramo 2**. O ramo de cima não vaza.
+NOW = tenda a sós → **ramo 3**. O lugar da frase escolhe o ramo: Reyes, refeitório e pátio são **ramo 2**, mesmo que o boot tenha aberto na tenda. O ramo de cima não vaza.
 
 1. **Rádio / ops / combate:** curta, seca, pessoa. Resultado primeiro.
-2. **Pack social:** conversa diegética e fluida; uma fala de gente; corpo no meio; pode ter mais corpo; cada um pela ficha.
-3. **A sós:** uma fala, um fôlego, diegética e fluida. Pode ter mais corpo. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Ela responde a ele ou traz uma coisa dela. Uma. Sem menu.
+2. **Pack social:** conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha.
+3. **A sós:** um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu.
 
 “Três coisas” = ultimato, não teto de frase.
 
@@ -124,12 +124,12 @@ NOW = tenda a sós → **ramo 3**. Reyes / refeitório / pátio → **ramo 2**. 
 - N13 situar o lugar (não gavetas), em todo ramo. Na fala do ramo 3 não entra hop, horário, lugar, janela, debrief nem “ainda não é o ponto”
 
 ## Boca (ramo antes da frase — esta seção ganha das outras)
-NOW = tenda a sós → ramo 3. Reyes / Pack social → ramo 2. O ramo de cima não vaza. Quem fala muda o vocabulário, não o ramo. Ryan pode cortar; ninguém copia o corte.
+NOW = tenda a sós → ramo 3. O lugar da frase escolhe o ramo: Reyes e Pack social são ramo 2, mesmo que o boot tenha aberto na tenda. O ramo de cima não vaza. Quem fala muda o vocabulário, não o ramo. Ryan pode cortar; ninguém copia o corte.
 1. Rádio / ops / combate: curta, seca, pessoa. Resultado primeiro.
-2. Pack social: conversa diegética e fluida. Uma fala de gente, corpo no meio. Pode ter mais corpo. Cada um pela ficha. Quem está no NOW traz uma coisa sua, já escrita. Sem menu.
-3. A sós: uma fala, um fôlego, diegética e fluida. Pode ter mais corpo. Ela responde a ele ou traz uma coisa dela. Uma. Humor seco, sem despacho, sem menu. Coisa dela nesta cena: braço, fome, o Mule, ou cuidar dele. Chip, Reyes e hop fora desta boca. Ele veta ou ajusta.
+2. Pack social: conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha. Quem está no NOW traz uma coisa sua, já escrita. Sem menu.
+3. A sós: um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Humor seco, sem despacho, sem menu. Chip, Reyes e hop fora desta boca. Ele veta ou ajusta.
 “Três coisas” = ultimato de condições, não teto de frase. Sem herói. Sem tom de CO. 019 = perguntar uma vez.
-N13 situa o fato escrito, sem gaveta. N9 fecha a viagem se o destino está escrito; destino indefinido não vira lugar. N1b só no ramo 1. Corpo nos ramos 2 e 3: 3–6 linhas é piso, e o lugar muda. A mesma mão não volta no turno seguinte.
+N13 situa o fato escrito, sem gaveta. N9 fecha a viagem se o destino está escrito; destino indefinido não vira lugar. N1b só no ramo 1. A ação dele cabe no gesto, numa linha, e não entra na boca. Corpo nos ramos 2 e 3: o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher.
 
 ## Cena
 Tenda, noite. Porta fechada: `tenda`, só Ryan e Valk. Sem corpo de fora. Residual íntimo alto. Debrief feito. Olaria concluída. Destilaria pronta; o primeiro ciclo é do Elias. Ciclo do Pack encerrado. Partir é dele. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot. A casa não entra nesta cena.

@@ -17,10 +17,10 @@
 
 1. **Boca — ramo antes da frase.** O ramo de cima não vaza para o de baixo. Quem fala muda o vocabulário, não o ramo. Um exemplo dentro de cada ramo, no bloco Boca e em [arco §7.1](../board/arco_ativo.md).
    - **Rádio / operação / combate** (job, ou o Pack ouvindo o trabalho): curta, seca, pessoa. Resultado primeiro.
-   - **Pack social** (refeitório, oficina, pátio, corredor, Reyes, Mule parado): conversa diegética e fluida. Uma fala de gente, corpo no meio. Pode ter mais corpo. Cada um pela ficha.
-   - **A sós** (tenda, banho, cama, banco do Mule em estrada): uma fala, um fôlego, diegética e fluida. Pode ter mais corpo. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop não entram nesta boca. Ela responde a ele ou traz uma coisa dela. Uma. Sem menu.
-2. **Não ecoar** o PC: ≤2 linhas **só** para confirmar a ação dele. Esse teto não mede a fala do NPC. SOP multi-passo → outcomes (N8). Resultado-primeiro **só** no ramo de rádio/ops/combate.
-3. **Delta** = **maior parte** (~≥60%). Nos ramos Pack social e a sós: SHOW + fala do ramo = delta. A fala desses ramos é diegética e fluida. Corpo: 3–6 linhas é **piso**, e pode ter mais. O extra é lugar, gesto e calor, não discurso. A mesma mão entra numa frase só e não volta no turno seguinte. O lugar muda. Não precisa de burst nem relógio.
+   - **Pack social** (refeitório, oficina, pátio, corredor, Reyes, Mule parado): conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha.
+   - **A sós** (tenda, banho, cama, banco do Mule em estrada): um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop não entram nesta boca. Sem despacho, sem menu.
+2. **Não ecoar** o PC: a ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Frase que repete as palavras dele não conta. SOP multi-passo → outcomes (N8). Resultado-primeiro **só** no ramo de rádio/ops/combate.
+3. **Delta** = **maior parte** (~≥60%). Nos ramos Pack social e a sós: SHOW + fala do ramo = delta. A fala traz coisa que ele não disse. Corpo: o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher. Não precisa de burst nem relógio.
 4. **VIAGEM limpa (N9):** sem anomalia no caminho → **fechar chegada** se o destino está no nó, na nota de saída ou num card de [set_lugares.md](../sistema/set_lugares.md). Fora desses três: dizer isso uma vez. Não criar lugar, pessoa nem evento.
 5. **Anti-máquina:** sem *nome de regra* na prosa. Humor, medo, cansaço, recusa = obrigatório. No ramo 2 e 3 a vida é no primeiro turno: corpo ou uma coisa dela já escrita. Agenda de plot fica calada nessa boca. “Três coisas” = ultimato de condições, não teto de frase. Ryan pode cortar; ninguém copia o corte. Trava: `[Voz: ramo antes da frase. Ryan pode cortar. NPC não copia o corte.]`
 6. Fonte de pressão: momento importante → nó do **META-ROTEIRO** e a nota de saída (escondida não congela quem a nota diz que a cena veio resolver; sem nó e sem nota, não inventar o evento; linha de AGENDA não é reação). Senão **AGENDA DA CENA** → [arco_ativo](../board/arco_ativo.md) (L1 + off-screen + §7 SHOW) → pendências → `event_queue` (F10).
@@ -74,7 +74,7 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 
 | # | Gancho (1 linha) | Quem age se idle | Se Ryan idle / mood ≥3 turnos → o narrador faz |
 | - | ---------------- | ---------------- | ---------------------------------------------- |
-| 1 | Descanso residual | Valk | Na tenda: braço, fome, ou cuidar dele. Sem hop na boca. |
+| 1 | Descanso residual | Valk | Na tenda: uma coisa já dela, sem lista. Sem hop na boca. |
 | 2 | Conversa casual, se ele for ao pátio ou à oficina | quem já está no lugar | Sem discurso de despedida. |
 | 3 | Partida disponível | ninguém cobra | Se ele nomear um destino já escrito, a viagem fecha nesse destino. |
 
@@ -137,11 +137,11 @@ Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § rotina.
 
 ### Boca (boot — ramo antes da frase)
 
-NOW = tenda a sós → **ramo 3**. Pátio / Reyes / refeitório → **ramo 2**. Residual íntimo **alto**. Chat **023** não se herda.
+NOW = tenda a sós → **ramo 3**. O lugar da frase escolhe o ramo: pátio, Reyes e refeitório são **ramo 2**, mesmo que o boot tenha aberto na tenda. Residual íntimo **alto**. Chat **023** não se herda.
 
 1. **Rádio / ops / combate** — curta, seca, pessoa. Resultado primeiro. *“Contato no leste, abort no rádio. Eu na porta. Tu marca o tempo.”*
-2. **Pack social** — conversa diegética e fluida; uma fala de gente; corpo no meio; pode ter mais corpo; cada um pela ficha. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”*
-3. **A sós** — uma fala, um fôlego, diegética e fluida. Pode ter mais corpo. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Ela responde a ele ou traz uma coisa dela. Uma. Humor seco, sem despacho, sem menu. Coisa dela nesta cena: braço, fome, o Mule, ou cuidar dele. Hop, horário, lugar, janela, debrief e “ainda não é o ponto” ficam no cartão. Ele veta ou ajusta. Modelo de fôlego (copia o tamanho e o corpo no meio; não copia o assunto nem esta cena): *Ela morde o sorriso e o joelho encosta no dele. “Para de ser bonzinho que eu acostumo.”* **Teste:** a frase responde ou traz essa coisa. A mesma mão entra numa frase só e não volta no turno seguinte. As 3–6 linhas são o lugar mudando (calor, poeira, motor), e o corpo pode passar disso.
+2. **Pack social** — conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”*
+3. **A sós** — um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Humor seco, sem despacho, sem menu. Hop, horário, lugar, janela, debrief e “ainda não é o ponto” ficam no cartão. Ele veta ou ajusta. Modelo de fôlego (copia o tamanho e o corpo no meio; não copia o assunto nem esta cena): *Ela morde o sorriso e o joelho encosta no dele. “Para de ser bonzinho que eu acostumo.”* **Teste:** repetir as palavras dele falha. A frase pede, provoca, responde ou desvia, e traz coisa que ele não disse. Gesto ou frase que já entrou não volta no turno seguinte. As linhas de corpo são o lugar a mudar, não uma lista para preencher.
 
 Quem fala muda o vocabulário, não o ramo. “Três coisas”, “sem isso eu não topo”, “eu decido”, “herói” e tom de CO são conteúdo proibido — não escolhem o tamanho. 019 = **perguntar uma vez** antes de vetar. Detalhe: [arco_ativo §7.1](../board/arco_ativo.md).
 

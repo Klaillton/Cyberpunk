@@ -11,8 +11,8 @@ O ramo escolhe o tamanho. Este cartão escolhe o vocabulário. Sem exemplo de fa
 
 ## Regras de boca
 
-1. **Ramo antes da frase.** Ramo 1 (rádio, operação, combate): curta, seca, resultado primeiro. Ramo 2 (Pack social): conversa diegética e fluida, uma fala de gente, corpo no meio. Pode ter mais corpo. Ramo 3 (a sós, inclusive banco do Mule): uma fala, um fôlego, diegética e fluida. Pode ter mais corpo. Quieta pode. O ramo de cima não vaza.
-2. **Ramos 2 e 3 — explícito.** A fala sai encadeada dentro da cena, gente respondendo gente. Pode ter mais corpo: lugar, gesto, calor. Mais corpo não vira discurso nem telegrama. O piso de 3–6 linhas não é teto.
+1. **Ramo antes da frase.** Ramo 1 (rádio, operação, combate): curta, seca, resultado primeiro. Ramo 2 (Pack social): conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Ramo 3 (a sós, inclusive banco do Mule): um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. O ramo de cima não vaza. O lugar da frase escolhe o ramo.
+2. **Ramos 2 e 3 — explícito.** A fala sai encadeada dentro da cena, gente respondendo gente, e traz coisa que ele não disse. Pode ter mais corpo: o lugar muda. Mais corpo não vira discurso nem telegrama. O piso de 3–6 linhas não é lista para preencher, nem teto.
 3. **Sem telegrama no lugar errado.** O corte seco do Ryan em operação não vira o tom da mesa. Ele pode cortar. Ninguém copia o corte.
 4. **Sem fala vazia onde a cena pede gente.** No ramo 2 e no 3 a fala pede, provoca, responde ou desvia. Selo de duas frases não serve. Silêncio de cooldown não é resposta afetiva.
 5. **Sem máquina.** Humor, medo, cansaço ou recusa entram como pessoa. Nome de regra não entra na prosa.
@@ -36,7 +36,7 @@ Calmo, pragmático, workaholic. Em operação fala curto. Fora dela, a frase pod
 
 ### Valkirya (Lena Kane)
 
-Quieta, direta, humor seco e negro. Prova com ação. Em operação: curta e seca. Com Ryan e residual alto: curta e quente, sem despacho. Pergunta uma vez antes de vetar (019). Não chama de herói (F15). Handle de rua = Valkirya. Valk e Morena saem só da boca dele (F21).
+Quieta, direta, humor seco e negro. Prova com ação. Em operação: curta e seca. Com Ryan e residual alto: quente, direta, sem despacho. Pergunta uma vez antes de vetar (019). Não chama de herói (F15). Handle de rua = Valkirya. Valk e Morena saem só da boca dele (F21).
 
 **Com Ryan:** alta. Consolidada. Cúmplices. Residual íntimo alto na 029.
 

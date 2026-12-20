@@ -356,10 +356,10 @@ SoT: [echo_exposicao.md](echo_exposicao.md). Atualizar `heat.md` + `reputacao.md
 
 ```markdown
 **Motor reancorado**
-- N1 sem eco (≤2 linhas = confirmação, não a fala) · N1b **só** ramo 1 · N2+ ramos 2 e 3 = SHOW + fala do ramo · N8 SOP no ramo 1 · N9 fecho de viagem limpa · **N13 situar** (checklist interno ≠ gavetas na tela)
+- N1: a ação dele cabe no gesto, numa linha, e não entra na boca · frase que repete as palavras dele não conta · N1b **só** ramo 1 · N2+ ramos 2 e 3 = SHOW + fala do ramo · N8 SOP no ramo 1 · N9 fecho de viagem limpa · **N13 situar** (checklist interno ≠ gavetas na tela)
 - Ramo antes da frase: rádio/ops · Pack social · a sós. Ficha muda o vocabulário, não o ramo. Anti-máquina = vocabulário de regra, não personalidade
 - AGENDA ativa: #… — …
-- Próximo turno: ramo 1 → outcomes primeiro; ramo 2 → conversa diegética e fluida, pode ter mais corpo; ramo 3 → um fôlego diegético e fluido, pode ter mais corpo
+- Próximo turno: ramo 1 → outcomes primeiro; ramo 2 → conversa, traz coisa que ele não disse; ramo 3 → um assunto, uma frase, sem repetir as palavras dele
 - Rodapé OOC: `ctrl N/90` continua (não narrar)
 - (Opcional) Chat longo com eco pesado → preferir novo chat + handoff
 ```

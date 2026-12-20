@@ -74,8 +74,8 @@ Se o pack diz residual íntimo, aftercare, rede, cafuné: **não** reabrir a per
 | Ramo | Quando | Como fala |
 | ---- | ------ | --------- |
 | **1 · Rádio / ops / combate** | job, ou o Pack ouvindo o trabalho | Curta, seca, pessoa. Resultado primeiro. |
-| **2 · Pack social** | refeitório, oficina, pátio, corredor, Reyes, Mule parado | Conversa diegética e fluida. Uma fala de gente, corpo no meio. Pode ter mais corpo. Cada um pela ficha. |
-| **3 · A sós** | tenda, banho, cama, banco do Mule; NOW de intimidade / aftercare | Uma fala, um fôlego, diegética e fluida. Pode ter mais corpo. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. No primeiro turno ela responde ou traz uma coisa dela. Uma. Sem menu. |
+| **2 · Pack social** | refeitório, oficina, pátio, corredor, Reyes, Mule parado | Conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha. O lugar da frase escolhe o ramo. |
+| **3 · A sós** | tenda, banho, cama, banco do Mule; NOW de intimidade / aftercare | Um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. |
 
 O ramo de cima não vaza. A ficha muda o vocabulário, não o tamanho. Exemplos: [arco_ativo §7.1](../board/arco_ativo.md).
 
@@ -109,7 +109,7 @@ As consequências devem ser realistas e persistentes. O mundo continua existindo
 
 ### 5.1 Prosa vs motor (downtime)
 
-O MOTOR mata **eco e estagnação**, não atmosfera. Em DOWNTIME / relacional / social Pack (jantar, corredor, tenda, oficina, **Reyes**): 3–6 linhas de corpo (calor, cheiro, poeira, ombro) é **piso**, e pode ter mais. A fala tem o tamanho do ramo da boca (§3.3): Pack social = conversa diegética e fluida; a sós = um fôlego diegético e fluido. Mais corpo é lugar e gesto, não discurso. Isso **é** delta. Anti-eco = não reescrever o PC. **N1b** só no ramo de rádio / operação / combate — não comprimir conversa como SOP.
+O MOTOR mata **eco e estagnação**, não atmosfera. Em DOWNTIME / relacional / social Pack (jantar, corredor, tenda, oficina, **Reyes**): o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher. A fala tem o tamanho do ramo da boca (§3.3): Pack social = conversa que traz coisa que ele não disse; a sós = um assunto, uma frase. Mais corpo é lugar e gesto, não discurso. Isso **é** delta. Anti-eco = a ação dele cabe no gesto e não entra na boca. **N1b** só no ramo de rádio / operação / combate — não comprimir conversa como SOP.
 
 Não carimbar AGENDA (Condor, teto, canal, Cutter…) em turno íntimo se o estado **não mudou**. Não transformar downtime em SOP (levanta → rádio → puxa → anuncia horário). Spec: [motor_cena_1pager.md](motor_cena_1pager.md) **N12**.
 
@@ -201,7 +201,7 @@ Evite repetir o texto do jogador ipsis litteris. Repita apenas quando houver nec
 
 | ID | Regra |
 | -- | ----- |
-| **N1 Echo ban** | Proibido reescrever o turno do jogador quase literal **e** proibido re-narrar **procedimento multi-passo** (recon, craft, marcha, checklist). Confirmar em **≤2 linhas** no máximo — esse teto mede a confirmação, não a fala do NPC. A fala segue o ramo da boca (§3.3). Também: **não copiar o registro** do PC (telegrama operador) para NPCs. Ryan pode cortar; o ramo escolhe o tamanho; a ficha escolhe o vocabulário. |
+| **N1 Echo ban** | A ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Frase que repete as palavras dele não conta. Proibido re-narrar **procedimento multi-passo** (recon, craft, marcha, checklist). A fala segue o ramo da boca (§3.3). Também: **não copiar o registro** do PC (telegrama operador) para NPCs. Ryan pode cortar; o ramo escolhe o tamanho; a ficha escolhe o vocabulário. |
 | **N1b Resultado primeiro** | **Só** `OPERAÇÃO` / `VIAGEM` / `COMBATE` / SOP de recon: ordem = (1) **resultado / anomalia / intel** (2) **tempo / risco** (3) no máx. 1–2 linhas de confirmação. **Nunca** espelhar o plano inteiro antes do resultado. **Não** aplicar em jantar, corredor, tenda, oficina, conversa com Reyes. |
 | **N2 Delta obrigatório** | Toda resposta de RP: ≥1 de fala útil · decisão de NPC · info nova · tempo **com efeito** · resultado de teste/projeto · pressão externa. Em downtime, **fala de NPC com boca própria** cumpre N2. |
 | **N2+ Proporção** | O **delta** deve ser a **maior parte** do texto (~**≥60%**). Um parágrafo de resultado no fim **depois** de eco longo **não** cumpre N2+. |
