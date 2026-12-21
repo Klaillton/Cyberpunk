@@ -101,7 +101,7 @@ Executar **nesta ordem** antes de narrar:
 
 **Tier 1 (cena do NOW)** — poucos arquivos conforme região (Pack vs NC vs estrada); ver context pack.
 
-**Não** carregar a biblioteca inteira no boot. Playbooks: [comandos_jogador.md](comandos_jogador.md).
+**Não** carregar a biblioteca inteira no boot. `logs/chats/` é a conversa arquivada: não entra aqui. Playbooks: [comandos_jogador.md](comandos_jogador.md).
 
 ### 4.3 Confirmação (1 frase)
 
