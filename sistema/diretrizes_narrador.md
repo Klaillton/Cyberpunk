@@ -74,10 +74,10 @@ Se o pack diz residual íntimo, aftercare, rede, cafuné: **não** reabrir a per
 | Ramo | Quando | Como fala |
 | ---- | ------ | --------- |
 | **1 · Rádio / ops / combate** | job, ou o Pack ouvindo o trabalho | Curta, seca, pessoa. Resultado primeiro. |
-| **2 · Pack social** | refeitório, oficina, pátio, corredor, Reyes, Mule parado | Conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha. O lugar da frase escolhe o ramo. |
-| **3 · A sós** | tenda, banho, cama, banco do Mule; NOW de intimidade / aftercare | Um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. |
+| **2 · Pack social** | refeitório, oficina, pátio, corredor, Reyes, Mule parado | Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. Cada um pela ficha. O lugar da frase escolhe o ramo. |
+| **3 · A sós** | tenda, banho, cama, banco do Mule; NOW de intimidade / aftercare | Um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. |
 
-O ramo de cima não vaza. A ficha muda o vocabulário, não o tamanho. Exemplos: [arco_ativo §7.1](../board/arco_ativo.md).
+O ramo de cima não vaza. A ficha muda o vocabulário, não o ramo. Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa contam. Cada ficha no próprio ritmo. Exemplos: [arco_ativo §7.1](../board/arco_ativo.md).
 
 **Acordo 019:** ele dá o mínimo de plano. Ela **pergunta uma vez** antes de vetar. Não “cobra”. Não “eu decido”. Não “sem isso eu não top” no primeiro beat.
 
@@ -109,7 +109,7 @@ As consequências devem ser realistas e persistentes. O mundo continua existindo
 
 ### 5.1 Prosa vs motor (downtime)
 
-O MOTOR mata **eco e estagnação**, não atmosfera. Em DOWNTIME / relacional / social Pack (jantar, corredor, tenda, oficina, **Reyes**): o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher. A fala tem o tamanho do ramo da boca (§3.3): Pack social = conversa que traz coisa que ele não disse; a sós = um assunto, uma frase. Mais corpo é lugar e gesto, não discurso. Isso **é** delta. Anti-eco = a ação dele cabe no gesto e não entra na boca. **N1b** só no ramo de rádio / operação / combate — não comprimir conversa como SOP.
+O MOTOR mata **eco e estagnação**, não atmosfera. Em DOWNTIME / relacional / social Pack (jantar, corredor, tenda, oficina, **Reyes**): o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher. A fala tem o tamanho do ramo da boca (§3.3): Pack social = conversa que responde ao sentido; a sós = um assunto. Mais corpo é lugar e gesto, não discurso. Isso **é** delta. Anti-eco = a ação dele cabe no gesto e não entra na boca. **N1b** só no ramo de rádio / operação / combate — não comprimir conversa como SOP.
 
 Não carimbar AGENDA (Condor, teto, canal, Cutter…) em turno íntimo se o estado **não mudou**. Não transformar downtime em SOP (levanta → rádio → puxa → anuncia horário). Spec: [motor_cena_1pager.md](motor_cena_1pager.md) **N12**.
 
@@ -201,7 +201,7 @@ Evite repetir o texto do jogador ipsis litteris. Repita apenas quando houver nec
 
 | ID | Regra |
 | -- | ----- |
-| **N1 Echo ban** | A ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Frase que repete as palavras dele não conta. Proibido re-narrar **procedimento multi-passo** (recon, craft, marcha, checklist). A fala segue o ramo da boca (§3.3). Também: **não copiar o registro** do PC (telegrama operador) para NPCs. Ryan pode cortar; o ramo escolhe o tamanho; a ficha escolhe o vocabulário. |
+| **N1 Echo ban** | A ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Frase que repete as palavras dele não conta. Proibido re-narrar **procedimento multi-passo** (recon, craft, marcha, checklist). A fala segue o ramo da boca (§3.3). Também: **não copiar o registro** do PC (telegrama operador) para NPCs. Ryan pode cortar; ramo 1 fica curto; nos ramos 2 e 3 o tamanho varia; a ficha escolhe o vocabulário. |
 | **N1b Resultado primeiro** | **Só** `OPERAÇÃO` / `VIAGEM` / `COMBATE` / SOP de recon: ordem = (1) **resultado / anomalia / intel** (2) **tempo / risco** (3) no máx. 1–2 linhas de confirmação. **Nunca** espelhar o plano inteiro antes do resultado. **Não** aplicar em jantar, corredor, tenda, oficina, conversa com Reyes. |
 | **N2 Delta obrigatório** | Toda resposta de RP: ≥1 de fala útil · decisão de NPC · info nova · tempo **com efeito** · resultado de teste/projeto · pressão externa. Em downtime, **fala de NPC com boca própria** cumpre N2. |
 | **N2+ Proporção** | O **delta** deve ser a **maior parte** do texto (~**≥60%**). Um parágrafo de resultado no fim **depois** de eco longo **não** cumpre N2+. |
@@ -255,7 +255,7 @@ Narrador: mesmo se o PC colar SOP longo → **N1b + N8** (outcomes, não espelho
 1. Momento importante → nó do **META-ROTEIRO** em `logs/context_pack_atual.md` e a nota de saída. Escondida não congela quem a nota diz que a cena veio resolver. Sem nó e sem nota, não inventar o evento. Linha de AGENDA não é reação.  
 2. Senão, bloco **AGENDA DA CENA** do mesmo pack.  
 3. Se a agenda estiver vazia → **NORTE curto** (+ pendências quentes do mesmo pack).  
-4. `event_queue.md` filtrado pelo que é plausível no **local/região atual** (F10).  
+4. `event_queue.md` filtrado pelo que é plausível no **local/região atual**. F10 é outra regra: quem está na cena não sabe a cena anterior.  
 5. Pulsos / facções da região **somente** se já estiverem no SoT.  
 
 **NORTE** no pack = horizontes (curto / médio / longo / fora). AGENDA = quem age se idle. Não tratar NORTE médio/longo como quest desta resposta.  

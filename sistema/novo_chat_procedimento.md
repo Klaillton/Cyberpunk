@@ -179,7 +179,7 @@ Após sessão (ou sob comando `[Gerar handoff para novo chat]`):
 | Canon | Arquivos na branch estável > handoff > share > memória de chat |
 | Datas | Usar calendário do **board** (ex.: julho/2026); corrigir datas erradas do chat Grok |
 | Warden | Drone **terrestre** scorpion-like (não voador) |
-| Meta-game | NPCs só sabem o que viram/ouviram in-fiction |
+| F10 | Quem está na cena não sabe a cena anterior. Suspeita não é fato. O narrador saber não conta. Texto: [fatos_duros.md](fatos_duros.md) |
 | Segredos | Ex.: casas modulares — só quem o jogador revelou |
 | Resumos | `logs/sessao_resumo_XXX.md`; próximo número em `registro_arquivos.md` |
 | GitHub | Não commit/push sem confirmação explícita (salvo pedido explícito no turno) |

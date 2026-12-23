@@ -98,7 +98,7 @@ Peça:
 | Ideia nova ou mudança de spec (não o trabalho feito) | `logs/projetos_ryan.md` — status ou fato novo. Não reescrever o arquivo |
 | Evento futuro agendado | `event_queue.md` |
 | Fim de sessão | Playbook **C**: resumo + **matriz completa de ledgers** + **`context_pack_atual`** (NOW + **NORTE** + **AGENDA DA CENA**) + **`handoff_atual`** — ver checklist em [comandos_jogador.md](comandos_jogador.md) |
-| **Mudança de região/local** (Pack↔estrada↔NC↔base…) | Reescrever **AGENDA DA CENA** no `context_pack_atual` (máx. 3 ganchos do **novo** NOW; não carregar ganchos do local antigo sem canal F10) + board/dashboard se missão mudou |
+| **Mudança de região/local** (Pack↔estrada↔NC↔base…) | Reescrever **AGENDA DA CENA** no `context_pack_atual` (máx. 3 ganchos do **novo** NOW; não carregar ganchos do local antigo sem canal que o Ryan possa perceber) + board/dashboard se missão mudou |
 | Gancho da AGENDA resolvido | Atualizar/remover linha na AGENDA do pack; se vazio, preencher a partir de **NORTE curto** / pendências do local. Se o horizonte médio/longo mudou, 1 linha no NORTE |
 | Abrir chat novo / continuidade | [novo_chat_procedimento.md](novo_chat_procedimento.md) + playbook **D** |
 | Pedido de handoff | `[Gerar handoff…]` — playbook D; sobrescrever `handoff_atual` (± context pack + AGENDA) |

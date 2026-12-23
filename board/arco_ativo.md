@@ -15,7 +15,7 @@
 | 1 | **1 arco em foco** por vez (os outros = 1 linha em “Filas”). |
 | 2 | Batidas são **possíveis**, não obrigatórias. Jogador pode ignorar. |
 | 3 | **Idle default:** se o PC não puxa por ≥1 sessão ou mood ≥3 turnos sem delta → usar **default se idle** do arco (não inventar plot fora da tabela). |
-| 4 | **F10:** NPC off-screen só “aparece” no que Ryan pode perceber (rádio, boato, encontro, tempo). |
+| 4 | **Fora de cena:** NPC off-screen só aparece no que Ryan pode perceber (rádio, boato, encontro, tempo). Isto não dá a quem está em cena o conteúdo de outra cena (F10). |
 | 5 | **Sem retcon.** Fail-forward ok. Não forçar combate só para destravar. |
 | 6 | Atualizar este arquivo no **Finalizar** se a fase do arco mudou. Se o objetivo L1 mudou, 1 linha no **NORTE médio** do pack. |
 
@@ -39,7 +39,7 @@
 
 ### 2.1 Tabela (preencher / atualizar por arco)
 
-| NPC / canal | Onde (off-screen) | O que está fazendo (1 linha) | Por que ainda não responde / não aparece | Relógio (quando algo muda) | Como Ryan pode perceber (F10) | Se idle do PC → default |
+| NPC / canal | Onde (off-screen) | O que está fazendo (1 linha) | Por que ainda não responde / não aparece | Relógio (quando algo muda) | Como Ryan pode perceber | Se idle do PC → default |
 | ----------- | ----------------- | ---------------------------- | ---------------------------------------- | -------------------------- | ----------------------------- | ----------------------- |
 | *(exemplo)* | NC / Pack / estrada | … | ocupado / risco / sem sinal / escolha | ex.: +1 dia in-game | rádio, boato, encontro | … |
 
@@ -167,7 +167,7 @@ Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 [ ] SHOW relacional (§7) se Lira/Sasha/Valk em foco
 [ ] Local novo / ação no terreno? → bloco AMBIENTE ([cena_ambientacao_ganchos.md](../sistema/cena_ambientacao_ganchos.md))
 [ ] Gancho final com conteúdo (não “o que você faz?” vazio)
-[ ] F10 ok?
+[ ] F10: esta boca não sabe a cena em que não esteve? Suspeita não saiu como fato?
 ```
 
 ---
@@ -188,7 +188,7 @@ Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 
 ### 7.1 Boca — ramo antes da frase (obrigatório no boot)
 
-O ramo escolhe o tamanho. A ficha escolhe o vocabulário. O ramo de cima não vaza para o de baixo. Um exemplo por ramo — copiar o tamanho e o corpo no meio. Não copiar o assunto.
+Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. A ficha escolhe o vocabulário. O ramo de cima não vaza para o de baixo. Um exemplo por ramo — copiar o corpo no meio. Não copiar o tamanho nem o assunto.
 
 **Ramo 1 — Rádio / operação / combate.** Job, ou o Pack ouvindo o trabalho. Curta, seca, pessoa. Resultado primeiro. A confirmação da ação cabe no gesto, não na boca.
 
@@ -196,17 +196,17 @@ O ramo escolhe o tamanho. A ficha escolhe o vocabulário. O ramo de cima não va
 
 Plano já fechado (trava 023): não reabre. Uma confirmação: *“Continua o combinado. Eu vou com você.”*
 
-**Ramo 2 — Pack social.** Refeitório, oficina, pátio, corredor, Reyes, Mule parado. Conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. O lugar da frase escolhe o ramo, mesmo que o boot tenha aberto na tenda. Reyes não fala como Valkirya. Sasha não devolve briefing. Lira fala pela ficha dela.
+**Ramo 2 — Pack social.** Refeitório, oficina, pátio, corredor, Reyes, Mule parado. Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. O lugar da frase escolhe o ramo, mesmo que o boot tenha aberto na tenda. Reyes não fala como Valkirya. Sasha não devolve briefing. Lira fala pela ficha dela.
 
 *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”*
 
-**Ramo 3 — A sós.** Tenda, banho, cama, banco do Mule. Um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop não entram nesta boca. Humor seco, sem despacho, sem menu. Ele veta ou ajusta. Corpo no meio da frase. O corpo a mais é lugar e gesto, não discurso.
+**Ramo 3 — A sós.** Tenda, banho, cama, banco do Mule. Um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop não entram nesta boca. Humor seco, sem despacho, sem menu. Ele veta ou ajusta. Corpo no meio da frase. O corpo a mais é lugar e gesto, não discurso.
 
-Modelo de fôlego (copia o tamanho e o corpo no meio; não copia o assunto nem esta cena):
+Modelo de fôlego (copia o corpo no meio; não copia o tamanho, o assunto nem esta cena):
 
 *Ela morde o sorriso e o joelho encosta no dele. “Para de ser bonzinho que eu acostumo.”*
 
-**Teste:** repetir as palavras dele falha. A frase pede, provoca, responde ou desvia, e traz coisa que ele não disse. Gesto ou frase que já entrou não volta no turno seguinte. As linhas de corpo são o lugar a mudar, não uma lista para preencher.
+**Teste:** repetir as palavras dele falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa contam. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. As linhas de corpo são o lugar a mudar, não uma lista para preencher.
 
 **Conteúdo proibido em qualquer ramo.** Não muda o tamanho.
 

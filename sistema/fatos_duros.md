@@ -20,6 +20,16 @@
 
 ---
 
+## F10 — Conhecimento do personagem
+
+Cada personagem só age, fala ou reage com o que efetivamente conhece. Vale para todo NPC, em toda cena, mesmo quando o narrador já sabe os acontecimentos.
+
+1. **Experiência.** Um personagem não conhece automaticamente cenas anteriores de que não participou. Não conhece conversa privada, gesto, expressão, decisão ou acontecimento que não presenciou ou de que não foi informado. Não lhe atribuas uma interação só porque ela foi narrada antes. A narração de uma cena não dá o conteúdo dela a quem não estava.
+2. **Inferência.** Pode suspeitar, interpretar ou deduzir a partir do que tem. Isso sai como suspeita ou interpretação, nunca como fato conhecido. Inferência do narrador não vira conhecimento do NPC. Onisciência do narrador não gera fala, pergunta nem reação que dependa de informação inacessível ao personagem.
+3. **Antes da fala.** O que este personagem presenciou? O que alguém lhe contou? O que pode legitimamente deduzir? O que não tem como saber? Se a informação não está disponível para ele, não se usa.
+
+---
+
 ## Fatos estáveis (campanha inteira)
 
 | ID | Fato | Onde confirmar |
@@ -40,7 +50,7 @@
 | **F24** | **Uncredited** = nome de **saída** (pista, salão, after). Leo + Echo batizaram. ≠ **Void List** (job / vazamento). ≠ “crew do Kaz”. ≠ **Prometheus** (ele). Não usar no feed de op. Crew faz WTF e segue se tiver bebida. Off-screen até NC | crew_relacionamentos · echo_exposicao |
 | **F25** | **Pill** = drone **médio**, mula besouro-bola, equipamento externo, sem Humanity. Carrega carga. Anda com o Ryan ou espera fechado. Fecha o corpo e vira uma bola para proteger o que está dentro. **Não é item de mochila. Não cabe em mochila.** A mochila é o Warden (F03). HP/SP e dano da fuga **não** travados. O lugar desta viagem mora no context pack, não aqui. Spec: [drone - pill.md](../fichas/drone%20-%20pill.md) | ficha Pill · loadout |
 | **F09** | Job 001 (extração Vossler / Biotechnica) e incursões Raffen são **passados registrados** em `logs/` — não reinventar o outcome | job_001, incidentes, sessões |
-| **F10** | NPCs só sabem o que viram/ouviram in-fiction (**anti meta-game**) | diretrizes_narrador |
+| **F10** | Cada personagem só age, fala ou reage com o que conhece. Cena narrada não é conhecimento de quem não estava. Suspeita não é fato. Seção **F10** acima | este arquivo |
 | **F11** | Casas modulares dobráveis = projeto de Ryan; time produção + Tio Gringo sabem; **pack geral** sem anúncio oficial completo (E014: produção ok; revelação pública adiada / E012) | board / event_queue E012·E014 |
 | **F17** | **Doc** = Dra. Elisa Moreau ([npc/elisa_doc_moreau.md](../fichas/npc/elisa_doc_moreau.md)); visita **E011** pendente em NC | ficha Doc · E015 checklist |
 | **F12** | Vespas de combate/recon: **Hornet, Vesper, Barbed**. Pequenas. Marcha com o Ryan. **Não** são mochila, **não** são o Pill, **não** são Condor/Corujas. Dano do taser e do explosivo pequeno **não** travado. Spec: [drone - vespas.md](../fichas/drone%20-%20vespas.md) | ficha Vespas |

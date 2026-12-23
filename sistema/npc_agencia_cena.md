@@ -15,14 +15,14 @@
 | Regra | Detalhe |
 | ----- | ------- |
 | Ryan não é controlado | Narrador não escreve ações, falas nem decisões do protagonista. |
-| F10 anti meta-game | NPC só sabe o que viu/ouviu na cena ou por canal plausível. |
+| F10 conhecimento | Quem está na cena não sabe a cena anterior. Não fala nem reage ao que não presenciou e de que ninguém o informou. O narrador saber não conta. Suspeita sai como suspeita, não como fato. |
 | Sem inventar | Nomes e facções vêm de board, fichas, pulsos — não criar personagens genéricos (ex.: "Gus", "Marcus"). |
 | Escala | Autonomia = **micro** (planejar caça, pedir peça, discordar, organizar rota). Missão de facção / segredos (F11, L03, etc.) → PC ou autoridade local quando couber. |
 | **Delegação executa** | Se Ryan **delegou** uma tarefa ("Valk, planeje X"), o NPC **entrega o plano** — não devolve o trabalho disfarçado de pergunta. |
 | **Anti-loop** | Se a mesma pergunta/opções A/B/C já apareceu **2×** na sessão, na 3ª o narrador avança só com tarefa delegada ou reação escrita no nó. Sem isso, o estado muda por condição já escrita, ou se mantém pela razão já escrita. Não nasce decisão nova. |
 | **Anti-plateia** | Após **2 turnos** só observando sem ação, o NPC **age** com tarefa ou reação já escrita. Sem isso, não nasce decisão. |
 | **Vida no primeiro turno** | Ramo 2 e 3: o NPC presente traz no primeiro turno o corpo ou uma coisa sua já escrita na ficha ou no cartão de vozes. Uma sugestão fechada, não um menu. Os 2 turnos acima são para ops, não para esperar ter vontade. |
-| **Agenda não congela (N5)** | Em ops, tarefa aberta na AGENDA + PC passivo ≥2 turnos → NPC **executa** e o PC só percebe o resultado (F10). No ramo 2 e 3 a agenda de plot fica calada; a vida do primeiro turno não espera esses 2 turnos. |
+| **Agenda não congela (N5)** | Em ops, tarefa aberta na AGENDA + PC passivo ≥2 turnos → NPC **executa** e o PC só percebe o resultado. No ramo 2 e 3 a agenda de plot fica calada; a vida do primeiro turno não espera esses 2 turnos. |
 | **Cena solo** | Sem NPC presente: pressão = AGENDA (mundo, drones, tempo, rádio se canal plausível) — não “inventa plateia”. |
 
 ---
@@ -136,7 +136,7 @@ Ryan pergunta a Elias; **Elias e Tio Gringo** resolvem a peça entre si enquanto
 | Decisão que contradiz board / F11 / L03 | Consultar [board](../board/board_campanha.md) e [fatos_duros.md](fatos_duros.md) |
 | **Plateia eterna** (NPC só observa o PC) | Ramo 2 e 3: vida no primeiro turno. Ops: anti-plateia no 3º turno |
 | **Eco do monólogo** do PC sem delta | N1–N4 do Motor de cena; consolidar ou interrupt |
-| Pressão de **outro local** sem canal | Reescrever AGENDA ao mudar de local; F10 |
+| Pressão de **outro local** sem canal | Reescrever AGENDA ao mudar de local. Sem canal, quem está na cena não fica sabendo. |
 
 ---
 

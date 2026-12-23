@@ -322,7 +322,7 @@ SoT: [echo_exposicao.md](echo_exposicao.md). Atualizar `heat.md` + `reputacao.md
 | # | Ação |
 | - | ---- |
 | 1 | Declarar: `Avançar cena — 1 gancho da AGENDA/NOW.` |
-| 2 | Ler: `logs/context_pack_atual.md` → **AGENDA DA CENA** + **NORTE curto** + NOW + pendências quentes. Se agenda vazia: NORTE curto, senão `event_queue.md` filtrado pelo **local/região atual** (F10). |
+| 2 | Ler: `logs/context_pack_atual.md` → **AGENDA DA CENA** + **NORTE curto** + NOW + pendências quentes. Se agenda vazia: NORTE curto, senão `event_queue.md` filtrado pelo **local/região atual**. |
 | 3 | Escolher **1** gancho de maior prioridade **plausível no local atual**. |
 | 4 | Narrar o interrupt/avanço em diegese: **sem** eco do último turno do jogador (N1); com **delta** (N2+). |
 | 5 | Deixar o jogador reagir. **Não** editar arquivos neste comando (salvo o jogador pedir no mesmo turno). |
@@ -361,7 +361,7 @@ SoT: [echo_exposicao.md](echo_exposicao.md). Atualizar `heat.md` + `reputacao.md
 - N1: a ação dele cabe no gesto, numa linha, e não entra na boca · frase que repete as palavras dele não conta · N1b **só** ramo 1 · N2+ ramos 2 e 3 = SHOW + fala do ramo · N8 SOP no ramo 1 · N9 fecho de viagem limpa · **N13 situar** (checklist interno ≠ gavetas na tela)
 - Ramo antes da frase: rádio/ops · Pack social · a sós. Ficha muda o vocabulário, não o ramo. Anti-máquina = vocabulário de regra, não personalidade
 - AGENDA ativa: #… — …
-- Próximo turno: ramo 1 → outcomes primeiro; ramo 2 → conversa, traz coisa que ele não disse; ramo 3 → um assunto, uma frase, sem repetir as palavras dele
+- Próximo turno: ramo 1 → outcomes primeiro; ramo 2 → conversa, responde ao sentido; ramo 3 → um assunto, sem repetir as palavras dele. Sem carimbo. Sem alternativa para devolver o turno.
 - Rodapé OOC: `ctrl N/90` continua (não narrar)
 - (Opcional) Chat longo com eco pesado → preferir novo chat + handoff
 ```
