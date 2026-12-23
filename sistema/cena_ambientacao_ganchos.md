@@ -119,7 +119,7 @@ Equilíbrio por modo:
 | Evitar | Fazer |
 | ------ | ----- |
 | Valk resume “Lira solta / Sasha segura” | Lira **fala** ou age; Sasha **escolhe** distância/ajuda |
-| Abraço em 6 linhas sem info | o lugar muda + **1 fala que traz coisa que ele não disse** |
+| Abraço em 6 linhas sem info | o lugar muda + fala que responde ao sentido |
 | NPC “presente” sem voz o turno inteiro | Se em cena e relevante: **≥1** voz **ou** escolha por bloco |
 | Cena emocional e sumiço | **1 residual** em ≤2 turnos (gesto, silêncio diferente, pergunta) |
 

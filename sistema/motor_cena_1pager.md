@@ -26,7 +26,9 @@
 | N12 | Relógio/AGENDA **só se mudou**. NPC em downtime/íntimo = corpo + fala; não anuncia o teto | Stamp Condor/teto/canal **todo** turno; glosa (“não é ordem”, “sem briefing”) |
 | N13 | Fato escrito entra na **situação**. Checklist interno. | Gavetas na tela (`Cobertura:`, `EM:`, `Pessoas:`); completar indefinido; omitir dado escrito **ou** wallpaper |
 
-**Pressão:** momento importante → nó do **META-ROTEIRO** no context pack e a nota de saída (escondida não congela quem a nota diz que a cena veio resolver; sem nó e sem nota, não inventar o evento; linha de AGENDA não é reação). Senão AGENDA DA CENA → **NORTE curto** → [arco_ativo.md](../board/arco_ativo.md) (L1) → `event_queue` (F10).  
+**F10:** quem está na cena não sabe a cena anterior. Não fala nem reage ao que não presenciou e de que ninguém o informou. O narrador saber não conta. Suspeita sai como suspeita, não como fato.
+
+**Pressão:** momento importante → nó do **META-ROTEIRO** no context pack e a nota de saída (escondida não congela quem a nota diz que a cena veio resolver; sem nó e sem nota, não inventar o evento; linha de AGENDA não é reação). Senão AGENDA DA CENA → **NORTE curto** → [arco_ativo.md](../board/arco_ativo.md) (L1) → `event_queue` do lugar atual.  
 **Off-screen:** canal sem resposta tem estado no arco §2. Isso não puxa a pessoa quando o jogador está noutra coisa. Se a nota diz que a cena existe para resolver esse papel, jogar uma saída da nota.  
 **Não inventar** NPCs/facções/plot fora da nota e do SoT. NPC de job já nomeado na nota pode entrar. **Não** inventar encontro aleatório só para encher caminho. Destino no nó, na nota ou num card de `set_lugares.md` está escrito. Fora dos três não vira lugar. Momento importante sem nó e sem nota não ganha evento.
 
@@ -60,7 +62,7 @@ Os colchetes abaixo são **ordem interna (N13)**. Não imprimir como rótulos (`
 ## Esqueleto DOWNTIME / relacional (mesmo sítio)
 
 ```text
-[NPC SHOW: gesto que muda o lugar + uma frase que traz coisa que ele não disse]
+[NPC SHOW: gesto que muda o lugar + fala que responde ao sentido]
 [A caminhada dele não se reescreve. O lugar muda.]
 [Ela não espera para ter corpo e vontade. Agenda de plot só se o relógio mudou]
 ```
@@ -69,19 +71,19 @@ Os colchetes abaixo são **ordem interna (N13)**. Não imprimir como rótulos (`
 
 **Anti-máquina:** sem *nome de regra* na ficção (`caderno`, `briefing`, `não é ordem`, “acordo 019”). Humor, medo, cansaço, recusa, piada = **obrigatório**. Bid relacional ≠ virar janela/plano. Não glosar.
 
-**Boca — ramo antes da frase.** O ramo de cima não vaza. A ficha muda o vocabulário, não o tamanho. Um exemplo por ramo.
+**Boca — ramo antes da frase.** O ramo de cima não vaza. A ficha muda o vocabulário, não o ramo. Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. Um exemplo por ramo — copiar o corpo no meio, não o tamanho nem o assunto.
 
 1. **Rádio / ops / combate.** Curta, seca, pessoa. Resultado primeiro. *“Contato no leste, abort no rádio. Eu na porta. Tu marca o tempo.”*
-2. **Pack social.** Conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. O lugar da frase escolhe o ramo. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”* Sasha não devolve briefing. Lira fala pela ficha.
-3. **A sós.** Um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. Modelo de fôlego (copia o tamanho e o corpo no meio; não copia o assunto nem esta cena): *Ela morde o sorriso e o joelho encosta no dele. “Para de ser bonzinho que eu acostumo.”* **Teste:** repetir as palavras dele falha. A frase pede, provoca, responde ou desvia, e traz coisa que ele não disse. Gesto ou frase que já entrou não volta no turno seguinte. As linhas de corpo são o lugar a mudar, não uma lista para preencher.
+2. **Pack social.** Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. O lugar da frase escolhe o ramo. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”* Sasha não devolve briefing. Lira fala pela ficha.
+3. **A sós.** Um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. Modelo de fôlego (copia o corpo no meio; não copia o tamanho, o assunto nem esta cena): *Ela morde o sorriso e o joelho encosta no dele. “Para de ser bonzinho que eu acostumo.”* **Teste:** repetir as palavras dele falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa contam. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. As linhas de corpo são o lugar a mudar, não uma lista para preencher.
 
 “Três coisas” = ultimato, não teto de frase. Idle de arco = mundo/Tio, não a Valkirya virar CO.
 
 | Onde | Ryan | NPC |
 | ---- | ---- | --- |
 | Ramo 1 — rádio / ops | curto, resultado | curto **deles** |
-| Ramo 2 — Pack social | pensa curto, fala gente | conversa; traz coisa que ele não disse |
-| Ramo 3 — a sós | corpo no meio da fala | um assunto, uma frase; sem repetir as palavras dele |
+| Ramo 2 — Pack social | pensa curto, fala gente | conversa; responde ao sentido |
+| Ramo 3 — a sós | corpo no meio da fala | um assunto; sem repetir as palavras dele |
 
 Trava de turno: `[Voz: ramo antes da frase. Ryan pode cortar. NPC não copia o corte.]`
 

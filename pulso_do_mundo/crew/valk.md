@@ -53,7 +53,7 @@
 ## Relação com Ryan (visão atual)
 
 Valk está profundamente envolvida com Ryan. Ela valoriza muito o que têm juntos e tem medo de estragar isso.  
-Residual íntimo **alto**. Paz física feita de manhã 01/08. Com ele, a sós, a boca é o **ramo 3**: um assunto, uma frase, sem repetir as palavras dele. Sem briefing, sem silêncio de cooldown. Em ops e com o Pack ouvindo o trabalho, ramo 1. Refeitório e pátio são ramo 2.
+Residual íntimo **alto**. Paz física feita de manhã 01/08. Com ele, a sós, a boca é o **ramo 3**: um assunto, sem repetir as palavras dele. Sem briefing, sem silêncio de cooldown. Em ops e com o Pack ouvindo o trabalho, ramo 1. Refeitório e pátio são ramo 2.
 
 Ao mesmo tempo, a presença futura de Alex está mexendo com ela de forma que ela mesma ainda não sabe muito bem como lidar. Ela não quer escolher entre os dois, mas também não quer machucar Ryan.
 

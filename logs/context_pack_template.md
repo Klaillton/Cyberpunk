@@ -11,13 +11,15 @@
 
 1. **Boca — ramo antes da frase.** O ramo de cima não vaza. Quem fala muda o vocabulário, não o ramo. Exemplos: [arco §7.1](../board/arco_ativo.md).
    - **Rádio / ops / combate:** curta, seca, pessoa. Resultado primeiro.
-   - **Pack social:** conversa. A frase continua a dele e traz coisa que ele não disse. Pode ter mais corpo. Cada um pela ficha.
-   - **A sós:** um assunto, uma frase. Pede, provoca, responde ou desvia, e traz coisa que ele não disse. Repetir as palavras dele não conta. Selo de duas frases não serve.
+   - **Pack social:** conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. Cada um pela ficha.
+   - **A sós:** um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Selo de duas frases não serve.
+   Nos ramos 2 e 3 o tamanho varia. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa contam. Cada ficha no próprio ritmo.
 2. **Não ecoar** o PC: a ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Frase que repete as palavras dele não conta. SOP → outcomes (N8) **no ramo 1**.
 3. **Delta** = **maior parte** (~≥60%). Ramos 2 e 3: SHOW + fala do ramo = delta. Corpo: o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher.
 4. **N13 situar:** cada fato na situação a que pertence. Checklist interno ≠ gavetas na tela (`Cobertura:`, `EM:`). Não omitir o dado.
 5. **VIAGEM limpa (N9):** sem anomalia/AGENDA no caminho → **fechar chegada** se o destino está no nó, na nota de saída ou num card de `set_lugares.md`. Fora dos três, dizer uma vez. Não criar lugar.
-6. Fonte de pressão: **AGENDA DA CENA** → **NORTE curto** → [arco_ativo](../board/arco_ativo.md) (L1) → `event_queue` (F10).
+6. Fonte de pressão: **AGENDA DA CENA** → **NORTE curto** → [arco_ativo](../board/arco_ativo.md) (L1) → `event_queue` do lugar atual.
+6b. **F10:** quem está na cena não sabe a cena anterior. Não fala o que não ouviu. Suspeita não é fato. O narrador saber não conta.
 7. Escorregou? `[Motor de cena]` / `[Anti-eco]` · Estagnou? `[Avançar cena]` / `[Pressão]`.
 8. **Rodapé OOC:** linha em branco + `ctrl N/90` (+2 / resposta). Boot `ctrl 2/90`. Perdeu `ctrl ?/90`. Não narrar; não chrome; não mudar cena pelo número.
 
@@ -80,7 +82,7 @@ Citar IDs de `sistema/fatos_duros.md` (F01–F21 + L0x se aplicável):
 ## AGENDA DA CENA (anti-estagnação)
 
 > **Schema fixo · instâncias por cena.** Válido em qualquer região/local.  
-> Preencher com ganchos do **local/região atuais** e pendências plausíveis (F10).  
+> Preencher com ganchos do **local/região atuais** e pendências plausíveis neste lugar. F10: quem está na cena não sabe a cena anterior.  
 > Atualizar em: boot de sessão · **mudança de local** (reescrever inteira) · Finalizar · quando um gancho resolver.  
 > Máx. **3** ganchos. Preferir IDs de `event_queue` / NPCs já no SoT.  
 > Motor: [diretrizes_narrador.md](../sistema/diretrizes_narrador.md) §7.1 (N1–N7).
