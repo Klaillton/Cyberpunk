@@ -21,7 +21,7 @@
 | **Delegação executa** | Se Ryan **delegou** uma tarefa ("Valk, planeje X"), o NPC **entrega o plano** — não devolve o trabalho disfarçado de pergunta. |
 | **Anti-loop** | Se a mesma pergunta/opções A/B/C já apareceu **2×** na sessão, na 3ª o narrador avança só com tarefa delegada ou reação escrita no nó. Sem isso, o estado muda por condição já escrita, ou se mantém pela razão já escrita. Não nasce decisão nova. |
 | **Anti-plateia** | Após **2 turnos** só observando sem ação, o NPC **age** com tarefa ou reação já escrita. Sem isso, não nasce decisão. |
-| **Vida no primeiro turno** | Ramo 2 e 3: o NPC presente traz no primeiro turno o corpo ou uma coisa sua já escrita na ficha ou no cartão de vozes. Uma sugestão fechada, não um menu. Os 2 turnos acima são para ops, não para esperar ter vontade. |
+| **Vida no primeiro turno** | Ramo 2 e 3: o NPC presente traz no primeiro turno uma coisa sua já escrita na ficha ou no cartão de vozes, se couber. Sem molde. Uma sugestão fechada, não um menu. Os 2 turnos acima são para ops, não para esperar ter vontade. |
 | **Agenda não congela (N5)** | Em ops, tarefa aberta na AGENDA + PC passivo ≥2 turnos → NPC **executa** e o PC só percebe o resultado. No ramo 2 e 3 a agenda de plot fica calada; a vida do primeiro turno não espera esses 2 turnos. |
 | **Cena solo** | Sem NPC presente: pressão = AGENDA (mundo, drones, tempo, rádio se canal plausível) — não “inventa plateia”. |
 
@@ -31,7 +31,7 @@
 
 | Modo | Quando | Limite por turno |
 | ---- | ------ | ---------------- |
-| **Ambiental** | 2+ NPCs relevantes no NOW (context pack / board) | 0–1 troca entre eles, ou 1 micro-decisão. O tamanho de cada fala vem do ramo da boca, não desta linha. |
+| **Ambiental** | 2+ NPCs relevantes no NOW (context pack / board) | 0–1 troca entre eles, ou 1 micro-decisão. A troca não precisa ter o Ryan como assunto. O tamanho de cada fala vem do ramo da boca, não desta linha. |
 | **Passivo** | `*observo em silêncio*`, `espero`, beat sem ação nova | 1–2 trocas NPC↔NPC ou 1 decisão pequena (consultar pulso) |
 | **Explícito** | `[Agência NPC]`, `deixem eles decidirem`, `Valk, planeje…` | NPC **executa** o pedido; 1 bloco com resultado concreto |
 | **Delegação** | Ryan pede a NPC competente fazer planejamento/logística | NPC devolve **plano fechado**; Ryan só veta ou ajusta se quiser |
