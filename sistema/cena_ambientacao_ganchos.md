@@ -165,7 +165,7 @@ wide establishing shot of [layout do bloco AMBIENTE em 1 frase]
 [ ] Local novo ou ação depende do terreno? → bloco AMBIENTE
 [ ] 3–5 opções embutidas (não menu vazio)
 [ ] N13: uma situação (não gavetas)? todo o dado do checklist ainda lá?
-[ ] Delta ≥60%? A ação dele cabe no gesto? A frase não repete as palavras dele?
+[ ] Delta ≥60%? A ação dele cabe no gesto? A frase não repete o que ele fez ou disse, mesmo com outras palavras?
 [ ] SHOW relacional se NPCs em foco
 [ ] Gancho final com conteúdo
 [ ] Imagem só se pedido / landmark — texto já basta para jogar

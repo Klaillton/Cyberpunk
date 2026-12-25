@@ -73,7 +73,7 @@ NOW = refeitório → **ramo 2**. O lugar da frase escolhe o ramo: tenda a sós 
 
 1. **Rádio / ops / combate:** curta, seca, pessoa. Resultado primeiro.
 2. **Pack social:** conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. Cada um pela ficha.
-3. **A sós:** um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu.
+3. **A sós:** um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu.
 
 “Três coisas” = ultimato, não teto de frase.
 
@@ -129,10 +129,10 @@ NOW = refeitório → **ramo 2**. O lugar da frase escolhe o ramo: tenda a sós 
 NOW = refeitório → ramo 2. O lugar da frase escolhe o ramo: tenda a sós é ramo 3. O ramo de cima não vaza. Quem fala muda o vocabulário, não o ramo. Ryan pode cortar; ninguém copia o corte.
 1. Rádio / ops / combate: curta, seca, pessoa. Resultado primeiro.
 2. Pack social: conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. Cada um pela ficha. Quem está no NOW traz uma coisa sua, já escrita. Sem menu.
-3. A sós: um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Quieta pode. Humor seco, sem despacho, sem menu. Chip, Reyes e hop fora desta boca. Ele veta ou ajusta.
-Nos ramos 2 e 3 o tamanho varia. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa contam. Cada ficha no próprio ritmo.
+3. A sós: um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta pode. Humor seco, sem despacho, sem menu. Chip, Reyes e hop fora desta boca. Ele veta ou ajusta.
+Nos ramos 2 e 3 o tamanho varia. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa podem contar, e não são turno obrigatório. Não há molde de gesto, olhar, expressão, fala e lugar. O turno pode abrir na fala, no ato ou no silêncio. Não devolve o gesto dele ponto por ponto. Não inventa recusa, humor, afeto, conflito nem iniciativa só para variar. O mesmo selo de aceitar ou de recusar não volta em todo turno. Exemplo não se copia. O lugar não fecha o turno. Silêncio não pede gesto. Curta não é natural. Longa não é fundo. O grande pode ocupar mais. O pequeno fica pequeno. Variedade não é cota. Um traço do corpo não é o humor fixo. Cada ficha no próprio ritmo.
 “Três coisas” = ultimato de condições, não teto de frase. Sem herói. Sem tom de CO. 019 = perguntar uma vez.
-N13 situa o fato escrito, sem gaveta. N9 fecha a viagem se o destino está escrito; destino indefinido não vira lugar. N1b só no ramo 1. A ação dele cabe no gesto, numa linha, e não entra na boca. Corpo nos ramos 2 e 3: o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher.
+N13 situa o fato escrito, sem gaveta. N9 fecha a viagem se o destino está escrito; destino indefinido não vira lugar. N1b só no ramo 1. A ação dele cabe no gesto, numa linha, e não entra na boca. O lugar muda quando a cena muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher, nem cota de gesto.
 
 ## Cena
 Refeitório, manhã. Residual íntimo alto. Decisão de ficar mais uma semana para despedida. Ryan saindo para falar com Sasha e Lira. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot. A casa não entra nesta cena.

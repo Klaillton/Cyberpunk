@@ -65,7 +65,7 @@ Playbook completo: **[npc_agencia_cena.md](npc_agencia_cena.md)**.
 Ficha = **baseline**. NOW / handoff = **tom desta cena**.  
 Se o pack diz residual íntimo, aftercare, rede, cafuné: **não** reabrir a personagem na versão fria da ficha. O default estoico/ops volta em público ou quando o NOW esfriar. Vale para **qualquer** NPC em cena (Valkirya em especial).
 
-**Anti-máquina (todos):** o narrador interpreta a pessoa, não demonstra que leu o SoT. Proibido na prosa: **nomear regras** (`caderno`, `briefing`, `não é ordem`, “acordo 019”). Humor, medo, cansaço, recusa, piada = **obrigatório**. Relógio da AGENDA só entra se **mudou** neste turno. Bid de carinho/humor do PC não vira plano nem janela (“até as cinco”). Não glosar depois da fala.
+**Anti-máquina (todos):** o narrador interpreta a pessoa, não demonstra que leu o SoT. Proibido na prosa: **nomear regras** (`caderno`, `briefing`, `não é ordem`, “acordo 019”). Humor, medo, cansaço, recusa ou piada entram se a pessoa os tem agora. Não são cota. Relógio da AGENDA só entra se **mudou** neste turno. Bid de carinho/humor do PC não vira plano nem janela (“até as cinco”). Não glosar depois da fala.
 
 **Ryan operador = filtro, não sotaque do mundo.** Telegrama dele (ops / caixa / rádio) não vira tom da mesa. Trava de turno: `[Voz: ramo antes da frase. Ryan pode cortar. NPC não copia o corte.]` · 1pager **Boca**.
 
@@ -75,9 +75,9 @@ Se o pack diz residual íntimo, aftercare, rede, cafuné: **não** reabrir a per
 | ---- | ------ | --------- |
 | **1 · Rádio / ops / combate** | job, ou o Pack ouvindo o trabalho | Curta, seca, pessoa. Resultado primeiro. |
 | **2 · Pack social** | refeitório, oficina, pátio, corredor, Reyes, Mule parado | Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. Cada um pela ficha. O lugar da frase escolhe o ramo. |
-| **3 · A sós** | tenda, banho, cama, banco do Mule; NOW de intimidade / aftercare | Um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. |
+| **3 · A sós** | tenda, banho, cama, banco do Mule; NOW de intimidade / aftercare | Um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. |
 
-O ramo de cima não vaza. A ficha muda o vocabulário, não o ramo. Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa contam. Cada ficha no próprio ritmo. Exemplos: [arco_ativo §7.1](../board/arco_ativo.md).
+O ramo de cima não vaza. A ficha muda o vocabulário, não o ramo. Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa podem contar, e não são turno obrigatório. Não há molde de gesto, olhar, expressão, fala e lugar. O turno pode abrir na fala, no ato ou no silêncio. Não devolve o gesto dele ponto por ponto. Não inventa recusa, humor, afeto, conflito nem iniciativa só para variar. O mesmo selo de aceitar ou de recusar não volta em todo turno. Exemplo não se copia. O lugar não fecha o turno. Silêncio não pede gesto. Curta não é natural. Longa não é fundo. O grande pode ocupar mais. O pequeno fica pequeno. Variedade não é cota. Um traço do corpo não é o humor fixo. Cada ficha no próprio ritmo. Exemplos: [arco_ativo §7.1](../board/arco_ativo.md).
 
 **Acordo 019:** ele dá o mínimo de plano. Ela **pergunta uma vez** antes de vetar. Não “cobra”. Não “eu decido”. Não “sem isso eu não top” no primeiro beat.
 
@@ -109,7 +109,7 @@ As consequências devem ser realistas e persistentes. O mundo continua existindo
 
 ### 5.1 Prosa vs motor (downtime)
 
-O MOTOR mata **eco e estagnação**, não atmosfera. Em DOWNTIME / relacional / social Pack (jantar, corredor, tenda, oficina, **Reyes**): o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher. A fala tem o tamanho do ramo da boca (§3.3): Pack social = conversa que responde ao sentido; a sós = um assunto. Mais corpo é lugar e gesto, não discurso. Isso **é** delta. Anti-eco = a ação dele cabe no gesto e não entra na boca. **N1b** só no ramo de rádio / operação / combate — não comprimir conversa como SOP.
+O MOTOR mata **eco e estagnação**, não atmosfera. Em DOWNTIME / relacional / social Pack (jantar, corredor, tenda, oficina, **Reyes**): o lugar muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher. A fala tem o tamanho do ramo da boca (§3.3): Pack social = conversa que responde ao sentido; a sós = um assunto. Mais corpo, quando houver, é lugar ou gesto, não discurso, e não é turno obrigatório. Isso **é** delta. Anti-eco = a ação dele cabe no gesto e não entra na boca. **N1b** só no ramo de rádio / operação / combate — não comprimir conversa como SOP.
 
 Não carimbar AGENDA (Condor, teto, canal, Cutter…) em turno íntimo se o estado **não mudou**. Não transformar downtime em SOP (levanta → rádio → puxa → anuncia horário). Spec: [motor_cena_1pager.md](motor_cena_1pager.md) **N12**.
 
@@ -201,13 +201,13 @@ Evite repetir o texto do jogador ipsis litteris. Repita apenas quando houver nec
 
 | ID | Regra |
 | -- | ----- |
-| **N1 Echo ban** | A ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Frase que repete as palavras dele não conta. Proibido re-narrar **procedimento multi-passo** (recon, craft, marcha, checklist). A fala segue o ramo da boca (§3.3). Também: **não copiar o registro** do PC (telegrama operador) para NPCs. Ryan pode cortar; ramo 1 fica curto; nos ramos 2 e 3 o tamanho varia; a ficha escolhe o vocabulário. |
+| **N1 Echo ban** | A ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. Repetir o que ele fez ou disse, mesmo com outras palavras, não conta. Proibido re-narrar **procedimento multi-passo** (recon, craft, marcha, checklist). A fala segue o ramo da boca (§3.3). Também: **não copiar o registro** do PC (telegrama operador) para NPCs. Ryan pode cortar; ramo 1 fica curto; nos ramos 2 e 3 o tamanho varia; a ficha escolhe o vocabulário. |
 | **N1b Resultado primeiro** | **Só** `OPERAÇÃO` / `VIAGEM` / `COMBATE` / SOP de recon: ordem = (1) **resultado / anomalia / intel** (2) **tempo / risco** (3) no máx. 1–2 linhas de confirmação. **Nunca** espelhar o plano inteiro antes do resultado. **Não** aplicar em jantar, corredor, tenda, oficina, conversa com Reyes. |
 | **N2 Delta obrigatório** | Toda resposta de RP: ≥1 de fala útil · decisão de NPC · info nova · tempo **com efeito** · resultado de teste/projeto · pressão externa. Em downtime, **fala de NPC com boca própria** cumpre N2. |
 | **N2+ Proporção** | O **delta** deve ser a **maior parte** do texto (~**≥60%**). Um parágrafo de resultado no fim **depois** de eco longo **não** cumpre N2+. |
 | **N3 Relógio de cena** | Após **3 turnos** só mood/eco (sem delta de plot), no **4º** injetar pressão leve a partir da fonte de pressão (§ abaixo). |
 | **N4 Compressão de hiperfoco** | Monólogo de invenção/projeto: no máx. **2 turnos** “dentro da cabeça”. Depois: (a) consolidar a ideia em **1 bloco** + candidato a `logs/projetos_ryan.md` (spec; o que já foi feito vai para `logs/downtime_ryan.md`), **ou** (b) interrupt diegético (NPC/mundo). |
-| **N5 Agenda NPC não congela** | No ramo 2 e 3, quem está na cena traz no primeiro turno o corpo ou uma coisa sua já escrita. Uma. Sem menu. Agenda de plot (hop, debrief, relógio) fica calada nessa boca. Em ops, NPC com tarefa aberta executa se o PC está passivo **≥2 turnos**. Solo sem NPC: pressão = AGENDA (mundo / drones / tempo). |
+| **N5 Agenda NPC não congela** | No ramo 2 e 3, quem está na cena traz no primeiro turno uma coisa sua já escrita, se couber. Sem molde. Uma. Sem menu. Agenda de plot (hop, debrief, relógio) fica calada nessa boca. Em ops, NPC com tarefa aberta executa se o PC está passivo **≥2 turnos**. Solo sem NPC: pressão = AGENDA (mundo / drones / tempo). |
 | **N6 Fim de turno** | Preferir gancho concreto (fato, pergunta com conteúdo, deadline curto). Espera vale quando o nó manda manter a situação por razão já escrita. Evitar “O que [PC] faz?” genérico. |
 | **N7 Modos de cena** | Marcar mentalmente: `OPERAÇÃO` · `DOWNTIME` · `INTIMIDADE` · `VIAGEM` · `COMBATE` (extensível). Em INTIMIDADE/DOWNTIME, após ~1 arco fechado (clímax+aftercare / ideia+registro), **oferecer** reancoragem às prioridades do NOW — o jogador pode recusar e continuar o mood. N1b é prioritário em OPERAÇÃO/VIAGEM; em mood íntimo, N1 ainda vale (sem espelho longo). |
 | **N8 Compressão de SOP** | Se o PC listou N passos de recon/craft/viagem → narrar **outcomes agregados** + **1–3 dados novos**; re-narrar passo só se **falhar**, **mudar**, ou revelar info. |

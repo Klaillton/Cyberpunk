@@ -12,7 +12,7 @@
 
 | # | Faça | Não faça |
 | - | ---- | -------- |
-| N1 | A ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. A fala do NPC segue o **ramo** | Reescrever o turno do PC · frase que repete as palavras dele · **espelhar o corte** do Ryan |
+| N1 | A ação dele cabe no gesto, numa linha. Não entra na boca de ninguém. A fala do NPC segue o **ramo** | Reescrever o turno do PC · repetir o que ele fez ou disse, mesmo com outras palavras · **espelhar o corte** do Ryan |
 | N1b | **Só** OPERAÇÃO / VIAGEM / COMBATE: **resultado primeiro** | N1b em jantar, corredor, tenda, oficina, conversa Reyes (isso é DOWNTIME) |
 | N2+ | **≥~60%** = delta. Em downtime: SHOW + **fala de NPC com boca própria** = delta | Eco longo; tratar corpo/voz como “não-delta”; relógio em todo turno social |
 | N3 | No 4º turno **sem** SHOW e sem relógio → pressão do nó, se o momento for importante; senão da AGENDA | Mood eterno vazio. **Downtime vivo** (ombro, almoço, oficina) **não** é estagnação |
@@ -62,20 +62,20 @@ Os colchetes abaixo são **ordem interna (N13)**. Não imprimir como rótulos (`
 ## Esqueleto DOWNTIME / relacional (mesmo sítio)
 
 ```text
-[NPC SHOW: gesto que muda o lugar + fala que responde ao sentido]
+[NPC: o que a ficha faria agora. Fala, ato ou silêncio. Sem molde.]
 [A caminhada dele não se reescreve. O lugar muda.]
-[Ela não espera para ter corpo e vontade. Agenda de plot só se o relógio mudou]
+[Ela não espera o turno dele para ter vontade. Agenda de plot só se o relógio mudou]
 ```
 
 **Prosa:** o lugar muda. Anti-eco ≠ prosa zero. O piso de 3–6 linhas não é lista para preencher, nem teto da fala. Gesto ou frase que já entrou não volta no turno seguinte.
 
-**Anti-máquina:** sem *nome de regra* na ficção (`caderno`, `briefing`, `não é ordem`, “acordo 019”). Humor, medo, cansaço, recusa, piada = **obrigatório**. Bid relacional ≠ virar janela/plano. Não glosar.
+**Anti-máquina:** sem *nome de regra* na ficção (`caderno`, `briefing`, `não é ordem`, “acordo 019”). Humor, medo, cansaço, recusa ou piada entram se a pessoa os tem agora. Não são cota. Bid relacional ≠ virar janela/plano. Não glosar.
 
-**Boca — ramo antes da frase.** O ramo de cima não vaza. A ficha muda o vocabulário, não o ramo. Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. Um exemplo por ramo — copiar o corpo no meio, não o tamanho nem o assunto.
+**Boca — ramo antes da frase.** O ramo de cima não vaza. A ficha muda o vocabulário, não o ramo. Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. Um exemplo por ramo mostra um jeito de pessoa. Não copiar frase, sequência, molde, tamanho nem assunto.
 
 1. **Rádio / ops / combate.** Curta, seca, pessoa. Resultado primeiro. *“Contato no leste, abort no rádio. Eu na porta. Tu marca o tempo.”*
 2. **Pack social.** Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. O lugar da frase escolhe o ramo. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”* Sasha não devolve briefing. Lira fala pela ficha.
-3. **A sós.** Um assunto. Responde ao sentido, não a cada frase. Repetir as palavras dele não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. Modelo de fôlego (copia o corpo no meio; não copia o tamanho, o assunto nem esta cena): *Ela morde o sorriso e o joelho encosta no dele. “Para de ser bonzinho que eu acostumo.”* **Teste:** repetir as palavras dele falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa contam. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. As linhas de corpo são o lugar a mudar, não uma lista para preencher.
+3. **A sós.** Um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. Sem modelo para copiar. **Teste:** repetir o que ele disse, mesmo com outras palavras, falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa podem contar, e não são turno obrigatório. Não há molde de gesto, olhar, expressão, fala e lugar. O turno pode abrir na fala, no ato ou no silêncio. Não devolve o gesto dele ponto por ponto. Não inventa recusa, humor, afeto, conflito nem iniciativa só para variar. O mesmo selo de aceitar ou de recusar não volta em todo turno. Exemplo não se copia. O lugar não fecha o turno. Silêncio não pede gesto. Curta não é natural. Longa não é fundo. O grande pode ocupar mais. O pequeno fica pequeno. Variedade não é cota. Um traço do corpo não é o humor fixo. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. Lugar e gesto, quando entram, não são lista.
 
 “Três coisas” = ultimato, não teto de frase. Idle de arco = mundo/Tio, não a Valkirya virar CO.
 
@@ -83,7 +83,7 @@ Os colchetes abaixo são **ordem interna (N13)**. Não imprimir como rótulos (`
 | ---- | ---- | --- |
 | Ramo 1 — rádio / ops | curto, resultado | curto **deles** |
 | Ramo 2 — Pack social | pensa curto, fala gente | conversa; responde ao sentido |
-| Ramo 3 — a sós | corpo no meio da fala | um assunto; sem repetir as palavras dele |
+| Ramo 3 — a sós | fala, ato ou silêncio | um assunto; repetir o que ele disse, mesmo com outras palavras, não conta |
 
 Trava de turno: `[Voz: ramo antes da frase. Ryan pode cortar. NPC não copia o corte.]`
 
