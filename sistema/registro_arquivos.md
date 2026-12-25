@@ -59,7 +59,7 @@ Use esta tabela para saber **qual arquivo abrir** conforme o tipo de informaçã
 | Background Stitch (narrador) | `fichas/notas_narrador/stephania_stitch_background.md` | Backstory ≠ mesa; ≠ Doc Moreau (F04); vida, Vlad/Darius e contatos = §7–10; Nádia Oliveira ≠ Dr. Patch ≠ Nadia Chen |
 | Ficha Leopold (Rockerboy) | `fichas/rockerboy - leopold_habsbruck.md` | CI **6** · 62 stats · 100 skills · fashionware; rel [leopold_habsbruck_relacionamentos.md](../relacionamentos/leopold_habsbruck_relacionamentos.md); pulso `pulso_do_mundo/crew/leopold.md`; chama `imagens/leopold/prometheus_flame.jpg` |
 | Histórico de sessão | `logs/sessao_resumo_XXX.md` | Arquivos listados na seção "Arquivos Atualizados" de cada resumo |
-| Conversa da sessão (arquivo) | `logs/chats/sessao_NNN.md` | `[Finalizar]` + `scripts/exportar_chat.py`. Não é cânone. **Não** é boot. Não ler ao abrir chat |
+| Conversa da sessão (arquivo) | [logs/chats/sessao_NNN.md](../logs/chats/README.md) | `[Finalizar]` + `scripts/exportar_chat.py`. Não é cânone. **Não** é boot. Não ler ao abrir chat. O cabeçalho liga o resumo |
 | Rascunho de fato no meio da sessão | `logs/notas_sessao.md` | `[Anotar]` playbook L. Não é cânone. Finalizar lê e esvazia |
 | Detalhes de job / gig concluído | `logs/job_XXX_*.md` | `logs/sessao_resumo_*.md`, `consequencias/consequencias_persistentes.md`, `heat.md` |
 | Incidente narrativo marcante (combate, confronto) | `logs/incidente_XXX_*.md` | `consequencias/consequencias_persistentes.md`, `event_queue.md`, sessões |

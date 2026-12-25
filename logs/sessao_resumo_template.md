@@ -6,6 +6,7 @@
 **Jogador:** Ryan "Wireghost" Voss  
 **Narrador:** [Seu nome ou IA]  
 **Ruleset:** [ex. 1.4.0 · ver `sistema/versionamento_regras.md`]  
+**Conversa:** [chats/sessao_NNN.md](chats/sessao_NNN.md) — não é cânone, não entra no boot, não ler ao abrir chat
 
 ---
 

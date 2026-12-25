@@ -30,11 +30,59 @@ def share_id_from(raw: str) -> str:
     return text
 
 
+def summary_link(sessao: str) -> str:
+    return (
+        f"**Conversa:** [chats/sessao_{sessao}.md](chats/sessao_{sessao}.md) "
+        "— não é cânone, não entra no boot, não ler ao abrir chat\n"
+    )
+
+
+def ensure_summary_link(sessao: str) -> None:
+    path = REPO_ROOT / "logs" / f"sessao_resumo_{sessao}.md"
+    if not path.is_file():
+        print(f"resumo {sessao} ainda não existe; a linha fica para o rascunho")
+        return
+    text = path.read_text(encoding="utf-8")
+    if f"chats/sessao_{sessao}.md" in text:
+        return
+    line = summary_link(sessao)
+    lines = text.splitlines(keepends=True)
+    for i, raw in enumerate(lines):
+        if raw.startswith("**Ruleset:**"):
+            if not raw.endswith("\n"):
+                lines[i] = raw + "\n"
+            lines.insert(i + 1, line)
+            break
+    else:
+        for i, raw in enumerate(lines):
+            if raw.strip() == "---":
+                lines.insert(i, line + "\n")
+                break
+        else:
+            lines.append("\n" + line)
+    path.write_text("".join(lines), encoding="utf-8", newline="\n")
+
+
+def ensure_index(sessao: str) -> None:
+    readme = CHATS / "README.md"
+    text = readme.read_text(encoding="utf-8")
+    if f"sessao_{sessao}.md" in text:
+        return
+    row = (
+        f"| [sessao_{sessao}.md](sessao_{sessao}.md) "
+        f"| [{sessao}](../sessao_resumo_{sessao}.md) |\n"
+    )
+    lines = text.splitlines(keepends=True)
+    last_table = max(i for i, line in enumerate(lines) if line.startswith("|"))
+    lines.insert(last_table + 1, row)
+    readme.write_text("".join(lines), encoding="utf-8", newline="\n")
+
+
 def header(sessao: str, fonte: str) -> str:
     return (
         f"# Chat da sessão {sessao}\n\n"
-        "Não é cânone. Não entra no boot. Não ler ao abrir chat. "
-        f"O resumo é `logs/sessao_resumo_{sessao}.md`.\n\n"
+        "Não é cânone. Não entra no boot. Não ler ao abrir chat.\n"
+        f"- Resumo: [sessao_resumo_{sessao}.md](../sessao_resumo_{sessao}.md)\n"
         f"- Fonte: {fonte}\n"
         f"- Exportado em: {utc_now()}\n\n"
         "---\n\n"
@@ -85,6 +133,8 @@ def main() -> int:
         raise SystemExit(f"Já existe {dest}. Use --substituir para regravar.")
 
     dest.write_text(header(args.sessao, fonte) + body, encoding="utf-8", newline="\n")
+    ensure_summary_link(args.sessao)
+    ensure_index(args.sessao)
     print(dest.relative_to(REPO_ROOT))
     return 0
 
