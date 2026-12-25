@@ -2,6 +2,7 @@
 
 Não é cânone. Não entra no boot.
 
+- Resumo: [sessao_resumo_031.md](../sessao_resumo_031.md)
 - conversationId: `1e08a7a3-f959-4030-a0d7-36ad6033c404`
 - Criada: 2026-10-30T16:06:50.008Z
 - Alterada: 2026-10-31T13:54:07.399Z
