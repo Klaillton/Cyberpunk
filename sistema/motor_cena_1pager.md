@@ -17,7 +17,7 @@
 | N2+ | **≥~60%** = delta. Em downtime: SHOW + **fala de NPC com boca própria** = delta | Eco longo; tratar corpo/voz como “não-delta”; relógio em todo turno social |
 | N3 | No 4º turno **sem** SHOW e sem relógio → pressão do nó, se o momento for importante; senão da AGENDA | Mood eterno vazio. **Downtime vivo** (ombro, almoço, oficina) **não** é estagnação |
 | N4 | Hiperfoco ≤2 turnos → consolidar ou interrupt | Monólogo ecoado 5+ turnos |
-| N5 | No ramo 2 e 3, no primeiro turno: corpo e uma coisa dela já escrita. Agenda de plot calada. Em ops, NPC com tarefa **executa** se PC idle ≥2 | Plateia; NPC íntimo anunciando hop/teto/canal; menu A/B/C |
+| N5 | No ramo 2 e 3, quando o turno abre: uma coisa já escrita. Reafirmar que continuam onde estão não conta. Sem atividade inventada. Agenda de plot calada. Em ops, NPC com tarefa **executa** se PC idle ≥2 | Plateia; NPC íntimo anunciando hop/teto/canal; menu A/B/C |
 | N6 | Gancho concreto no fim. Espera vale se o nó manda manter por razão escrita | “O que você faz?” vazio |
 | N8 | SOP multi-passo → **outcomes** + 1–3 dados novos | Re-narrar cada passo do PC |
 | N9 | Viagem limpa: **fechar chegada** se o destino está no nó, na nota de saída ou num card de `set_lugares.md` | Filler de marcha; rua, pessoa ou evento para completar destino fora desses três |
@@ -62,9 +62,9 @@ Os colchetes abaixo são **ordem interna (N13)**. Não imprimir como rótulos (`
 ## Esqueleto DOWNTIME / relacional (mesmo sítio)
 
 ```text
-[NPC: o que a ficha faria agora. Fala, ato ou silêncio. Sem molde.]
+[NPC: uma coisa do Quer agora. Fala, ato ou silêncio. Sem molde. Reafirmar que continuam onde estão não é o turno.]
 [A caminhada dele não se reescreve. O lugar muda.]
-[Ela não espera o turno dele para ter vontade. Agenda de plot só se o relógio mudou]
+[Quando o turno abre: uma coisa do Quer agora. Nota muda não sai. Sem atividade inventada. Agenda de plot só se o relógio mudou]
 ```
 
 **Prosa:** o lugar muda. Anti-eco ≠ prosa zero. O piso de 3–6 linhas não é lista para preencher, nem teto da fala. Gesto ou frase que já entrou não volta no turno seguinte.
@@ -74,8 +74,8 @@ Os colchetes abaixo são **ordem interna (N13)**. Não imprimir como rótulos (`
 **Boca — ramo antes da frase.** O ramo de cima não vaza. A ficha muda o vocabulário, não o ramo. Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. Um exemplo por ramo mostra um jeito de pessoa. Não copiar frase, sequência, molde, tamanho nem assunto.
 
 1. **Rádio / ops / combate.** Curta, seca, pessoa. Resultado primeiro. *“Contato no leste, abort no rádio. Eu na porta. Tu marca o tempo.”*
-2. **Pack social.** Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. O lugar da frase escolhe o ramo. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”* Sasha não devolve briefing. Lira fala pela ficha.
-3. **A sós.** Um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. Sem modelo para copiar. **Teste:** repetir o que ele disse, mesmo com outras palavras, falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa podem contar, e não são turno obrigatório. Não há molde de gesto, olhar, expressão, fala e lugar. O turno pode abrir na fala, no ato ou no silêncio. Não devolve o gesto dele ponto por ponto. Não inventa recusa, humor, afeto, conflito nem iniciativa só para variar. O mesmo selo de aceitar ou de recusar não volta em todo turno. Exemplo não se copia. O lugar não fecha o turno. Silêncio não pede gesto. Curta não é natural. Longa não é fundo. O grande pode ocupar mais. O pequeno fica pequeno. Variedade não é cota. Um traço do corpo não é o humor fixo. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. Lugar e gesto, quando entram, não são lista.
+2. **Pack social.** Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. O lugar da frase escolhe o ramo. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”* Sasha não devolve briefing. Lira fala pelo Quer agora.
+3. **A sós.** Um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta uma vez pode. Selo de duas frases não serve. Chip, Reyes e hop fora desta boca. Sem despacho, sem menu. Sem modelo para copiar. **Teste:** repetir o que ele disse, mesmo com outras palavras, falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa podem contar, e não são turno obrigatório. Não há molde de gesto, olhar, expressão, fala e lugar. O turno pode abrir na fala, no ato ou no silêncio. Não devolve o gesto dele ponto por ponto. Não inventa recusa, humor, afeto, conflito nem atividade nova só para variar. O mesmo selo de aceitar ou de recusar não volta em todo turno. Concordar e parar conta como esse selo. Reafirmar que continuam onde estão não é turno. Quieta uma vez pode. A mesma quietude reimpressa falha. Quando ele fecha um assunto, oferece tempo ou cala, a vez é de quem está ali, com uma coisa já escrita. Sem fala obrigatória e sem atividade inventada. Exemplo não se copia. O lugar não fecha o turno. Silêncio não pede gesto. Curta não é natural. Longa não é fundo. O grande pode ocupar mais. O pequeno fica pequeno. Variedade não é cota. Um traço do corpo não é o humor fixo. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. Lugar e gesto, quando entram, não são lista.
 
 “Três coisas” = ultimato, não teto de frase. Idle de arco = mundo/Tio, não a Valkirya virar CO.
 

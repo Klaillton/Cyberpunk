@@ -33,7 +33,7 @@
 | 1 | Declarar: `Refresh contexto — tier-0.` |
 | 2 | Abrir **nesta ordem**: `logs/context_pack_atual.md` (incl. bloco **MOTOR** + **NORTE** + **AGENDA** + **META-ROTEIRO**) → `sistema/fatos_duros.md` → `sistema/vozes.md` (referência de boca) → (só se pack vazio/contraditório) `board/board_campanha.md`. |
 | 3 | Se local falhar: mesmos paths via **RAW**. |
-| 4 | **Proibido** neste comando: reler ficha completa, todos os relacionamentos, todos os `sessao_resumo_*`, pasta `pulso_do_mundo` inteira. `vozes.md` é a leitura de boca deste comando. |
+| 4 | **Proibido** neste comando: reler ficha completa, todos os relacionamentos, todos os `sessao_resumo_*`, pasta `pulso_do_mundo` inteira. `vozes.md` é a leitura de boca deste comando. Quando o turno abre, a vontade é o **Quer agora** de quem está no NOW. Uma coisa. Nota muda (fechado / já usado / a coisa) não sai na resposta. Não reler o chat pelo estilo. |
 | 5 | Responder **no formato fixo abaixo** (obrigatório) — **inclui linha Motor**. |
 | 6 | Se o jogador **não** pediu continue/ação no mesmo turno: perguntar se retoma a cena. |
 | 7 | Se o mesmo turno trouxer **ação de RP** após o refresh: (a) bloco refresh completo (b) narração **já no ramo da cena**. N1b só se a ação for rádio/ops/combate/viagem. **Proibido** ecoar o procedimento do jogador. |
@@ -50,7 +50,7 @@
 - Fato duro 2 (ex. F04 Stitch ≠ Doc): …
 - Motor: N1 sem eco · resultado-primeiro se OPERAÇÃO · AGENDA #… (1 linha do gancho ativo)
 - Meta-roteiro: regra lida. Nó atual: …
-- Vozes: `sistema/vozes.md` lido. Ramo da cena: … · ramos 2 e 3 = fala diegética e fluida, pode ter mais corpo
+- Vozes: `sistema/vozes.md` lido. Ramo da cena: … · Quer agora de quem está no NOW, uma coisa. A nota não sai nesta resposta.
 - Conflito detectado? Não | Sim — fonte vencedora: RAW/board/pack
 ```
 
