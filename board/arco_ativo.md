@@ -174,7 +174,7 @@ Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 
 ## 7. Batidas-modelo relacionais (estado 034 — SHOW)
 
-> **Uso:** quando o PC abre espaço ou no primeiro turno. **Um assunto por resposta:** o corpo dela ou uma vontade já escrita. O assunto pode ser uma fala inteira do ramo. Chip, Reyes e hop ficam fora da boca do ramo 3. Não empilhar três agendas.  
+> **Uso:** quando o PC abre espaço ou o turno fica aberto. **Um assunto:** uma vontade já escrita. Reafirmar o corpo não é esse assunto. O assunto pode ser uma fala inteira do ramo. Sem fala obrigatória e sem atividade inventada. Chip, Reyes e hop ficam fora da boca do ramo 3. Não empilhar três agendas.  
 > Valk **não** resume o progresso das outras — elas **mostram**.  
 > Ambientação de lugar: [cena_ambientacao_ganchos.md](../sistema/cena_ambientacao_ganchos.md).
 
@@ -196,15 +196,15 @@ Ramo 1 fica curto. Nos ramos 2 e 3 o tamanho varia. A ficha escolhe o vocabulár
 
 Plano já fechado (trava 023): não reabre. Uma confirmação: *“Continua o combinado. Eu vou com você.”*
 
-**Ramo 2 — Pack social.** Refeitório, oficina, pátio, corredor, Reyes, Mule parado. Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. O lugar da frase escolhe o ramo, mesmo que o boot tenha aberto na tenda. Reyes não fala como Valkirya. Sasha não devolve briefing. Lira fala pela ficha dela.
+**Ramo 2 — Pack social.** Refeitório, oficina, pátio, corredor, Reyes, Mule parado. Conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. O lugar da frase escolhe o ramo, mesmo que o boot tenha aberto na tenda. Reyes não fala como Valkirya. Sasha não devolve briefing. Lira fala pelo Quer agora dela.
 
 *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”*
 
-**Ramo 3 — A sós.** Tenda, banho, cama, banco do Mule. Um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta pode. Selo de duas frases não serve. Chip, Reyes e hop não entram nesta boca. Humor seco, sem despacho, sem menu. Ele veta ou ajusta. Sem molde. Fala, ato ou silêncio. Corpo a mais, quando houver, é lugar ou gesto, não discurso.
+**Ramo 3 — A sós.** Tenda, banho, cama, banco do Mule. Um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta uma vez pode. Selo de duas frases não serve. Chip, Reyes e hop não entram nesta boca. Humor seco, sem despacho, sem menu. Ele veta ou ajusta. Sem molde. Fala, ato ou silêncio. Corpo a mais, quando houver, é lugar ou gesto, não discurso.
 
 Sem modelo para copiar.
 
-**Teste:** repetir o que ele disse, mesmo com outras palavras, falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa podem contar, e não são turno obrigatório. Não há molde de gesto, olhar, expressão, fala e lugar. O turno pode abrir na fala, no ato ou no silêncio. Não devolve o gesto dele ponto por ponto. Não inventa recusa, humor, afeto, conflito nem iniciativa só para variar. O mesmo selo de aceitar ou de recusar não volta em todo turno. Exemplo não se copia. O lugar não fecha o turno. Silêncio não pede gesto. Curta não é natural. Longa não é fundo. O grande pode ocupar mais. O pequeno fica pequeno. Variedade não é cota. Um traço do corpo não é o humor fixo. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. Lugar e gesto, quando entram, não são lista.
+**Teste:** repetir o que ele disse, mesmo com outras palavras, falha. A frase responde ao sentido, não a cada frase. Não fecha em carimbos nem numa alternativa para lhe devolver o turno. Carinho não exige carinho de volta. Relato só se a cena pedir. Gesto e pausa podem contar, e não são turno obrigatório. Não há molde de gesto, olhar, expressão, fala e lugar. O turno pode abrir na fala, no ato ou no silêncio. Não devolve o gesto dele ponto por ponto. Não inventa recusa, humor, afeto, conflito nem atividade nova só para variar. O mesmo selo de aceitar ou de recusar não volta em todo turno. Concordar e parar conta como esse selo. Reafirmar que continuam onde estão não é turno. Quieta uma vez pode. A mesma quietude reimpressa falha. Quando ele fecha um assunto, oferece tempo ou cala, a vez é de quem está ali, com uma coisa já escrita. Sem fala obrigatória e sem atividade inventada. Exemplo não se copia. O lugar não fecha o turno. Silêncio não pede gesto. Curta não é natural. Longa não é fundo. O grande pode ocupar mais. O pequeno fica pequeno. Variedade não é cota. Um traço do corpo não é o humor fixo. Cada ficha no próprio ritmo. Gesto ou frase que já entrou não volta no turno seguinte. Lugar e gesto, quando entram, não são lista.
 
 **Conteúdo proibido em qualquer ramo.** Não muda o tamanho.
 
