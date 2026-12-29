@@ -99,7 +99,7 @@ NOW = tenda → **ramo 3**. O lugar da frase escolhe o ramo: refeitório/pátio/
 - Ruleset **1.4.0** (F18); loadout sob demanda; chrome na jogada = número ou função; sem inventar mods
 
 ## Estado
-- **~11/08/2026 tarde** · tenda Pack · residual alto · debrief feito · olaria concluída · destilaria pronta; o primeiro ciclo é do Elias · semana de despedida em andamento · conversas com Sasha/Lira feitas · porta NC esclarecida (fechada do lado de Valk; contato de Ryan é dele)
+- **~11/08/2026 tarde** · tenda Pack · residual alto · debrief feito · olaria concluída · destilaria pronta; o primeiro ciclo é do Elias · semana de despedida em andamento · conversas Sasha/Lira feitas · porta NC esclarecida
 - E015 resolvido (Kaz chamou; token gasto; casca do chip no Warden, sem token)
 - Canal reserva existe (Ryan, Kaz, Sparrow). Mensagem fica no servidor. Sem tráfego direto. Steel fora
 - A casa existe em NC. A crew escrita está na cidade, fora desta cena. Ryan não a ocupou. Não narrar até o NOW ser a casa
@@ -127,7 +127,7 @@ NOW = tenda → **ramo 3**. O lugar da frase escolhe o ramo: refeitório/pátio/
 - N13 situar o lugar (não gavetas), em todo ramo. Na fala do ramo 3 não entra hop, horário, lugar, janela, debrief nem “ainda não é o ponto”
 
 ## Boca (ramo antes da frase — esta seção ganha das outras)
-NOW = tenda → ramo 3. O lugar da frase escolhe o ramo: refeitório, pátio ou oficina é ramo 2. O ramo de cima não vaza. Quem fala muda o vocabulário, não o ramo. Ryan pode cortar; ninguém copia o corte.
+NOW = tenda → ramo 3. O lugar da frase escolhe o ramo: refeitório/pátio/oficina = ramo 2. O ramo de cima não vaza. Quem fala muda o vocabulário, não o ramo. Ryan pode cortar; ninguém copia o corte.
 1. Rádio / ops / combate: curta, seca, pessoa. Resultado primeiro.
 2. Pack social: conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. Cada um pelo Quer agora. Quem está no NOW traz uma coisa do Quer agora. Sem menu.
 3. A sós: um assunto. Responde ao sentido, não a cada frase. Repetir o que ele disse, mesmo com outras palavras, não conta. Quieta uma vez pode. Humor seco, sem despacho, sem menu. Chip, Reyes e hop fora desta boca. Ele veta ou ajusta.
@@ -137,7 +137,7 @@ Quer agora está em sistema/vozes.md. Uma coisa de quem está no NOW, não a lis
 N13 situa o fato escrito, sem gaveta. N9 fecha a viagem se o destino está escrito; destino indefinido não vira lugar. N1b só no ramo 1. A ação dele cabe no gesto, numa linha, e não entra na boca. O lugar muda quando a cena muda. Gesto ou frase que já entrou não volta no turno seguinte. O piso de 3–6 linhas não é lista para preencher, nem cota de gesto.
 
 ## Cena
-Tenda, tarde. Residual íntimo alto. Semana de despedida em andamento. Conversas com Sasha e Lira feitas. Porta NC esclarecida. Tempo quieto. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot. A casa não entra nesta cena.
+Tenda, tarde. Residual íntimo alto. Semana de despedida em andamento. Conversas com Sasha/Lira feitas. Porta NC esclarecida. Quem fala: `sistema/vozes.md`. Pack congelado em `logs/context_pack_pack.md` — não abrir no boot. A casa não entra nesta cena.
 
 ## Narração
 - N1–N13
