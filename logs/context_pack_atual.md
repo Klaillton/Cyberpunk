@@ -1,9 +1,9 @@
 # Context Pack atual (tier-0)
 
 **Finalidade:** único arquivo **mínimo** que a IA deve ler/re-ler para não esquecer o estado.  
-**Gerado após:** sessão **035** · **Próxima:** **036** (`sessao_resumo_036.md`)  
+**Gerado após:** sessão **036** · **Próxima:** **037** (`sessao_resumo_037.md`)  
 **Branch:** `feature/linha-estavel`  
-**Atualizado:** ~11 de Agosto de 2026 (manhã) — refeitório · Pack
+**Atualizado:** ~11 de Agosto de 2026 (tarde) — tenda · Pack
 
 > **Não é o board.** Detalhe em `board/board_campanha.md`.  
 > **Arco + off-screen (L1):** [board/arco_ativo.md](../board/arco_ativo.md) — sob demanda / se estagnar.  
@@ -40,17 +40,17 @@ Detalhe: [motor_cena_1pager.md](../sistema/motor_cena_1pager.md) · N13: [diretr
 | Campo | Valor |
 | ----- | ----- |
 | Data in-game | **~11/08/2026** |
-| Período | Manhã |
+| Período | Tarde |
 | Região | **Pack Badlands** |
-| Local específico | Refeitório. Residual íntimo alto. Decisão de ficar mais uma semana para despedir direito do pessoal (incluindo Sasha/Lira). Ryan saindo para falar com as meninas. |
+| Local específico | Tenda. Residual íntimo alto. Conversas com Sasha/Lira feitas. Porta NC esclarecida. Semana de despedida em andamento. |
 | Facção / base local | Pack |
-| Cena / gancho | Semana de despedida. Café no refeitório. Ryan na frente para conversar com Sasha e Lira. |
-| Prioridade | (1) Despedida da semana (2) Falar com Sasha/Lira (3) Partida quando a semana acabar |
-| Segredos ativos | Casas modulares — pack geral sem revelação completa. Convite NC a Sasha/Lira fechado por Valkirya: sabem ela e o Ryan. Sasha e Lira não ouviram |
+| Cena / gancho | Semana de despedida. Tempo quieto na tenda. Partida ao fim da semana é dele. |
+| Prioridade | (1) Semana de despedida (2) Tempo no Pack (3) Partida ao fim da semana |
+| Segredos ativos | Casas modulares — pack geral sem revelação completa. Porta NC a Sasha/Lira fechada por Valkirya (lado dela); contato de Ryan é dele. |
 
 ### SET NOW
 
-Refeitório. Residual alto. Warden perto (tenda). Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Olaria prática na oficina. Destilaria pronta; o primeiro ciclo é do Elias. Semana de despedida combinada. Ryan saindo para falar com Sasha/Lira. A casa em NC não se narra aqui.
+Tenda. Residual alto. Warden perto. Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Olaria prática na oficina. Destilaria pronta; o primeiro ciclo é do Elias. Semana de despedida em andamento. Conversas Sasha/Lira feitas. Porta NC esclarecida. A casa em NC não se narra aqui.
 
 Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** abrir no boot nem no Refresh.
 
@@ -60,15 +60,15 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 
 | Horizonte | Norte |
 | --------- | ----- |
-| **Curto** (hoje / sessão) | Semana de despedida no Pack. Falar com Sasha/Lira. Partida quando a semana acabar. |
+| **Curto** (hoje / sessão) | Semana de despedida no Pack (em andamento). Partida quando a semana acabar. |
 | **Médio** (1–3 sessões) | Canal reserva com Kaz e Sparrow. Crew e safehouse em NC, fora desta cena. |
 | **Longo** (campanha) | Pack casas/Node/olaria. Doc E011. Crew NC. |
 | **Fora agora** | Base militar. Raid Cutter. Reabrir jantar 023 / SOP Condor / caixa 101 / canyon. |
 
-### Cena de abertura sugerida (036)
+### Cena de abertura sugerida (037)
 
-**Não continuar o chat da 035.**  
-11/08 manhã, refeitório. Residual íntimo alto. Decisão de ficar mais uma semana para despedida. Ryan saindo para falar com Sasha e Lira. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
+**Não continuar o chat da 036.**  
+11/08 tarde, tenda. Residual íntimo alto. Semana de despedida em andamento. Conversas com Sasha/Lira feitas. Porta NC esclarecida. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
 
 ---
 
@@ -77,14 +77,14 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 | # | Gancho (1 linha) | Quem age se idle | Se Ryan idle / mood ≥3 turnos → o narrador faz |
 | - | ---------------- | ---------------- | ---------------------------------------------- |
 | 1 | Semana de despedida | Valk / Pack | Corpo ou uma coisa já dela. Sem discurso de despedida formal. |
-| 2 | Conversar com Sasha e Lira | Ryan | Se ele não for, elas aparecem no lugar onde já estão. |
+| 2 | Tempo no Pack | Ryan | Se ele não sair, o Pack continua. |
 | 3 | Partida ao fim da semana | ninguém cobra | Se ele nomear um destino já escrito, a viagem fecha nesse destino. |
 
 | Campo | Valor |
 | ----- | ----- |
 | **Modo atual** | Despedida Pack |
 | **Turnos sem delta (estimado)** | 0 |
-| **Região / local (NOW)** | Pack · refeitório |
+| **Região / local (NOW)** | Pack · tenda |
 | **Arco L1** | Debrief feito · olaria prática · destilaria pronta · semana de despedida · [arco_ativo.md](../board/arco_ativo.md) |
 
 ## META-ROTEIRO (regra estável)
@@ -120,11 +120,11 @@ Vida já na ficha, e viagem cujo destino já está escrito, não ganham nó chei
 
 Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § rotina. Debrief fechado.
 
-**Estado.** Fato: 11/08 manhã, refeitório. Residual alto. Decisão de ficar mais uma semana no Pack para despedir direito do pessoal (Sasha/Lira inclusive). Ryan saindo para falar com as meninas. Debrief Reyes feito. Olaria de cinco câmaras concluída. Destilaria pronta; o primeiro ciclo é do Elias. Canal reserva existe, não usado. Oculto, fora da boca: a casa em NC existe; a crew escrita está na cidade, cada um na própria rotina; o Ryan não a ocupou. Indefinido: o que acontece na semana, como se despede de cada um, quando parte de fato, como viaja, quem está na casa quando o NOW for a casa.
+**Estado.** Fato: 11/08 tarde, tenda. Residual alto. Conversas com Sasha/Lira feitas. Porta NC esclarecida (fechada do lado de Valk; contato de Ryan é dele). Semana de despedida em andamento. Debrief Reyes feito. Olaria de cinco câmaras concluída. Destilaria pronta; o primeiro ciclo é do Elias. Canal reserva existe, não usado. Oculto, fora da boca: a casa em NC existe; a crew escrita está na cidade, cada um na própria rotina; o Ryan não a ocupou. Indefinido: o que acontece no resto da semana, quando parte de fato, como viaja, quem está na casa quando o NOW for a casa.
 
-**Motor.** A cena existe porque o ciclo no Pack fechou e eles decidiram ficar mais uma semana para despedida. Falar com Sasha/Lira, despedir do pessoal ou partir antes são dele. Não escrever o que ele pensa, sente, responde ou faz. Se ele nomear um destino já escrito, a viagem fecha nesse destino: paisagem, calor e trânsito. Emboscada, pane, chamado do Kaz e job não estão no nó. Night City sem lugar nomeado não vira rua: dizer uma vez e parar. A casa só entra no NOW quando ele chegar nela. Até lá não se narra. Na chegada, a planta manda: residência, privacidade por divisão, ninguém à espera na sala, oficina e medbay com convite. A planta abre só quando o NOW for a casa.
+**Motor.** A cena existe porque o ciclo no Pack fechou e eles decidiram ficar mais uma semana para despedida. Despedir do pessoal ou partir antes são dele. Não escrever o que ele pensa, sente, responde ou faz. Se ele nomear um destino já escrito, a viagem fecha nesse destino: paisagem, calor e trânsito. Emboscada, pane, chamado do Kaz e job não estão no nó. Night City sem lugar nomeado não vira rua: dizer uma vez e parar. A casa só entra no NOW quando ele chegar nela. Até lá não se narra. Na chegada, a planta manda: residência, privacidade por divisão, ninguém à espera na sala, oficina e medbay com convite. A planta abre só quando o NOW for a casa.
 
-**Porta.** Aberta. `refeitório`. Pack presente.
+**Porta.** Aberta. `tenda`. Pack presente fora.
 
 **Saída.** Nenhuma obrigatória.
 
@@ -139,7 +139,7 @@ Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § rotina.
 
 ### Boca (boot — ramo antes da frase)
 
-NOW = refeitório → **ramo 2**. O lugar da frase escolhe o ramo: tenda a sós é **ramo 3**. Residual íntimo **alto**. Chat **023** não se herda.
+NOW = tenda → **ramo 3**. O lugar da frase escolhe o ramo: refeitório/pátio/oficina = **ramo 2**. Residual íntimo **alto**. Chat **023** não se herda.
 
 1. **Rádio / ops / combate** — curta, seca, pessoa. Resultado primeiro. *“Contato no leste, abort no rádio. Eu na porta. Tu marca o tempo.”*
 2. **Pack social** — conversa. Responde ao sentido, não a cada frase. Pode ignorar um detalhe, cortar ou voltar ao que lhe pegou. Pode ter mais corpo. Cada um pelo Quer agora. Reyes: *“Camp eu não tenho. Corredor, sim. O céu amanhã me diz onde corto — um, não um raid. Tu some de novo no mesmo dia. A 101 não é minha estrada.”*
@@ -147,7 +147,7 @@ NOW = refeitório → **ramo 2**. O lugar da frase escolhe o ramo: tenda a sós 
 
 Quem fala muda o vocabulário, não o ramo. “Três coisas”, “sem isso eu não topo”, “eu decido”, “herói” e tom de CO são conteúdo proibido — não escolhem o tamanho. 019 = **perguntar uma vez** antes de vetar. Detalhe: [arco_ativo §7.1](../board/arco_ativo.md).
 
-**Quem está nesta boca:** Valkirya, ramo 2. Quieta, direta. Residual alto. Não chama de herói (F15). O querer está no **Quer agora** de [vozes.md](../sistema/vozes.md). Uma coisa, não a lista. A nota (fechado / já usado / a coisa) não sai na resposta. Reyes, Sasha, Lira, Tio e Rusty ficam no Pack, cada um com o seu.
+**Quem está nesta boca:** Valkirya, ramo 3. Quieta, direta. Residual alto. Não chama de herói (F15). O querer está no **Quer agora** de [vozes.md](../sistema/vozes.md). Uma coisa, não a lista. A nota (fechado / já usado / a coisa) não sai na resposta. Reyes, Sasha, Lira, Tio e Rusty ficam no Pack, cada um com o seu.
 
 ---
 
@@ -190,22 +190,10 @@ Lista completa: [fatos_duros.md](../sistema/fatos_duros.md).
 | **E019** | Olaria — estrutura de cinco câmaras concluída na oficina (serpentina residual). Técnica de peças com o Pack. |
 | **E012** | Casas interno / revelação pack |
 | **Destilaria** | Alívio + disco prontos. Primeiro ciclo sob Elias. Ryan não precisa ficar. |
-| **Semana de despedida** | Combinada. Ryan vai falar com Sasha/Lira. |
+| **Semana de despedida** | Em andamento. Conversas com Sasha/Lira feitas. |
 
 ---
 
-## O que acabou de acontecer (035 — 1 parágrafo)
+## O que acabou de acontecer (036 — 1 parágrafo)
 
-10/08 noite residual na tenda. 11/08 manhã: acordar colados, conversa sobre partida, decisão de ficar mais uma semana para despedir direito do pessoal (Sasha/Lira inclusive). Café no refeitório. Ryan sai na frente para falar com as meninas.
-
-Detalhe: [sessao_resumo_035.md](sessao_resumo_035.md)
-
----
-
-## Confirmação de boot (formato fixo)
-
-```
-Boot OK · ~11/08/2026 manhã · refeitório Pack · Valk = residual · boca ramo 2 (Pack social; tenda = ramo 3) · debrief feito · olaria concluída · destilaria com Elias · semana de despedida · Ryan saindo para falar com Sasha/Lira · canal reserva · próximo resumo: 036 · Ruleset 1.4.0
-```
-
-Hierarquia: **RAW/repo > sandbox > memória de chat**.
+11/08 manhã: conversas com Lira (pátio) e Sasha (oficina). Residual positivo. Porta NC fechada por Valk reconhecida. Manhã casual. Almoço com Valk, tenda, intimidade. Pós: esclarecimento — porta fechada do lado dela; contato de Ryan é dele. Tempo quieto. Semana continua.
