@@ -5,7 +5,7 @@
 **Última atualização:** 26 de Setembro de 2026
 
 > Tabela resumida também em [instrucoes_projeto.md](instrucoes_projeto.md).  
-> Tier-0: [logs/context_pack_atual.md](../logs/context_pack_atual.md) · [fatos_duros.md](fatos_duros.md).
+> Tier-0: [logs/context_pack_atual.md](../logs/context_pack_atual.md) · [fatos_duros.md](fatos_duros.md) · [vozes.md](vozes.md). O **Quer agora** de quem está no NOW é a vontade do turno.
 
 ---
 
