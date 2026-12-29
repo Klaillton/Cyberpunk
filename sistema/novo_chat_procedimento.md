@@ -3,7 +3,7 @@
 **Finalidade:** Abrir um chat novo sem perda de continuidade, com estado canônico no GitHub e um **handoff** colável.  
 **Última atualização:** 29 de Julho de 2026  
 **Playbook do comando:** [comandos_jogador.md](comandos_jogador.md) § D  
-**Tier-0:** [logs/context_pack_atual.md](../logs/context_pack_atual.md)  
+**Tier-0:** [logs/context_pack_atual.md](../logs/context_pack_atual.md) · [fatos_duros.md](fatos_duros.md) · [vozes.md](vozes.md)  
 **Narração:** [diretrizes_narrador.md](diretrizes_narrador.md) §7.1 (Motor de cena N1–N7)
 
 ---

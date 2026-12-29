@@ -49,6 +49,7 @@ O mundo é definido exclusivamente pelos arquivos do repositório (branch `featu
 
 - `logs/context_pack_atual.md` ← **primeiro** a ler / re-ler (NOW + **NORTE** + AGENDA)
 - `sistema/fatos_duros.md` ← fatos que não se inventam
+- `sistema/vozes.md` ← boca. O **Quer agora** de quem está no NOW é a vontade do turno. Uma coisa. Não abre ficha nem relacionamento para isto
 - `sistema/comandos_jogador.md` ← playbooks de comandos
 
 **Demais (sob demanda / cena):**
@@ -138,13 +139,14 @@ Consulta por tier. O boot carrega o tier-0; o resto entra sob demanda:
 | --------------------------------------------------- | --------------------------------------------------- | ----------------------------------- |
 | `logs/context_pack_atual.md`                        | Tier-0 (boot)                                       | NOW, NORTE, AGENDA                  |
 | `sistema/fatos_duros.md`                            | Tier-0 (boot)                                       | Fatos que o pack não cobre          |
+| `sistema/vozes.md`                                  | Tier-0 (boot), a seguir aos fatos duros             | Boca. O **Quer agora** de quem está no NOW é a vontade do turno. Uma coisa |
 | `sistema/registro_arquivos.md`                      | Sempre                                              | Índice e guia de consulta cruzada   |
 | `board/board_campanha.md`                           | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Estado atual da campanha        |
 | `consequencias/consequencias_persistentes.md`       | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Impactos de longo prazo         |
 | `sistema/dashboard_contexto.md`                     | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Resumo rápido do estado atual   |
 | `relacionamentos/mapa_relacional_geral.md`          | Sob demanda (tier-1: só da cena, ou se o pack divergir) | Hub de personagens e relações   |
 | Fichas (`fichas/`)                                  | Quando relevante            | Informações mecânicas do personagem |
-| Relacionamentos (`relacionamentos/`)                | Quando houver interação     | Dinâmicas entre personagens         |
+| Relacionamentos (`relacionamentos/`)                | Estado estável, sob demanda | O turno aberto não abre esta pasta. A vontade é o Quer agora |
 | Facções (`facoes/`)                                 | Quando relevante            | Contexto de grupos e corporações    |
 | `sistema/pulso_procedimento.md` + `pulso_do_mundo/` | Ao passar **1 dia in-game** | Simulação off-screen do pack e NPCs |
 

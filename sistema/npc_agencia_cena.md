@@ -21,7 +21,7 @@
 | **Delegação executa** | Se Ryan **delegou** uma tarefa ("Valk, planeje X"), o NPC **entrega o plano** — não devolve o trabalho disfarçado de pergunta. |
 | **Anti-loop** | Se a mesma pergunta/opções A/B/C já apareceu **2×** na sessão, na 3ª o narrador avança só com tarefa delegada ou reação escrita no nó. Sem isso, o estado muda por condição já escrita, ou se mantém pela razão já escrita. Não nasce decisão nova. |
 | **Anti-plateia** | Após **2 turnos** só observando sem ação, o NPC **age** com tarefa ou reação já escrita. Sem isso, não nasce decisão. |
-| **Vida quando o turno abre** | Ramo 2 e 3: quando ele fecha um assunto, oferece tempo ou cala, o NPC presente traz uma coisa sua já escrita na ficha ou no cartão de vozes. Uma. Sem molde. Sem atividade inventada. Sem fala obrigatória. Os 2 turnos acima são para ops, não para esperar ter vontade. |
+| **Vida quando o turno abre** | Ramo 2 e 3: quando ele fecha um assunto, oferece tempo ou cala, o NPC presente traz uma coisa do Quer agora, em [vozes.md](vozes.md). Uma. Sem molde. Sem atividade inventada. Sem fala obrigatória. Os 2 turnos acima são para ops, não para esperar ter vontade. |
 | **Agenda não congela (N5)** | Em ops, tarefa aberta na AGENDA + PC passivo ≥2 turnos → NPC **executa** e o PC só percebe o resultado. No ramo 2 e 3 a agenda de plot fica calada; a vida quando o turno abre não espera esses 2 turnos. |
 | **Cena solo** | Sem NPC presente: pressão = AGENDA (mundo, drones, tempo, rádio se canal plausível) — não “inventa plateia”. |
 
@@ -134,7 +134,7 @@ Ryan pergunta a Elias; **Elias e Tio Gringo** resolvem a peça entre si enquanto
 | Pergunta a Elias, responde outro NPC | Quem foi nomeado responde; outros só se intercalarem de forma natural |
 | Troca longa estilo novela sem input | Limitar a 1–2 falas NPC↔NPC por turno (salvo `[Agência NPC]` explícito) |
 | Decisão que contradiz board / F11 / L03 | Consultar [board](../board/board_campanha.md) e [fatos_duros.md](fatos_duros.md) |
-| **Plateia eterna** (NPC só observa o PC) | Ramo 2 e 3: quando o turno abre, uma coisa já escrita. Reafirmar que continuam onde estão não conta. Ops: anti-plateia no 3º turno |
+| **Plateia eterna** (NPC só observa o PC) | Ramo 2 e 3: quando o turno abre, uma coisa do Quer agora. Reafirmar que continuam onde estão não conta. Ops: anti-plateia no 3º turno |
 | **Eco do monólogo** do PC sem delta | N1–N4 do Motor de cena; consolidar ou interrupt |
 | Pressão de **outro local** sem canal | Reescrever AGENDA ao mudar de local. Sem canal, quem está na cena não fica sabendo. |
 
@@ -148,7 +148,7 @@ Regras são genéricas. Tabela = **exemplos de documentação**, não hardcode.
 | -------- | ---------- | -------------------------- |
 | Pack / acampamento | Hiperfoco em diagrama/projeto (3º turno) | Companheira com tarefa aberta **executa** (ex. alinhar rotina com o líder) e deixa recado; 1 pergunta útil **ou** compressão do projeto (N4) |
 | Night City | Mood num bar / motel (3º turno) | Fixer manda mensagem / deadline do job; crewmate resolve micro-logística e volta com **fato** |
-| Estrada / base / recon | Silêncio no veículo ou overwatch | Corpo da estrada ou uma coisa já escrita. Relógio de plot só se mudou, e o plot não entra na fala do ramo 3 |
+| Estrada / base / recon | Silêncio no veículo ou overwatch | Corpo da estrada ou uma coisa do Quer agora. Relógio de plot só se mudou, e o plot não entra na fala do ramo 3 |
 
 ### 8.1 Regressão — monólogo de projeto (anti-eco)
 

@@ -137,7 +137,7 @@ Sempre mostre mudanças propostas antes de aplicar (playbook C passo 5–6). Atu
 
 | Preciso de…     | Arquivo                                                                              |
 | --------------- | ------------------------------------------------------------------------------------ |
-| **Tier-0 / anti-esquecimento** | `logs/context_pack_atual.md` + `sistema/fatos_duros.md` + `comandos_jogador.md` |
+| **Tier-0 / anti-esquecimento** | `logs/context_pack_atual.md` + `sistema/fatos_duros.md` + `sistema/vozes.md` + `comandos_jogador.md` |
 | Índice completo | `sistema/registro_arquivos.md`                                                       |
 | Situação agora  | `board/board_campanha.md`                                                            |
 | Resumo rápido   | `sistema/dashboard_contexto.md` (não substitui context pack)                         |
