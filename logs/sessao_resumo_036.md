@@ -6,7 +6,7 @@
 **Jogador:** Ryan "Wireghost" Voss  
 **Narrador:** IA  
 **Ruleset:** 1.4.0  
-**Conversa:** sem histórico  
+**Conversa:** [chats/sessao_036.md](chats/sessao_036.md) — não é cânone, não entra no boot, não ler ao abrir chat  
 
 ---
 

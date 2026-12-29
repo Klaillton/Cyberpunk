@@ -30,7 +30,8 @@ O número no fim da conversa, depois de "próximo resumo", é a sessão seguinte
 | [sessao_033.md](sessao_033.md) | [033](../sessao_resumo_033.md) |
 | [sessao_034.md](sessao_034.md) | [034](../sessao_resumo_034.md) |
 | [sessao_035.md](sessao_035.md) | [035](../sessao_resumo_035.md) |
+| [sessao_036.md](sessao_036.md) | [036](../sessao_resumo_036.md) |
 
 012, 015 e 016 não têm conversa própria. Ficaram no chat anterior. I–III não estão neste diretório.
 
-`fluidez-de-dialogo.md`, `opiniao-foto-crew.md`, `edicao-foto-quarteto.md`, `emilia-echo-rivera-media-b3079b15.md`, `drones-aves-mimetizadas-a4525048.md`, `ryan-s-music-playlist-for-emotional-scenes-4d8ac40d.md`, `atirador-designado-vs-anti-material-51619c4f.md` e `night-city-xxv-old.md` não fecham um resumo. `night-city-xxvi.md` ainda está aberto.
+`fluidez-de-dialogo.md`, `opiniao-foto-crew.md`, `edicao-foto-quarteto.md`, `emilia-echo-rivera-media-b3079b15.md`, `drones-aves-mimetizadas-a4525048.md`, `ryan-s-music-playlist-for-emotional-scenes-4d8ac40d.md`, `atirador-designado-vs-anti-material-51619c4f.md` e `night-city-xxv-old.md` não fecham um resumo. A conversa XXVI fechou a sessão 036 e está em `sessao_036.md`.
