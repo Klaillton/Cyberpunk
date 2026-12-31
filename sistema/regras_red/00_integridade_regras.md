@@ -1,28 +1,35 @@
 ---
 version: 1.4.0
 status: stable
-last_updated: 2026-10-03
+last_updated: 2026-12-29
 source: Cyberpunk RED core (resumo operacional) + house rules da campanha
 ---
 
 # Integridade das regras
 
 **Finalidade:** hierarquia, cutoff e proibições.  
-**SoT RAW:** `base/Cyberpunk Red.pdf` (em dúvida, abrir o livro).  
-**Resumos em `regras_red/`** = atalhos de mesa/IA — **não** substituem o core book.
+**Livro:** `base/Cyberpunk Red.pdf` (em dúvida, abrir o PDF).  
+**Resumos em `regras_red/`** = atalhos de mesa/IA — **não** substituem o livro nem a house rule.
 
 ---
 
 ## 1. Hierarquia
 
+Autoridade da mesa, a mesma de H-IA-01 em [instrucoes_projeto.md](../instrucoes_projeto.md):
+
 ```text
-1. RAW (Cyberpunk RED core + DLCs usados na mesa)
-2. HOUSE RULES (sistema/house_rules/) — explícitas
-3. DECISÃO PROVISÓRIA (só na sessão; vira house rule só se o jogador confirmar no Finalizar)
+1. Ficha, loadout e fatos_duros — o que a pessoa tem e o que já aconteceu
+2. House rules escritas e versionamento_regras.md — o que a campanha mudou no livro
+3. Decisão provisória desta sessão — perde para 1 e 2; ganha ao livro até o Finalizar
+4. O livro (core + DLCs usados) — onde a campanha não mudou
+5. Memória da IA — não é autoridade
 ```
 
-Em conflito: **nível superior vence**.  
-Provisório **não** se cola silenciosamente no RAW.
+Ficha e `fatos_duros` mandam no estado. A jogada resolve-se em 2–4. Fato fechado não reabre mecânica: logs já escritos ficam como foram (H-RET-01). Correção mecânica vale da sessão seguinte, a pedido, com diff.
+
+Provisória não se cola ao livro nem a uma house rule. Se o jogador não confirmar no Finalizar, na sessão seguinte vale o que já estava escrito.
+
+Isto não é a ordem das cópias. No boot, o arquivo do repo (ou o RAW do GitHub) ganha ao sandbox e à memória do chat. Aí RAW é o arquivo, não o livro.
 
 ---
 
@@ -37,7 +44,7 @@ Provisório **não** se cola silenciosamente no RAW.
 | **Versão atual** | [versionamento_regras.md](../versionamento_regras.md) |
 
 ```text
-PASSADO (≤016) → CANON CONSOLIDADO → REGRAS v1.0.0 → FUTURO (017+)
+001–016 intactos. 017–028 ficam em 1.3.0. 029+ usa 1.4.0.
 ```
 
 ---
@@ -106,6 +113,7 @@ Auditoria combates 001–016 (OBSERVAÇÃO): [auditoria_combates_canonicos.md](.
 ### 1.4.0 — 2026-10-03
 
 - Chrome entra na jogada. Sem retcon das sessões já resumidas em 1.3.0.
+- 2026-12-29: hierarquia alinhada a H-IA-01. O diagrama do cutoff deixa de dizer v1.0.0 para 017+. O ruleset não muda.
 
 ### 1.3.0 — 2026-08-07
 

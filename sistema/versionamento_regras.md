@@ -21,25 +21,35 @@
 
 | Arquivo | Versão | Data |
 | ------- | ------ | ---- |
-| `regras_red/00_integridade_regras.md` | 1.4.0 | 2026-10-03 |
+| `regras_red/00_integridade_regras.md` | 1.4.0 | 2026-12-29 |
 | `regras_red/01_core.md` | 1.1.0 | 2026-10-03 |
-| `regras_red/02_combate.md` | 1.2.0 | 2026-10-03 |
-| `regras_red/03_ferimentos.md` | 1.2.0 | 2026-10-03 |
+| `regras_red/02_combate.md` | 1.2.1 | 2026-12-29 |
+| `regras_red/03_ferimentos.md` | 1.2.1 | 2026-11-21 |
 | `regras_red/04_armas.md` | 1.0.0 | 2026-08-07 |
-| `regras_red/05_cyberware.md` | 1.2.0 | 2026-10-03 |
+| `regras_red/05_cyberware.md` | 1.2.1 | 2026-11-21 |
 | `regras_red/06_skills.md` | 1.1.0 | 2026-10-03 |
-| `regras_red/07_roles.md` | 1.0.3 | 2026-09-09 |
+| `regras_red/07_roles.md` | 1.0.4 | 2026-10-11 |
 | `regras_red/08_techie.md` | 1.0.0 | 2026-08-07 |
-| `regras_red/09_veiculos.md` | 1.1.0 | 2026-10-03 |
+| `regras_red/09_veiculos.md` | 1.1.1 | 2026-10-11 |
 | `regras_red/10_netrunning.md` | 1.0.1 | 2026-10-03 |
 | `regras_red/11_referencia.md` | 1.1.0 | 2026-10-03 |
-| `house_rules/regras_campanha.md` | 1.2.0 | 2026-08-07 |
+| `house_rules/regras_campanha.md` | 1.2.1 | 2026-12-29 |
 
 **Loadout:** `fichas/ryan_loadout.md`
 
 ---
 
 ## Changelog
+
+### Documental — 2026-12-29
+
+O ruleset continua **1.4.0**. Sem regra nova e sem retcon de resumo.
+
+- Hierarquia em `00_integridade_regras.md` alinhada a H-IA-01. A versão desse arquivo continua 1.4.0.
+- Cutoff das house rules: 017–028 ficam em 1.3.0; 029+ usa 1.4.0. `house_rules/regras_campanha.md` passa a 1.2.1. Esse número é do documento, não do ruleset.
+- `02_combate.md` 1.2.1: o resumo novo carimba o ruleset da sessão, hoje 1.4.0.
+- `03_ferimentos.md` e `05_cyberware.md` passam a 1.2.1, data 2026-11-21, a acompanhar o texto que já estava no corpo.
+- A tabela alcança `07_roles.md` 1.0.4 e `09_veiculos.md` 1.1.1.
 
 ### Decisões — 2026-11-21
 
