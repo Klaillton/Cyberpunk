@@ -1,7 +1,7 @@
 ---
-version: 1.2.0
+version: 1.2.1
 status: stable
-last_updated: 2026-10-03
+last_updated: 2026-11-21
 source: Cyberpunk RED core (resumo operacional)
 ---
 
@@ -88,9 +88,9 @@ Checklist Finalizar: [comandos_jogador.md](../comandos_jogador.md) § C.
 
 ## Changelog
 
-### 2026-11-21
+### 1.2.1 — 2026-11-21
 
-- HP arredonda para cima. Seriously Wounded começa abaixo do limiar (metade do HP máximo, arredondada para cima).
+- HP arredonda para cima. Seriously Wounded começa abaixo do limiar (metade do HP máximo, arredondada para cima). O texto já estava no módulo; o cabeçalho é que ficou em 1.2.0.
 
 ### 1.2.0 — 2026-10-03
 

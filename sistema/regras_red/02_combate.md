@@ -1,7 +1,7 @@
 ---
-version: 1.2.0
+version: 1.2.1
 status: stable
-last_updated: 2026-10-03
+last_updated: 2026-12-29
 source: Cyberpunk RED core (resumo operacional)
 ---
 
@@ -106,11 +106,15 @@ Ponte: [09_veiculos](09_veiculos.md) (atirar de/para veículo, mounts, persegui�
 
 ## 9. Registrar após combate
 
-HP/SW/SP, munição se importar, Heat se alarme, `Ruleset: 1.1.0` no resumo.
+HP/SW/SP, munição se importar, Heat se alarme. No resumo, `Ruleset:` é o da sessão em [versionamento_regras.md](../versionamento_regras.md). Hoje **1.4.0**. Resumos já escritos não se reabrem. A versão deste módulo não é o ruleset.
 
 ---
 
 ## Changelog
+
+### 1.2.1 — 2026-12-29
+
+- O resumo novo carimba o ruleset da sessão (hoje 1.4.0), não 1.1.0. Os procedimentos de combate não mudam.
 
 ### 1.2.0 — 2026-10-03
 

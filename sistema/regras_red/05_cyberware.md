@@ -1,7 +1,7 @@
 ---
-version: 1.2.0
+version: 1.2.1
 status: stable
-last_updated: 2026-10-03
+last_updated: 2026-11-21
 source: Cyberpunk RED core (resumo operacional)
 ---
 
@@ -135,6 +135,10 @@ Iniciativa é um teste. O tiro, a direção ou outro teste de REF é outro. Cada
 ---
 
 ## Changelog
+
+### 1.2.1 — 2026-11-21
+
+- O corpo já trazia H-HUM-01, H-SP-01 e H-KER-01. O cabeçalho é que ficou em 1.2.0. Nenhuma regra nova neste passo.
 
 ### 1.2.0 — 2026-10-03
 

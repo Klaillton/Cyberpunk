@@ -1,21 +1,22 @@
 ---
-version: 1.2.0
+version: 1.2.1
 status: stable
-last_updated: 2026-08-07
+last_updated: 2026-12-29
 source: house rules — campanha Cyberpunk RED (repo)
 ---
 
 # House rules da campanha
 
-**Hierarquia:** [00_integridade](../regras_red/00_integridade_regras.md).  
-Estas regras **não** são RAW; em conflito com o core book em mesa, o grupo pode reverter — mas no repo a IA **segue** este arquivo + RAW resumido.
+**Hierarquia:** [00_integridade](../regras_red/00_integridade_regras.md) §1 e H-IA-01.  
+Estas regras **não** são o livro. No repo, ficha e este arquivo ganham ao livro. A mesa muda uma house rule quando o jogador pede, com diff, no Finalizar. A `version` deste arquivo é a do documento, não o ruleset da campanha.
 
 ---
 
 ## 1. Cutoff (espelho F18)
 
 - Sessões **≤ 016:** outcomes canônicos nos logs — **sem retcon mecânico**.  
-- Sessões **≥ 017:** usar `regras_red` **v1.2.0** + este arquivo.
+- Sessões **017–028:** ficam em **1.3.0**. Não se reabrem.  
+- Sessões **029+:** ruleset **1.4.0** + este arquivo.
 
 ---
 
@@ -131,6 +132,10 @@ Vence o **defensor** / status quo (ver [01_core](../regras_red/01_core.md)), sal
 ---
 
 ## Changelog
+
+### 1.2.1 — 2026-12-29
+
+- O corte deixa de mandar 017+ para o ruleset 1.2.0. 017–028 ficam em 1.3.0; 029+ usa 1.4.0. Sem regra nova.
 
 ### 1.2.0 — 2026-08-07
 
