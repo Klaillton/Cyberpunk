@@ -61,21 +61,21 @@ A nota responde, e para:
 
 **Na estrada.** O canal existe. Não é a cena. A estrada não chama ninguém por ele.
 
-## Reyes · debrief do corte
+## Reyes · debrief do corte (fechado na 033)
 
-**Por que a cena existe.** O corte de 04/08 (E008) foi feito. O debrief com Reyes ainda não.
+**Por que a cena existe.** Histórico. O debrief com Reyes fechou na 033, no pátio, em 06/08. Não é cena em aberto.
 
 **Quem cumpre o papel.** Reyes. Recorrente. Já escrito. Não é NPC novo.
 
-**Direção.** Ele ouve o que a recon viu.
+**Direção.** O corte foi reportado. Sem raid. Sem entrada na base militar. Sem delta formal. Sem vigilância contínua confirmada. O paradeiro de Cutter fica no cartão E008.
 
-**Forma de fechar.** Na volta ao Pack, no `patio` ou na `oficina`, Reyes puxa o debrief. Um assunto: o que foi visto no corte. Não reabre o jantar 023, o SOP Condor, a caixa da 101 nem o canyon.
+**Forma de fechar.** Já fechado. Não reabre o jantar 023, o SOP Condor, a caixa da 101 nem o canyon.
 
-**Custo de recusar.** Se Ryan recusa, fica para a próxima vez em que os dois dividem o pátio ou a oficina. Dito uma vez. Não volta em toda refeição.
+**Custo de recusar.** Não há espera aberta.
 
-**Indefinido.** O que Ryan escolhe contar. Não completar por ele.
+**Indefinido.** O relato jogado está no resumo 033. Esta nota não o reabre e não acrescenta vigilância.
 
-**Porta.** Estrada: `mule` fechada. Só Ryan e Valkirya. Chegada de noite no `patio` ou na `oficina`: a nota fecha a porta. Reyes e quem veio no Mule. Sem aluno, sem criança, sem corpo novo. Se a chegada for de dia, vale o padrão aberto desses cards.
+**Porta.** A chegada já passou. Esta nota não abre a estrada nem a chegada outra vez.
 
 ## E008 · Cutter
 
@@ -94,4 +94,4 @@ A nota responde, e para:
 
 ## Nota seguinte
 
-Debrief Reyes na chegada (seção acima). Não na estrada. A crew escrita e a safehouse esperam em Night City, off-screen. Não são esta cena. Kaz escondido alcança Ryan pelo canal reserva. Escondido não o põe no Pack.
+O debrief do corte fechou na 033. Esta nota não o reabre. O nó que vale está no pack: 11/08 tarde, tenda, semana de despedida. A crew escrita e a safehouse esperam em Night City, off-screen. Não são esta cena. Kaz escondido alcança Ryan pelo canal reserva. Escondido não o põe no Pack.

@@ -57,7 +57,7 @@ Consulta: `[Estoque]` / `[Estoque: destilaria]` · **não** duplicar qty neste a
 | ------------- | ---------- |
 | Elias · destilaria | refino; sabões; óleos |
 | Mara · estufa | seiva/resina; ciclo água/bio |
-| Oficina · Tio Gringo + alunos | metalurgia; peças; casas |
+| Oficina · Tio Gringo + alunos | metalurgia; peças; protótipo de casas, pontual, sem linha |
 | Pack comum | consome higiene/comida/peças |
 
 ## Locais e Bases Conhecidas

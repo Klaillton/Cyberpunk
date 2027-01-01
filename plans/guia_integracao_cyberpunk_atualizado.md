@@ -707,3 +707,31 @@ Marca: aplicado neste commit. Verificado na contagem. Confirmado: não.
 Esta edição entra no commit de `auditoria/narracao` cujo pai é `e99195e`. O merge desse commit na `feature/linha-estavel` não é squash e não apaga a branch.
 
 Nada foi apagado. A limpeza de `plans/` continua à espera de validação manual de cada item. A seção 12.4 continua aberta. O critério (f) não está cumprido. Esta passagem não é confirmação do usuário.
+
+A contagem de 38 incluía `adds_lena_.md`, que está no `.gitignore` e fora do commit. A correção está na seção 13.10.
+
+### 13.10 Três correções em `d706262`
+
+A leitura de `d706262` pediu três correções nos oficiais e a contagem certa. Confirmado: não. Nada em `plans/` foi apagado. A seção 12.4 continua aberta.
+
+| Destino | O que `d706262` ainda dizia | Alteração nesta cópia | Não alterado | Marca |
+|---|---|---|---|---|
+| `sistema/roteiro_pendencias.md` | A seção Reyes ainda marcava o debrief como futuro. A nota seguinte mandava fazê-lo na chegada. | A seção fica histórica: fechado na 033, no pátio, em 06/08. Sem raid, sem base, sem vigilância contínua. A nota seguinte não reabre o debrief. | O cartão E008. O relato jogado no resumo 033. | Aplicado na cópia. Verificado na frase. |
+| `pulso_do_mundo/pack_badlands/recrutas.md` | A relação com Ryan validava o Node. Os ganchos vivos tratavam os três como novatos. | Autonomia em 11/08. Node sem componente confirmado. Protótipo sem linha. Ganchos sem recruta, relatório formal nem “novato mecânico”. | O cabeçalho de 11/08. As perguntas de 15/07. Os eventos datados de julho. | Aplicado na cópia. Verificado na frase. |
+| `facoes/pack_badlands.md` | A oficina tinha capacidade `casas`. | Capacidade: metalurgia, peças e protótipo de casas, pontual, sem linha. | O grupo que já viu o protótipo. O evento datado de 02/07. | Aplicado na cópia. Verificado na frase. |
+| `plans/README.md` | A tabela contava 38 e ligava `adds_lena_.md`. | 37 nomes no commit. `adds_lena_.md` marcado ausente. | Os arquivos de `plans/`. Nenhum foi apagado. | Aplicado na cópia. Verificado na contagem. |
+
+Esta correção entra no commit de `auditoria/narracao` cujo pai é `8ed40c7`. Confirmado: não. Não houve merge na linha estável.
+
+### 13.11 Conferência do passo 7
+
+As três correções e o inventário já estavam na cópia. Esta passagem confere o registro, os 37 nomes e as referências dos arquivos alterados. Confirmado: não. Nada em `plans/` foi apagado. Entra no mesmo commit, pai `8ed40c7`.
+
+| Conferência | Resultado | Marca |
+|---|---|---|
+| `sistema/registro_arquivos.md` | A árvore foi confrontada com a pasta. `campanha/`, `badlands_node.md`, `recrutas.md`, `facoes/pack_badlands.md` e `roteiro_pendencias.md` já estão no mapa. Os caminhos concretos do mapa existem, de `sessao_resumo_001.md` a `sessao_resumo_036.md`. Sem divergência de destino. O arquivo não foi editado. | Aplicado: a conferência. Verificado nos caminhos. Confirmado: não. |
+| `plans/README.md` e a seção 13.10 | O commit tem 37 nomes. A tabela lista esses 37 e marca `adds_lena_.md` como ausente, no `.gitignore` e fora do commit. O nome com travessão longo coincide com o arquivo. | Aplicado na cópia da seção 13.10. Verificado nesta passagem, nome a nome. Confirmado: não. |
+| Referências | Os links dos arquivos alterados, do README e deste guia resolvem. O pack deixa de apontar § rotina, que não existe, e passa a apontar § Nota seguinte. As seções do arquivo são E015, Canal reserva, Reyes fechado na 033, E008 e Nota seguinte. | Aplicado neste commit. Verificado no título. Confirmado: não. |
+| Consistência dos três oficiais | Debrief fechado no pack, no handoff, na fila, no board e no cartão. `economia.md` mantém a oficina sem linha de casas. `facoes/pack_badlands.md` deixa o protótipo pontual. Os ganchos vivos de `recrutas.md` não tratam os três como novatos. As perguntas de 15/07 continuam no arquivo. | Verificado na frase destes arquivos. Não é releitura integral. Confirmado: não. |
+
+A seção 12.4 continua aberta. O critério (f) não está cumprido. A limpeza de `plans/` continua à espera de autorização explícita.

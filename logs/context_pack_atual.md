@@ -118,7 +118,7 @@ Vida já na ficha, e viagem cujo destino já está escrito, não ganham nó chei
 
 ### Nó atual
 
-Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § rotina. Debrief fechado.
+Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § Nota seguinte. Debrief fechado.
 
 **Estado.** Fato: 11/08 tarde, tenda. Residual alto. Conversas com Sasha/Lira feitas. Entre Ryan e Valk, a porta de NC foi esclarecida: fechada do lado dela; o contato de Ryan com Sasha/Lira é dele. Sasha e Lira não ouviram essa conversa. Semana de despedida em andamento. Debrief Reyes feito. Olaria de cinco câmaras concluída. Destilaria pronta; pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento. Canal reserva existe, não usado. Oculto, fora da boca: a casa em NC existe; a crew escrita está na cidade, cada um na própria rotina; o Ryan não a ocupou. Indefinido: o que acontece no resto da semana, quando parte de fato, como viaja, quem está na casa quando o NOW for a casa.
 

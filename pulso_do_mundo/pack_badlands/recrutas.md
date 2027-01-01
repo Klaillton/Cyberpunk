@@ -44,21 +44,25 @@
 
 ## Relação com Ryan
 
-Núcleo técnico validado no Node. Alunos de forja no protótipo casas; Tomas integrado a turbina/placas no layout; Mara/Elias seguem em paralelo.
+Estado 11/08. Mara, Elias e Tomas trabalham com autonomia. A aprovação do Node em 03/07 não confirma filtragem nem biodigestor. A turbina que Tomas desenhou para a estufa entrou na conversa do protótipo, no grupo que já o viu. Não é linha de casas nem componente instalado.
 
 ## Ganchos in-scene (Ryan presente)
 
+Estado 11/08. Não reabre a avaliação de 15/07.
+
 - **Elias ↔ Tio Gringo:** válvula, flange ou prioridade destilaria vs forja — resolvem entre si enquanto Ryan observa.
 - **Mara ↔ veteranos:** pede ajuda com suprimentos ou hidroponia sem passar por Ryan.
-- **Tomas:** nervosismo visível; pode pedir peça a outro recruta em vez de falar com Ryan.
+- **Tomas:** peça ou suporte na oficina, com quem já está no trabalho. Não espera Ryan como supervisor.
 
 ## Ganchos / Possíveis Eventos
 
-- Tomas some do campo de visão por 20–40 min (accidente vs. desconfiança).
+Estado 11/08.
+
+- Tomas sai um intervalo curto para suporte mecânico. Não é sumiço de novato nem desconfiança em aberto.
 - Elias pede peça ou químico que o pack não tem.
-- Mara trata alguém ferido e ganha visibilidade.
-- Reyes pede relatório formal dos três a Ryan.
-- Fofoca: “o novato mecânico não para de olhar o Wireghost”.
+- Mara trata alguém ferido no trabalho da estufa.
+- Os três respondem pelo próprio trabalho. Reyes não pede relatório formal deles a Ryan.
+- Fofoca de oficina, se houver, não os chama de novato.
 
 ## Ligações
 

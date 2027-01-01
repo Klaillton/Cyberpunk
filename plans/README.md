@@ -54,7 +54,7 @@
 | [add_reina_armor_energy_shield.md](add_reina_armor_energy_shield.md) | `done` (folded 2026-10-30) | Escudo do Estágio 2. SoT em `fichas/reina_armour_project.md`. Projeto continua não canônico |
 | [agent_security.md](agent_security.md) | `active` (2026-08-08) | Agents: implant Vault · subdermal Prof · Honeypot visível · Arbiter/Watchdog · F19 |
 | [olaria_integrada_pack.md](olaria_integrada_pack.md) | `done` (folded 2026-11-20) | Olaria do Pack (E019), versão simplificada. SoT em `logs/projetos_ryan.md` |
-| [guia_integracao_cyberpunk_atualizado.md](guia_integracao_cyberpunk_atualizado.md) | `in_progress` | Guia e controle. Inventário dos 38 nomes no passo 7. Não está confirmado |
+| [guia_integracao_cyberpunk_atualizado.md](guia_integracao_cyberpunk_atualizado.md) | `in_progress` | Guia e controle. Inventário: 37 nomes no commit. Não está confirmado |
 | ~~add_cyberpunk_mecanichs.md~~ | `cancelled` | Typo + conteúdo superado — ver link no arquivo |
 
 ---
@@ -88,7 +88,7 @@ Passo 7 do guia. Cada nome de `plans/` fica classificado. Nada se apaga. Staging
 | [add-cyberpunk-red-mechanics.md](add-cyberpunk-red-mechanics.md) | folded | Ruleset vivo é 1.4.0. Não integrar de novo. |
 | [add_cyberpunk_mecanichs.md](add_cyberpunk_mecanichs.md) | cancelled | Typo. Não usar. |
 | [add_reina_armor_energy_shield.md](add_reina_armor_energy_shield.md) | folded | SoT na ficha do projeto. Não integrar de novo. |
-| [adds_lena_.md](adds_lena_.md) | folded | Já foi para a ficha. Não integrar de novo. |
+| `adds_lena_.md` | ausente | Está no `.gitignore`. Não está no commit. Não criar o arquivo. |
 | [adds_reina.md](adds_reina.md) | folded | Já foi partido para a ficha. Não integrar de novo. |
 | [agent_security.md](agent_security.md) | active | Fonte de F19. Fora desta integração narrativa. |
 | [alex_specter_kane_vida_pessoal.md](alex_specter_kane_vida_pessoal.md) | folded | SoT na ficha. Não integrar de novo. |
@@ -104,7 +104,7 @@ Passo 7 do guia. Cada nome de `plans/` fica classificado. Nada se apaga. Staging
 | [stitch_vida_pessoal_dinamica_crew.md](stitch_vida_pessoal_dinamica_crew.md) | folded | SoT na ficha. Não integrar de novo. |
 | [README.md](README.md) | índice | Este arquivo. |
 
-São 38 nomes, com este README. `set_lugares_patch.md` sem sufixo não está na pasta. A limpeza de `plans/` espera validação manual de cada item.
+São 37 nomes no commit, com este README. `adds_lena_.md` está no `.gitignore` e fora do commit. `set_lugares_patch.md` sem sufixo não está na pasta. A limpeza de `plans/` espera validação manual de cada item. Nada foi apagado.
 
 ## Fluxo
 
