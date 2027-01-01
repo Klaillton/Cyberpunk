@@ -480,6 +480,8 @@ Os cartões da estufa e da refinaria podem registrar operação cotidiana autôn
 
 ### 11.9 `reyes.md`, ficha do Pack e cronologia — fontes oficiais ainda contraditórias
 
+**Nota posterior.** “Ainda”, nesta subseção e na 11.10, descreve a leitura de 31/12/2026. O registro do que foi aplicado está na seção 13. Estas frases não reabrem os arquivos.
+
 - `pulso_do_mundo/pack_badlands/reyes.md` ainda descreve avaliação de recrutas, decisão de casas pendente e apresentação por Valk/Tio/alunos. Corrigir para autonomia atual dos três responsáveis e para o estado das casas da seção 11.2.
 - `fichas/npc/reyes.md` também registra Valk/Tio/alunos como apresentadores e aprovação de produção/capacitação. Corrigir a lista de participantes para o grupo canônico exato e remover aprovação em escala.
 - `facoes/pack_badlands.md` oficial ainda classifica Mara/Elias/Tomas como integração positiva/recrutas e registra E014 como produção/capacitação aprovadas. Substituir pela ficha preparada corrigida, após conferir referências e preservar histórico que não conflite.
@@ -511,11 +513,15 @@ Os cartões da estufa e da refinaria podem registrar operação cotidiana autôn
 
 **Conclusão:** a leitura dos arquivos-base e dos materiais de staging da branch está concluída para os grupos listados. A integração ainda não foi executada. O próximo produto de trabalho é a versão final do guia, com as correções textuais consolidadas; nenhum arquivo oficial deve ser alterado pelo assistente.
 
+**Nota posterior.** A frase “a integração ainda não foi executada” é o registro desta conclusão, em 31/12/2026. O que entrou depois está na seção 13. Para inventário e referências, prevalecem as seções 13.10 e 13.11.
+
 ---
 
 ## 12. Consolidação final — ordem de precedência e plano de execução manual
 
 Esta seção consolida as decisões da auditoria até o commit `436fee9fc2623bdf14c802e79c044fb3e012a3e5`, consultado em 31/12/2026. Em caso de divergência com seções anteriores, **esta seção e a seção 11 prevalecem**. As seções anteriores preservam o histórico da auditoria, mas não devem ser interpretadas como instruções atuais quando contradisserem as correções abaixo.
+
+**Nota posterior.** O imperativo das seções 1 a 12 registra a leitura de 31/12/2026. Não é ordem para refazer o que a seção 13 marca como aplicado. As decisões de casas, autonomia, Node, Cutter/E008, F10, reputação, Heat e produção continuam as da seção 12.1 e da seção 13.3. Para inventário e referências, prevalecem as seções 13.10 e 13.11. A contagem atual válida é de 37 nomes no commit. `adds_lena_.md` está no `.gitignore` e fora do Git. A conferência mais recente está na seção 13.11. A seção 12.4 continua aberta.
 
 ### 12.1 Correções que substituem instruções antigas
 
@@ -553,6 +559,8 @@ Esta seção consolida as decisões da auditoria até o commit `436fee9fc2623bdf
 
 **Atenção ao inventário:** a matriz acima lista os materiais cuja classificação e destino foram identificados nesta auditoria, mas não substitui a conferência item a item dos 37 arquivos existentes em `plans/`. O `plans/README.md` está incompleto e a contagem declarada em `plans/guia_integracao_atualizado.md` soma 45, não 37. Antes de limpar staging, conferir os 37 nomes reais, marcar cada um como integrado, referência, histórico, folded/cancelled, obsoleto ou pendente e corrigir README/contagem. Não apagar materiais históricos só porque não serão copiados.
 
+**Nota posterior.** Este parágrafo e a coluna “Ação manual” são o plano de 31/12/2026. O nome proposto `pulso_geral_pack_badlands.md` não foi criado; o destino aplicado está em `pulso_geral.md`, na seção 13.4. A contagem de 37 deste parágrafo é a conta daquele dia, antes de separar `adds_lena_.md`. O número coincide com a conta atual, mas não é a mesma lista. A lista válida é a de 37 nomes no commit, nas seções 13.10 e 13.11. `adds_lena_.md` está no `.gitignore` e fora do Git. Preparados não se copiam por cima dos oficiais.
+
 ### 12.3 Ordem recomendada para o usuário executar a integração
 
 1. Corrigir e integrar primeiro os estados de base do Pack e dos projetos: `sistema/set_lugares.md`, `logs/projetos_ryan.md`, `event_queue.md` e o novo `badlands_node.md`.
@@ -562,6 +570,8 @@ Esta seção consolida as decisões da auditoria até o commit `436fee9fc2623bdf
 5. Corrigir os registros de Reyes e a cronologia: `pulso_do_mundo/pack_badlands/reyes.md`, `fichas/npc/reyes.md` e `campanha/cronologia_campanha.md`, removendo a antiga atribuição da apresentação das casas a Valk/Tio/alunos como se fosse outra apresentação e mantendo apenas o grupo canônico exato da seção 11.2.
 6. Atualizar `faccoes/faccoes_geral.md` para Raffen -50 e acrescentar o resumo histórico de Cutter, sem duplicar o dossiê `raffen_shiv.md`.
 7. Atualizar `sistema/registro_arquivos.md` e `plans/README.md` por último, depois de confirmar os destinos e nomes finais. Fazer a limpeza de `plans/` somente após validação manual de cada item.
+
+**Nota posterior.** A ordem 1 a 7 é o plano de 31/12/2026. O registro de execução está na seção 13. A limpeza de `plans/` continua à espera de autorização explícita. Esta nota não encerra a seção 12.4.
 
 ### 12.4 Critérios de encerramento
 
@@ -579,6 +589,8 @@ Esta seção não é o guia de integração. As seções 11 e 12 dizem o que faz
 
 - A edição das seções 11 e 12 foi publicada em `auditoria/narracao` e entrou na linha estável pelo PR #38, merge `24d938c`, pais `6a47317` e `e99195e`, em 1 de Janeiro de 2027. Não foi squash. A branch não foi apagada. O inventário do passo 7 entra no commit seguinte dessa branch, cujo pai é `e99195e`, e no merge desse commit na linha estável, também sem squash e sem apagar a branch.
 - Quem abrir `feature/linha-estavel` em `24d938c` vê as seções 13.4 a 13.8 e a redação anterior de 13.0 e 13.1. A redação nova, a seção 13.9 e a tabela dos 38 nomes em `plans/README.md` estão no commit cujo pai é `e99195e`.
+
+**Nota posterior.** A tabela de 38 nomes citada acima é a daquele commit. A contagem incluía `adds_lena_.md`, que está no `.gitignore` e fora do Git. A contagem atual válida é de 37 nomes. Para inventário e referências, prevalecem as seções 13.10 e 13.11.
 - O registro descreve o diff contra `71d3083`, mais as quatro correções de `e99195e`. Não é releitura integral de cada arquivo.
 - Onde esta seção divergir das seções 1 a 10, vencem as seções 11 e 12 no conteúdo, e esta seção no que diz respeito ao que o commit da auditoria contém.
 
@@ -596,6 +608,8 @@ Nada aqui está **confirmado**. Confirmação é aceitação do usuário, por es
 | Inventário do passo 7 | `auditoria/narracao`, pai `e99195e` | este commit |
 
 Os arquivos oficiais coincidiam entre `6a47317` e `71d3083`. O estado narrativo integrado está em `24d938c`. O inventário do passo 7 está neste commit e no merge seguinte da linha estável. Isso não é confirmação do usuário.
+
+**Nota posterior.** “Este commit”, nesta subseção, é o inventário cujo pai é `e99195e`. A contagem corrigida para 37 nomes está nas seções 13.10 e 13.11.
 
 ### 13.2 Três marcas
 
@@ -659,6 +673,8 @@ Nenhum arquivo de `plans/` foi copiado por cima do destino. Os preparados contin
 
 A pasta tem 38 nomes, contando `README.md`. A conta antiga de 37 não inclui este guia. `set_lugares_patch.md` sem sufixo não está no disco. Nada foi apagado.
 
+**Nota posterior.** Os 38 nomes e a lista abaixo são o registro de 31/12/2026. Essa contagem incluía `adds_lena_.md`. Esse arquivo está no `.gitignore` e fora do Git. A lista não o cria. A contagem atual válida é de 37 nomes no commit. A conferência está na seção 13.11.
+
 **Desta auditoria, não copiar cru:** `arco_ativo_patch.md`, `badlands_node.md`, `board_campanha_patch.md`, `consequencias_persistentes_patch.md`, `context_pack_atual_patch.md`, `economia_braco_reaper_patch.md`, `event_queue.md`, `faccao_relacionamentos.md`, `guia_integracao_atualizado.md`, `guia_integracao_cyberpunk_atualizado.md`, `handoff_atual_patch.md`, `heat.md`, `pack_badlands_faccao.md`, `projetos_ryan.md`, `pulso_geral_pack_badlands.md`, `recrutas_pack_badlands.md`, `registro_arquivos_patch.md`, `relatorio_auditoria_cyberpunk_red_linha_estavel.md`, `reputacao.md`, `set_lugares_patch_v2.md`.
 
 **Não integrar de novo:** `add-cyberpunk-red-mechanics.md` (done; o ruleset vivo é 1.4.0), `add_cyberpunk_mecanichs.md` (cancelled), `add_reina_armor_energy_shield.md`, `adds_lena_.md`, `adds_reina.md`, `alex_specter_kane_vida_pessoal.md`, `auditoria_combates_canonicos.md`, `echo_vida_pessoal_relacoes.md`, `Leopold_Habsbruck_consolidado.md`, `nia_brooks.md`, `Notas_extras_safehouse_e_dinamicas.md`, `olaria_integrada_pack.md`, `ryan_relacoes_veiculos_patrimonio.md`, `stitch_vida_pessoal_dinamica_crew.md`. O SoT desses já está na ficha, na nota ou no projeto indicado pelo `plans/README.md`.
@@ -685,6 +701,8 @@ O controle acima descreve o diff anterior a esta continuação. O que for integr
 - `pulso_do_mundo/pack_badlands/reyes.md`, dois ganchos vivos que ainda tratavam Mara, Elias e Tomas como recrutas em avaliação. Passaram a recon de rotina e a conversa de expansão, defesa, água ou oficina, sem reabrir avaliação. O snapshot de 03/07 e o de 14/07 de manhã ficaram. Aplicado. Verificado na frase. Confirmado: não.
 - `plans/README.md` ganhou a lista de staging da auditoria e aponta para esta seção. Não reclassifica os 38 nomes como planos `done`. Aplicado. Confirmado: não.
 
+**Nota posterior.** A frase dos 38 nomes descreve esta continuação, não a tabela das seções 13.10 e 13.11.
+
 A integração desta continuação entrou no commit de `auditoria/narracao` cujo pai é `71d3083`, publicado em 1 de Janeiro de 2027. Nenhum preparado de `plans/` foi copiado. Nessa altura a linha estável ainda estava em `6a47317`. O PR #38 passou a incluí-la em `24d938c`. A seção 12.4 continua aberta. Nada foi confirmado pelo usuário.
 
 ### 13.8 Leitura do auditor sobre `7ea14d6`
@@ -709,6 +727,8 @@ Esta edição entra no commit de `auditoria/narracao` cujo pai é `e99195e`. O m
 Nada foi apagado. A limpeza de `plans/` continua à espera de validação manual de cada item. A seção 12.4 continua aberta. O critério (f) não está cumprido. Esta passagem não é confirmação do usuário.
 
 A contagem de 38 incluía `adds_lena_.md`, que está no `.gitignore` e fora do commit. A correção está na seção 13.10.
+
+**Nota posterior.** As frases de 38 nomes nesta seção 13.9 são o registro daquele momento. A contagem atual válida é a das seções 13.10 e 13.11: 37 nomes no commit.
 
 ### 13.10 Três correções em `d706262`
 
@@ -735,3 +755,7 @@ As três correções e o inventário já estavam na cópia. Esta passagem confer
 | Consistência dos três oficiais | Debrief fechado no pack, no handoff, na fila, no board e no cartão. `economia.md` mantém a oficina sem linha de casas. `facoes/pack_badlands.md` deixa o protótipo pontual. Os ganchos vivos de `recrutas.md` não tratam os três como novatos. As perguntas de 15/07 continuam no arquivo. | Verificado na frase destes arquivos. Não é releitura integral. Confirmado: não. |
 
 A seção 12.4 continua aberta. O critério (f) não está cumprido. A limpeza de `plans/` continua à espera de autorização explícita.
+
+### 13.12 Precedência das contagens
+
+As notas “Nota posterior” nas seções 11.9, 11.11, 12, 12.2, 12.3, 13.0, 13.1, 13.5, 13.7 e 13.9 entram neste commit de `auditoria/narracao`, cujo pai é `50deeb8`. O texto anterior de cada seção permanece. Confirmado: não. A seção 12.4 continua aberta. Nenhum arquivo oficial foi alterado. Nada em `plans/` foi apagado.
