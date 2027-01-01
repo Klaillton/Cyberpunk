@@ -23,10 +23,6 @@
 - Ele vê Ryan mais como um ativo valioso ou como uma possível fonte de problemas?
 - Ele já considerou dar algum tipo de posição ou responsabilidade maior para Ryan?
 
-**Visão sobre os Novos Recrutas:**
-- Ele já deu algum feedback sobre Mara, Elias ou Tomas?
-- Ele está satisfeito com a integração deles ou ainda tem reservas?
-
 **Estado Geral do Pack:**
 - Ele está satisfeito com o rumo atual do Pack ou sente que precisa tomar alguma decisão importante em breve?
 - Teve algum momento em que ele precisou intervir em algum conflito interno?
@@ -34,9 +30,9 @@
 ## Eventos Off-Screen Recentes
 
 - **03/07/2026 (tarde)** — Enviou dupla de reconhecimento rotineira; retorno sem contato hostil.
-- **03/07/2026 (tarde)** — Observou recrutas de longe; decidiu que precisa alinhar com Ryan sobre supervisão de Tomas (ainda não abordou).
+- **03/07/2026 (tarde) — registo desse dia:** Observou os três de longe e pensou em alinhar com Ryan uma supervisão de Tomas. Não chegou a abordar. Não é supervisão em 11/08.
 - **03/07/2026 (dia)** — **Aprovou oficialmente** o **Badlands Node v0.1** após apresentação de Ryan. *(sessão 007)*
-- **14/07/2026** — Ouve apresentação do protótipo casas (Valk + Tio Gringo + alunos); promete resposta no mesmo dia — **ainda não comunicou** em 15/07 manhã.
+- **14/07/2026 — registo da manhã de 15/07:** Ouviu a apresentação e prometeu resposta no mesmo dia. Nessa manhã ainda não a tinha comunicado. O grupo dessa apresentação é Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. Esta linha não é produção em escala nem a lista de um anúncio ao Pack.
 - **02/08 (025)** — Briefing: leste = Pack (céu + um corte); 101 = Ryan, não é estrada do Pack.
 - **03/08 (026)** — 101 fechou para Ryan. Recado quando o Condor leste pousar; um corte no leste. Ryan some e volta depois de NC.
 

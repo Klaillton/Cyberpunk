@@ -684,3 +684,14 @@ O controle acima descreve o diff anterior a esta continuação. O que for integr
 - `plans/README.md` ganhou a lista de staging da auditoria e aponta para esta seção. Não reclassifica os 38 nomes como planos `done`. Aplicado. Confirmado: não.
 
 A integração desta continuação entra no mesmo commit de `auditoria/narracao`, pai `71d3083`, publicado em 1 de Janeiro de 2027. Nenhum preparado de `plans/` foi copiado. A linha estável não foi movida. A seção 12.4 continua aberta. Nada foi confirmado pelo usuário.
+
+### 13.8 Leitura do auditor sobre `7ea14d6`
+
+A leitura externa de `7ea14d6` não pediu outra integração. Pediu quatro correções antes de qualquer confirmação. Elas entram no commit de `auditoria/narracao` cujo pai é `7ea14d6`. Confirmado: não. A seção 12.4 continua aberta. O merge para a linha estável, se ocorrer, não apaga esta branch e não é squash.
+
+| Destino | O que `7ea14d6` ainda dizia | Alteração nesta cópia | Não alterado | Marca |
+|---|---|---|---|---|
+| `campanha/faccoes/raffen_shiv.md` | O corpo mandava manter vigilância, postura de vigilância após 04/08, e E008 como vigilância residual a verificar. A seção 13.4 tinha preservado esse corpo. | A recomendação de 04/07 fica datada. O debrief não autoriza vigilância contínua. E008 fica residual, sem ação e sem paradeiro. | O relato da torre, da patrulha e da recon. A morte de Cutter continua fora. | Aplicado. Verificado na frase. |
+| `logs/context_pack_atual.md` | Pendência Cutter: “Célula onde deixou.” E012: “Casas interno / revelação pack”. | Cutter na frase de paradeiro desconhecido. E012 no grupo que já viu as casas, sem escala. | MOTOR e Boca. | Aplicado. Verificado na frase. |
+| `economia.md` | Tabela Atores: Elias “autonomia Node”; Mara “Node”; Tomas “sob monitoramento”; oficina com “linha casas”; Node com output de água e biodigestão. A linha principal do Node já estava corrigida. | Notas dos três sem implementação confirmada e sem monitoramento. Oficina sem linha de casas. Node sem output confirmado. | P008, estoque e as outras linhas de atores. | Aplicado. Verificado na frase. |
+| `pulso_do_mundo/pack_badlands/reyes.md` | Seção “Visão sobre os Novos Recrutas” ainda perguntava integração e reservas. 14/07 listava só Valk, Tio e alunos. | As perguntas de avaliação saíram. 03/07 fica como registo desse dia, não como supervisão atual. 14/07 nomeia o grupo canônico e continua a ser o instantâneo da manhã de 15/07. | Os dois ganchos já corrigidos em 13.7. O cabeçalho de motivações. | Aplicado. Verificado na frase. |

@@ -34,7 +34,7 @@ Não há informação suficiente para estimar o tamanho total dos Raffen na regi
 - Seis reféns foram resgatados.
 - **Reaper**, liderança associada à torre, foi neutralizado, assim como os demais braços da célula atingida.
 - A operação eliminou a ameaça local identificada na torre, mas não provou a inexistência de outros Raffen na região.
-- Foi recomendada vigilância por possível heat residual.
+- Naquele momento foi recomendada vigilância por possível heat residual. Essa recomendação é de 04/07. Não é vigilância contínua confirmada depois do debrief.
 
 ### Incursão à torre — 16–17/07/2026
 - Ryan, Valk, Scout e Rusty retornaram à torre para recuperar chrome e componentes.
@@ -53,7 +53,7 @@ Não há informação suficiente para estimar o tamanho total dos Raffen na regi
 - Foram observadas **sete pessoas** no leito: cinco no recosto e duas a montante.
 - Uma lona a jusante correspondia a uma fogueira apagada.
 - A observação não fechou a estimativa anterior de 10–12. Não foi possível confirmar onde estavam os demais — ou se a estimativa inicial estava correta.
-- Reyes recebeu o debrief posteriormente. A decisão foi manter vigilância; não houve autorização para raid ou ocupação da base.
+- Reyes recebeu o debrief. Não houve raid nem ocupação da base. Não há vigilância contínua confirmada. O paradeiro de Cutter e o estado atual da célula ficam desconhecidos.
 
 ### Situação de Cutter — atualização do jogador
 - **Cutter foi identificado em 02/08 como líder de campo da célula do rio seco.**
@@ -93,7 +93,7 @@ Não há informação suficiente para estimar o tamanho total dos Raffen na regi
 
 - **Reputação registrada:** -50, nível Hostil, em `reputacao.md`.
 - A hostilidade decorre dos confrontos anteriores, da operação da torre e da destruição da patrulha associada a Cutter.
-- O Pack manteve postura de vigilância após a recon de 04/08.
+- Depois da recon de 04/08 e do debrief, não há vigilância contínua confirmada.
 - Reyes recusou transformar o reconhecimento em raid ou ocupação de base.
 - Não há registro de novo contato Raffen depois do reconhecimento de 04/08 nos documentos consultados.
 
@@ -101,13 +101,13 @@ A reputação -50 é o valor numérico de referência até que uma mudança seja
 
 ## 6. Estado operacional e eventos
 
-### E008 — Vigilância pós-operação Torre Raffen
+### E008 — Residual, sem vigilância contínua
 
-O `event_queue.md` ainda registra E008 como **Em andamento**, com prioridade média. A descrição atual associa a vigilância residual à célula Cutter e ao reconhecimento de 04/08.
+O `event_queue.md` regista E008 como residual, sem ação, prioridade baixa e sem prazo. A recon de 04/08 e o debrief estão feitos, sem raid. O nome Cutter identifica o grupo encontrado em 02/08. Não confirma o estado atual do líder nem da célula.
 
-A descrição da E008 associa a vigilância à célula Cutter, nome que continua sendo a identificação histórica do grupo encontrado em 02/08. Os chats consultados não registram a morte de Cutter. O estado atual dele e da célula permanece desconhecido; a última ação confirmada foi a recon de 04/08, sem combate.
+Os chats consultados não registram a morte de Cutter. A última ação confirmada foi a recon de 04/08, sem combate. Isso é histórico.
 
-**Estado recomendado para a continuidade:** manter E008 como vigilância residual / pendência de verificação, sem afirmar que Cutter está vivo ou morto. Não converter automaticamente o evento em combate, raid, perseguição ou ameaça ativa.
+**Estado para a continuidade:** destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada. Não converter E008 em combate, raid, perseguição, vigia ativa ou ameaça em curso.
 
 ### Heat
 `heat.md` registra o intercepto de 02/08 como fator de heat residual Raffen. Não há um valor separado de Heat para Cutter nem evidência de aumento posterior associado à morte dele.
@@ -161,4 +161,4 @@ Esses pontos permanecem **indefinidos**. Não presumir que todos os Raffen conhe
 
 ---
 
-Estado alinhado em 31/12/2026 nos destinos vivos: `facoes/faccoes_geral.md` está em -50; E008 não é vigilância contínua; destino de Cutter e estado atual da célula desconhecidos. A morte de Cutter não está registrada. Este dossiê orienta a narração e não substitui a ficha em `facoes/`. O bloco de instruções que pedia essas alterações foi retirado.
+Estado alinhado em 31/12/2026 nos destinos vivos: `facoes/faccoes_geral.md` está em -50; E008 não é vigilância contínua; destino de Cutter e estado atual da célula desconhecidos. A morte de Cutter não está registrada. Este dossiê orienta a narração e não substitui a ficha em `facoes/`. O bloco de instruções que pedia essas alterações foi retirado. Em 01/01/2027 as frases do corpo que ainda mandavam vigilância atual foram separadas do histórico.

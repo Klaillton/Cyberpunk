@@ -185,10 +185,10 @@ Lista completa: [fatos_duros.md](../sistema/fatos_duros.md).
 | **Canal reserva** | Existe. Ryan, Kaz, Sparrow. Mensagem fica no servidor. Steel fora |
 | **Steel** | Sem contato. Sem custo escrito |
 | **Crew / safehouse** | Off-screen em NC. Ryan não ocupou. Não narrar até o NOW ser a casa. Chegada não é reunião |
-| **Cutter / E008** | Corte 04/08 feito (recon). Debrief **feito**. Célula onde deixou. |
+| **Cutter / E008** | Recon 04/08 e debrief feitos, sem raid. Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada. |
 | **Base militar** | Perímetro externo mapeado; **não entra agora**; gatilho = mensagem → manhã seguinte |
 | **E019** | Olaria — estrutura de cinco câmaras concluída na oficina (serpentina residual). Técnica de peças com o Pack. |
-| **E012** | Casas interno / revelação pack |
+| **E012** | Casas no grupo que já as viu. O resto do Pack não sabe. Sem escala. |
 | **Destilaria** | Pronta. Pequena produção experimental inicial de bebida destilada, sob Elias. Sem volume. Não depende de Ryan. |
 | **Semana de despedida** | Em andamento. Conversas com Sasha/Lira feitas. |
 

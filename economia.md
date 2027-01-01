@@ -64,11 +64,11 @@ Regras de compra/venda genéricas: DV Trading/Streetwise se risco; preço × dis
 
 | ID | Ator | Tipo | Local padrão | Produz (capacidade) | Consome / usa | Notas |
 | -- | ---- | ---- | ------------ | ------------------- | ------------- | ----- |
-| A-ELI | Elias | NPC · destilaria | Badlands · Pack · destilaria | refino/processamento; **sabões**; **óleos** (c/ insumos) | matéria vegetal, scav químico | autonomia Node; [ficha](fichas/npc/elias_recruit.md) |
-| A-MAR | Mara | NPC · estufa | Badlands · Pack · estufa | seiva/resina/ciclo bio-água (insumos) | água, nutrientes, tempo de cultivo | Node; [ficha](fichas/npc/mara_recruit.md) |
-| A-TOM | Tomas | NPC · mecânica | Badlands · Pack · oficina/Node | protótipos mecânicos, apoio peças | sucata, tempo | sob monitoramento; [ficha](fichas/npc/tomas_recruit.md) |
-| A-OFC | Oficina Pack (Tio Gringo + alunos) | facility | Badlands · Pack · oficina | metalurgia, peças, linha casas modulares | chapas, perfis, sucata | [Tio Gringo](fichas/npc/tio_gringo.md) |
-| A-NOD | Badlands Node | sistema | Badlands · Pack | água tratada / biodigestão (outputs do Node) | residual orgânico, manutenção | E007 |
+| A-ELI | Elias | NPC · destilaria | Badlands · Pack · destilaria | refino/processamento; **sabões**; **óleos** (c/ insumos) | matéria vegetal, scav químico | Destilaria e processamento, sem volume. Não prova o Node. [ficha](fichas/npc/elias_recruit.md) |
+| A-MAR | Mara | NPC · estufa | Badlands · Pack · estufa | seiva/resina/ciclo bio-água (insumos) | água, nutrientes, tempo de cultivo | Estufa e água/biologia. Não prova filtro nem biodigestor. [ficha](fichas/npc/mara_recruit.md) |
+| A-TOM | Tomas | NPC · mecânica | Badlands · Pack · oficina | protótipos mecânicos, apoio peças | sucata, tempo | Suporte mecânico. Sem monitoramento. Não prova o Node. [ficha](fichas/npc/tomas_recruit.md) |
+| A-OFC | Oficina Pack (Tio Gringo + alunos) | facility | Badlands · Pack · oficina | metalurgia, peças | chapas, perfis, sucata | Sem linha de produção de casas. [Tio Gringo](fichas/npc/tio_gringo.md) |
+| A-NOD | Badlands Node | sistema | Badlands · Pack | nenhum output confirmado | residual orgânico, manutenção | E007 aprovado. Filtragem e biodigestor não confirmados. |
 | A-PCK | Pack (comum) | facção | Badlands · acampamento | — (consome coletivo) | higiene, comida, peças, combustível | “o pack tem…” |
 | A-RYA | Ryan | PC | móvel · oficina Pack | drones, protótipos, reparos, custom chrome | componentes, chrome scav, tempo | **≠** loadout da ficha |
 | A-VAL | Valk / Mule | crew | Mule · tenda | — | munição, combustível, kit campo | equipe Valk+Mule |
