@@ -579,6 +579,8 @@ A integração só deve ser considerada concluída quando o usuário tiver: (a) 
 
 Quem só tem este arquivo e o GitHub lê a seção 13.0 antes do resto. Ela separa a linha estável do commit da branch `auditoria/narracao`. O usuário ainda não confirmou o resultado. `plans/` não foi limpo. A seção 12.4 continua aberta.
 
+**Nota posterior.** As propostas pontuais desta cópia de trabalho estão na seção 13.13. Não aplicam os oficiais. Não encerram esta seção. O critério (f) continua à espera do usuário.
+
 ---
 
 ## 13. Controle da cópia local — 31 de Dezembro de 2026
@@ -759,3 +761,35 @@ A seção 12.4 continua aberta. O critério (f) não está cumprido. A limpeza d
 ### 13.12 Precedência das contagens
 
 As notas “Nota posterior” nas seções 11.9, 11.11, 12, 12.2, 12.3, 13.0, 13.1, 13.5, 13.7 e 13.9 entram neste commit de `auditoria/narracao`, cujo pai é `50deeb8`. O texto anterior de cada seção permanece. Confirmado: não. A seção 12.4 continua aberta. Nenhum arquivo oficial foi alterado. Nada em `plans/` foi apagado.
+
+### 13.13 Propostas pontuais após a auditoria de `c64c9c0`
+
+Esta passagem não aplica correção em arquivo oficial. Os oficiais citados continuam como estavam em `c64c9c0`. As propostas estão em [propostas_correcao_pontual_auditoria.md](propostas_correcao_pontual_auditoria.md). Existir esse arquivo não é integração. Não copiar o arquivo por cima de nenhum destino. Aplicar só o bloco que o usuário aceitar, no destino indicado, sem levar o restante.
+
+A seção 12.4 continua aberta. O critério (f) não está cumprido. Nada em `plans/` foi apagado. A limpeza não começou. Confirmado: não.
+
+A contagem válida no commit `c64c9c0` continua a ser 37 nomes. O arquivo de propostas entra na cópia de trabalho e só passa a contar depois de um commit. Este texto não altera as seções 13.10 e 13.11.
+
+| Inconsistência | Proposta | Evidência | Marca |
+|---|---|---|---|
+| A4 diz que o Node avançou | Trocar só esse ponto de partida | A tabela E007 do mesmo arquivo já limita filtragem e biodigestor | Não aplicado |
+| `arcos_encerrados.md` trata E008 como vigilância, o Node como implementação e as casas como revelação pendente, e mistura a conversa privada | Trocar a conclusão L e três linhas da tabela | O resumo 036 separa a manhã da tenda. A fila já tem E008, E007 e E012 | Não aplicado |
+| A nota de Sasha diz que a despedida não fechou | Nota da 036, com +20 igual. Lira ganha a conversa, com +28 igual | Resumo 036: conversas feitas, sem delta de reputação | Não aplicado |
+| O pulso do Tio está em 03/08 e fala em time de produção | Não re-rolar. Qualificar o evento de 11–14/07 e o gancho no presente | A ficha já descreve oficina, não equipe. Os resumos 029, 033 e 034 não são pulso | Não aplicado |
+| Julho afirma avanço de biodigestor e filtragem | Manter o período e marcar a fonte como sessão 010 | O resumo 010 diz que tomavam forma. Os resumos 012, 013 e 015 não confirmam instalação | Não aplicado |
+
+Ficam com o usuário: aplicar algum bloco; copiar “Semana combinada” para fora do resumo 036; re-rolar o pulso do Tio até 11/08. Nenhuma das três foi feita. Não houve commit nem push.
+
+**Nota posterior.** A tabela acima é a primeira redação desta cópia de trabalho, antes da revisão integral. Não foi aplicada. A segunda versão consolidada do mesmo arquivo de propostas é a que vale para uma aplicação futura. A tabela acima não se aplica por cima dela. As seções 13.10, 13.11 e 13.12 não foram reescritas. A seção 12.4 continua aberta. O critério (f) não está cumprido. Confirmado: não.
+
+| Inconsistência | Segunda versão | Evidência | Marca |
+|---|---|---|---|
+| A4 diz que o Node avançou | Bloco 1, como na primeira redação | A tabela E007 do mesmo arquivo já limita filtragem e biodigestor | Não aplicado |
+| Três linhas de `arcos_encerrados.md` | Bloco 2.2, como na primeira redação: E008 residual, E007 sem instalação, E012 no grupo que já viu | A fila já tem E008, E007 e E012 | Não aplicado |
+| A conclusão L mistura a conversa da tenda | Bloco 2.1 ajustado: manhã e tenda separadas; a conduta de Sasha não é frase ouvida; “como amigos” fica; “Semana combinada” não sai do resumo 036; “sem cobrança” cita o board; a fonte do resumo continua textual | Resumo 036; board | Não aplicado |
+| A nota de Sasha | Bloco 3 ajustado: “despedida calorosa” de 019 permanece; a conversa da 036 entra; sem delta; +20 igual; a nota não declara fim da cautela. Lira, aprovada, +28 igual | Resumos 019 e 036 | Não aplicado |
+| O pulso do Tio | Não re-rolar. Presença documentada: forja 05/08, forja 06/08, início da olaria na manhã de 07/08. O rótulo “Time de produção” fica, com ressalva. “Pedido de recruta” fica, como linguagem de 03/08 | Resumos 029, 033 e 034; ficha do Tio | Não aplicado |
+| Sessão 010 na cronologia e nas consequências | Blocos 5.1 e 5.3, como na primeira redação: manter a frase e marcar o limite | Resumo 010 | Não aplicado |
+| Cronologia de 16–21/07 | Bloco 5.2 ajustado: a entrada não é relatório de instalação. A fórmula de biodigestor e filtragem a tomar forma é só a sessão 010. Os resumos 012, 013 e 015 não confirmam componente instalado | Resumos 010, 012, 013 e 015 | Não aplicado |
+
+A segunda versão traz, no fim, “Pendências relacionadas — fora desta aplicação”: fichas de Sasha e Lira paradas em 019; “linha de produção” no resumo 010; a ficha do Tio sem Sasha e Lira na lista de 14/07; a formulação da porta no handoff, como conhecimento do narrador. Esses quatro itens não são correção aprovada e não se aplicam por esta nota. Aplicar um bloco continua à espera do usuário. Não houve commit nem push.
