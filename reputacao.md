@@ -40,8 +40,8 @@ Marca pública: **Void List**. Preferir **função** (“a solo”, “o tech”
 | **Mara**                 | +38       | Estufa / água        | Responsável estabelecida. Cultivo e ciclo biológico. |
 | **Elias**                | +35       | Refinaria / destilaria | Responsável estabelecido. Pequena produção experimental de bebida destilada. |
 | **Tomas**                | +33       | Mecânica             | Responsável estabelecido. Suporte mecânico. Não responde pelo processo biológico nem químico. |
-| **Sasha**                | +20       | Pack / Confiança cautelosa | Pós-viagem 019: “não some sem avisar”; despedida calorosa; ainda não fechada |
-| **Lira**                 | +28       | Pack / Cooperativa   | Pós-viagem 019: “foi bom / chama de novo”; overwatch; aberta a novas saídas |
+| **Sasha**                | +20       | Pack / Confiança cautelosa | Pós-viagem 019: “não some sem avisar”; despedida calorosa. Conversa de despedida feita na 036. Sem delta numérico. |
+| **Lira**                 | +28       | Pack / Cooperativa   | Pós-viagem 019: “foi bom / chama de novo”; overwatch; aberta a novas saídas. Conversa de despedida feita na 036. Sem delta numérico. |
 
 ---
 

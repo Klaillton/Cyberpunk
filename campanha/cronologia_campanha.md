@@ -96,6 +96,7 @@ Os detalhes completos de cada evento e a sequência exata entre as operações d
 - Materiais de construção e componentes mecânicos são levados ao Pack.
 - Ryan inicia a fabricação de peças para um protótipo de casas modulares dobráveis, envolvendo alunos do Tio Gringo sem revelar inicialmente o propósito final.
 - O Badlands Node avança com biodigestor e filtragem de água sob responsabilidade distribuída.
+- Esta frase é o registo da sessão 010. O resumo diz que biodigestor e filtragem tomavam forma. Não confirma instalação, teste ou operação.
 - A scav de containers inteiros fica planejada para o dia seguinte.
 
 ### 09–15/07/2026 — Protótipo das casas modulares e apresentação a Reyes
@@ -119,6 +120,7 @@ O projeto das casas passa a ser uma contribuição concreta de longo prazo para 
 **[REGISTRADO EM RESUMOS 012–015, DETALHE PARCIAL]**
 
 - O Pack continua avançando em projetos de autonomia, incluindo água, biodigestor, produção e estruturas.
+- Esta entrada não é relatório de instalação. O único registo que nomeia biodigestor e filtragem a tomar forma é a sessão 010. Os resumos 012, 013 e 015 falam em progresso ou segundo plano do Node, sem componente instalado confirmado.
 - Há uma incursão/observação relacionada a uma torre Raffen e uma base militar; os registros posteriores indicam reconhecimento externo e vigilância, sem confirmar uma infiltração na base militar.
 - Ryan e Valk conversam sobre a possibilidade de retornar a Night City juntos.
 - O relacionamento continua a se aprofundar.

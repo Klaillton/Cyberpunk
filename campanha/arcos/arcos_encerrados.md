@@ -197,9 +197,17 @@ Não encerrar uma linha apenas porque:
 **Estado:** Etapa encerrada  
 **Sessão:** 036 · 11/08/2026
 
-**Conclusão conhecida:** Ryan conversou separadamente com Lira e Sasha. O convite para uma possível visita futura a Night City foi esclarecido como iniciativa de Ryan; a porta fechada por Valkirya do lado dela foi reconhecida, sem impedir o contato de Ryan com as duas.
+**Conclusão conhecida:** Ryan conversou separadamente com Lira e com Sasha na manhã de 11/08.
 
-**O que permanece:** a semana de despedida no Pack ainda está em andamento no estado mais recente. Portanto, as conversas específicas estão concluídas, mas a despedida geral e a partida não estão encerradas.
+Lira, no pátio, ouviu o que foi dito nessa conversa: discrição sobre o momento íntimo anterior, os pássaros ficam, e a porta de Night City foi referida como fechada por Valkirya.
+
+Sasha, na oficina, ouviu que o convite era de Ryan. A conduta dela nessa conversa foi segurar a porta fechada por Valkirya e não atravessar no meio dos dois. O residual positivo manteve-se.
+
+As duas conversas da manhã esclareceram o convite de visita futura como amigos.
+
+O esclarecimento posterior, na tenda, ficou entre Ryan e Valk. Valk fechou a porta do lado dela; o contato de Ryan com Sasha e Lira é dele. Sasha e Lira não ouviram essa conversa. Não lhes atribuir “do lado dela” nem “o contato é dele”.
+
+**O que permanece:** A semana de despedida no Pack continua. As duas conversas da manhã estão feitas. A despedida geral e a partida não estão encerradas. Partir ao fim da semana é decisão de Ryan, sem cobrança. A fórmula “sem cobrança” tem fonte no board (`board/board_campanha.md`: “Ninguém cobra”; `board/arco_ativo.md`: “Ninguém cobra nem transforma a permanência em obrigação”). Não está no resumo 036.
 
 **Fonte canônica:** `logs/sessao_resumo_036.md`; `logs/handoff_atual.md`.
 
@@ -211,9 +219,9 @@ Não encerrar uma linha apenas porque:
 |---|---|---|
 | Investigação da Biotechnica (E001) | Em andamento | Não há confirmação de identificação dos responsáveis. |
 | Possível retaliação/abordagem da Biotechnica (E006) | Potencial, não ativada | Não ocorreu; não tratar possibilidade como evento concluído. |
-| Vigilância da célula Cutter (E008) | Em andamento | Debrief encerrado, vigilância não. |
-| Badlands Node (E007) | Em andamento | Implementação ainda em progresso. |
-| Casas modulares (E012) | Em andamento | E014 resolveu apenas a resposta de Reyes; a revelação ao Pack ainda constava pendente. |
+| Célula Cutter (E008) | Residual, sem ação | Patrulha associada destruída em 02/08. Recon 04/08 e debrief da 033 feitos, sem raid. Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada. |
+| Badlands Node (E007) | Em andamento, só como status macro | Aprovado em 03/07. Papéis de Mara, Tomas e Elias delegados. Filtragem e biodigestor não confirmados como instalados, testados ou em operação. |
+| Casas modulares (E012) | Em andamento no grupo que já viu | E014 é a resposta de Reyes nesse grupo: Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O restante do Pack não foi informado. Sem produção em escala, sem equipe de produção e sem casas entregues. Não é revelação pendente ao Pack. |
 | Visita à Doc Moreau (E011) | Pendente | Promessa ainda não cumprida no estado registrado. |
 | Tutoria Valk + Sasha/Lira (E016) | Em andamento | Linha contínua. |
 | Interesse de Alex em Valk (E004) | Em andamento, off-screen | Não foi resolvido; está fora de cena. |

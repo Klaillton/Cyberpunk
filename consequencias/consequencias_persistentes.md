@@ -189,7 +189,7 @@ Na manhã de 05/07, Ryan retomou supervisão do núcleo técnico (Tomas, Mara, E
 
 Ryan executou scav tática com time (Valk, Rusty, Scout + 2; dois veículos). Reconhecimento solo + drones (Hornet, Vesper, Barbed); área limpa. Recuperou material estrutural (chapas, perfis, tubulações, vigas, isolamento, peças mecânicas); containers inteiros ficaram para segunda viagem. Trabalho em duplas com cobertura de perímetro.
 
-Nos dias seguintes, trabalhou na oficina com alunos do Tio Gringo (propósito das peças ainda secreto naquele momento). Peças complexas feitas por Ryan; o volume daqueles dias, pelos alunos. Isso não cria uma equipe de produção que permaneça. Cerca em estrela e **Badlands Node** (biodigestor + filtragem de água) avançaram em paralelo. Destilaria e estufa seguiram sob o núcleo técnico.
+Nos dias seguintes, trabalhou na oficina com alunos do Tio Gringo (propósito das peças ainda secreto naquele momento). Peças complexas feitas por Ryan; o volume daqueles dias, pelos alunos. Isso não cria uma equipe de produção que permaneça. Cerca em estrela e **Badlands Node** (biodigestor + filtragem de água) avançaram em paralelo. Destilaria e estufa seguiram sob o núcleo técnico. A frase de avanço do biodigestor e da filtragem é o registo da sessão 010. Não confirma instalação, teste ou operação posterior.
 
 Fim do período: peças principais quase prontas para protótipo; **scav de containers** marcada para o dia seguinte (Valk organiza). Ryan verbalizou eventual partida e desejo de legado no pack; Valk se ofereceu para ir com ele à Doc.
 

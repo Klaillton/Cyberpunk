@@ -130,7 +130,7 @@ Dar continuidade às relações por meio de escolhas e convivência, não por um
 **Pontos de partida registrados**
 - Ryan e Valk foram acolhidos no Pack de Reyes após a fuga de Night City.
 - Ryan contribuiu para projetos de infraestrutura, capacitação e autonomia.
-- O Badlands Node avançou com responsabilidades distribuídas entre Mara, Tomas e Elias.
+- O Badlands Node foi aprovado por Reyes em 03/07. Mara, Tomas e Elias têm responsabilidades distribuídas. Essa distribuição não confirma filtragem nem biodigestor instalados, testados ou em operação.
 - As casas modulares seguem no grupo Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e alunos presentes. O resto do Pack não sabe. Sem produção em escala.
 - A olaria de cinco câmaras foi concluída na oficina. Destilaria: pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento.
 - A semana de despedida está em andamento; a partida ao fim dela é uma decisão disponível a Ryan, não uma ordem do Pack.
