@@ -27,6 +27,9 @@ Sem história de sessão. Sem voz. Sem SOP. Nome de marca só onde a ficha já t
 | Echo | `sala_echo` · `barraca_echo` · `uncredited` |
 | Leopold | `uncredited` · `cozinha_mara` · `pista_leo` |
 | Kaz | `stick` · `oficina_rua` · `motel` |
+| Mara | `estufa` · `refeitorio` · `tenda` |
+| Elias | `refinaria` · `destilaria` · `refeitorio` |
+| Tomas | `refinaria` · `estufa` · `oficina` |
 
 ---
 
@@ -60,10 +63,43 @@ Onde: Pack · oficina do Tio Gringo
 Quem usa: Tio Gringo, alunos, Ryan  
 O que É: forja e usinagem no mesmo lugar. Depósito ligado a essa oficina. Sucata na prateleira esquerda.  
 O que NÃO é: a garagem do Rusty.  
-Olaria (E019): não está montada. Spec e beat de oficina em [projetos_ryan.md](../logs/projetos_ryan.md). Não inventar forno, terra no chão nem tabuleiro antes de abrir esse arquivo.  
+Olaria (E019): cinco câmaras, concluída e operacional desde a sessão 034. Instalação do Pack. A técnica ficou com o Pack. Defumador e secador de alimento entram quando a forja está ligada. Ryan não é o operador obrigatório. Histórico: [downtime_ryan.md](../logs/downtime_ryan.md).  
 Máquinas (feitas no conserto do gerador principal): extrusora; torno (gira o bloco para desbastar; **029:** embreagem improvisada no motor de avanço — fio + relé corta corrente se o bit morder forte); máquina de corte; furadeira de bancada.  
 Quem mexe: Tio no dia a dia. Ryan nas máquinas que ele pôs. Rusty não manda aqui.  
 Porta: aberta no dia. Corpos: Tio na forja; aluno na bancada, sem nome. A nota pode fechar.
+
+## estufa · cultivo
+
+Nome: estufa do Pack  
+Onde: Pack · área de cultivo  
+Quem usa: Mara e quem trabalha o cultivo  
+O que É: cultivo e hidroponia do Pack. Água e ciclo biológico são dela.  
+O que NÃO é: a cozinha da Mara Velez em Night City, a destilaria ou a refinaria.  
+Estado: cultivos estabelecidos e primeiras colheitas pequenas, contribuição parcial à alimentação. Sem cultura, peso ou frequência escritos. Isto não prova filtragem nem biodigestor do Node.  
+Quem mexe: Mara. Tomas só no suporte mecânico. A rotina não espera o Ryan.  
+Porta: fechada. A nota nomeia quem está. A tag não põe a Mara na cena.
+
+## refinaria · processamento
+
+Nome: refinaria do Pack  
+Onde: Pack · área de processamento  
+Quem usa: Elias e quem ele põe no processamento  
+O que É: processamento químico do Pack. Distinto da destilaria.  
+O que NÃO é: a destilaria, a forja do Tio ou a garagem do Rusty.  
+Estado: processamento inicial em pequena escala. Sem produto, volume ou rendimento escritos.  
+Quem mexe: Elias. Tomas no suporte mecânico e na logística. Não espera o Ryan.  
+Porta: fechada. A nota nomeia quem está. A tag não põe o Elias na cena.
+
+## destilaria · bebida
+
+Nome: destilaria do Pack  
+Onde: Pack · área de produção  
+Quem usa: Elias e quem ele põe na destilação  
+O que É: destilação do Pack. Não é a refinaria.  
+O que NÃO é: cerveja. Cerveja, se aparecer, é fermentação à parte.  
+Estado: instalação pronta. Pequena produção experimental inicial de bebida destilada, sob Elias. Sem volume, rendimento, teor ou frequência. Não depende do Ryan.  
+Quem mexe: Elias.  
+Porta: fechada. A nota nomeia quem está. A tag não põe o Elias na cena.
 
 ## garagem · veículos
 

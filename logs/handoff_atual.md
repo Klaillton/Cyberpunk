@@ -36,7 +36,7 @@ Boot OK · ~11/08/2026 tarde · tenda Pack · Valk = residual · boca ramo 3 (a 
 | Data | **~11/08/2026**, tarde |
 | Local | Tenda Pack. Residual alto. |
 | Chip E015 | Token gasto. Casca em branco no Warden. Sem token. |
-| Cutter | Corte 04/08 **feito**. Debrief **feito**. Vigilância se precisar. Sem raid. |
+| Cutter | Corte 04/08 **feito**. Debrief **feito**. Sem raid. Sem vigilância contínua confirmada. Destino posterior de Cutter desconhecido. |
 | Condor | Unmanned; no Pack |
 | Ryan × Valk | 019 + residual alto. Porta NC fechada do lado dela; contato dele livre. |
 | Reyes | Debrief **feito**. Sem base. |
@@ -44,7 +44,7 @@ Boot OK · ~11/08/2026 tarde · tenda Pack · Valk = residual · boca ramo 3 (a 
 | Crew / safehouse | Off-screen em NC. Ryan não ocupou. Não narrar até o NOW ser a casa. Chegada não é reunião |
 | Steel | Sem contato. Sem custo escrito |
 | Base militar | **Não entra agora** |
-| Destilaria | Alívio de peso + disco prontos. Primeiro ciclo sob Elias. Ryan não precisa ficar. |
+| Destilaria | Pronta. Pequena produção experimental inicial de bebida destilada, sob Elias. Sem volume nem rendimento. Não depende de Ryan. |
 | Partida | Disponível ao fim da semana de despedida. É dele. Sem pendência que prenda |
 | Olaria | Cinco câmaras concluídas na oficina (serpentina residual). Técnica de peças com o Pack. |
 | Semana de despedida | Em andamento. Conversas com Sasha/Lira feitas. |
@@ -99,7 +99,7 @@ NOW = tenda → **ramo 3**. O lugar da frase escolhe o ramo: refeitório/pátio/
 - Ruleset **1.4.0** (F18); loadout sob demanda; chrome na jogada = número ou função; sem inventar mods
 
 ## Estado
-- **~11/08/2026 tarde** · tenda Pack · residual alto · debrief feito · olaria concluída · destilaria pronta; o primeiro ciclo é do Elias · semana de despedida em andamento · conversas Sasha/Lira feitas · porta NC esclarecida
+- **~11/08/2026 tarde** · tenda Pack · residual alto · debrief feito · olaria concluída · destilaria pronta; pequena produção experimental inicial de bebida destilada, sob Elias · semana de despedida em andamento · conversas Sasha/Lira feitas · porta NC esclarecida
 - E015 resolvido (Kaz chamou; token gasto; casca do chip no Warden, sem token)
 - Canal reserva existe (Ryan, Kaz, Sparrow). Mensagem fica no servidor. Sem tráfego direto. Steel fora
 - A casa existe em NC. A crew escrita está na cidade, fora desta cena. Ryan não a ocupou. Não narrar até o NOW ser a casa

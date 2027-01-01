@@ -1,13 +1,15 @@
 # Pulso - Recrutas (Mara, Elias, Tomas)
 
-**Última atualização:** 15 de Julho de 2026 (sessão 011)
-**Escopo:** Acionar com Ryan nas **Badlands** (acampamento). Integração ativa desde 01/07.
+**Última atualização do pulso:** 15 de Julho de 2026 (sessão 011)
+**Escopo:** Acionar com Ryan nas **Badlands** (acampamento). O nome do arquivo é legado.
+
+**Estado 11/08/2026 (sessão 036):** Mara, Elias e Tomas são membros estabelecidos, com autonomia operacional. Não estão em avaliação. O texto abaixo é o pulso de 15/07; as perguntas não reabrem supervisão. Destilaria: pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento. Estufa: cultivos estabelecidos e primeiras colheitas pequenas, sem quantidade. Node: aprovado em 03/07, com papéis delegados; filtragem e biodigestor não confirmados como instalados ou testados.
 
 ## Motivações Atuais
 
-- **Mara:** Liderar ciclo biológico e água no **Badlands Node v0.1** (módulo piloto Água + Biodigestor).
-- **Elias:** Operar destilaria com autonomia; integrar excedente econômico ao Node.
-- **Tomas:** Entregar mecânica e protótipos no Node (bombas, eólica); adaptar-se sob **monitoramento**.
+- **Mara:** Água e biologia em rotina gradual, mais a estufa. Isso não prova o filtro nem o biodigestor do Node.
+- **Elias:** Destilaria com autonomia. Pequena produção experimental inicial de bebida destilada, sem volume nem rendimento. Não depende de Ryan.
+- **Tomas:** Manutenção preventiva e suporte mecânico. Sem equipamento recuperado inventado e sem monitoramento de novato.
 
 ## Perguntas de Pulso
 
@@ -38,7 +40,7 @@
 - **03/07/2026 (tarde)** — Elias pediu válvula ao Tio Gringo; integração positiva na destilaria.
 - **03/07/2026 (tarde)** — Mara ajudou a carregar suprimentos com membros antigos do pack.
 - **03/07/2026 (dia)** — **Badlands Node v0.1** aprovado por Reyes; papéis delegados: Mara (água/bio), Tomas (mecânica), Elias (destilaria). *(sessão 007)*
-- **11–14/07/2026** — Alunos do Tio Gringo participaram da montagem/apresentação do protótipo casas (time de produção).
+- **11–14/07/2026** — Alunos do Tio Gringo participaram da montagem e da apresentação do protótipo. Não há equipe de produção à parte. O restante do Pack não foi informado.
 
 ## Relação com Ryan
 

@@ -1,8 +1,8 @@
 # Sistema de Reputação
 
-**Verificado até:** sessão 033 · **Alterado em:** 02 de Agosto de 2026
+**Verificado até:** sessão 036 · **Alterado em:** 31 de Dezembro de 2026
 
-**Última atualização:** 02 de Agosto de 2026 (pós-024; caça protegida / Cutter)
+**Última atualização:** 31 de Dezembro de 2026. Sessões 034–036 sem delta numérico. Os valores abaixo não mudam por inferência.
 
 **Vazamentos da Echo** (reputação anti-corp / rua vs Heat): [sistema/echo_exposicao.md](sistema/echo_exposicao.md).  
 Marca pública: **Void List**. Preferir **função** (“a solo”, “o tech”) + marca — não rostos/handles. Heat individual ≠ Heat Global ([heat.md](heat.md)).
@@ -12,7 +12,7 @@ Marca pública: **Void List**. Preferir **função** (“a solo”, “o tech”
 | Facção / Grupo              | Reputação | Nível          | Notas                                                                            |
 | --------------------------- | --------- | -------------- | -------------------------------------------------------------------------------- |
 | **Pack Nômade de Badlands** | +78       | Muito Positiva | +3 (024: caça protegida + debrief Reyes). Demo drones 20/07 já no total anterior. |
-| **Raffen Shiv (remanescentes)** | -50   | Hostil         | Torre 04/07 + patrulha **Cutter** 02/08 destruída; camp leste (~2h) intacto. |
+| **Raffen Shiv (remanescentes)** | -50   | Hostil         | Torre 04/07 + patrulha **Cutter** 02/08 destruída. Recon 04/08 e debrief feitos, sem raid. Destino atual desconhecido. |
 | **Biotechnica (BT)**        | -35       | Hostil         | A crew realizou uma operação limpa contra eles. Ainda sem retaliação confirmada. |
 | **Arasaka**                 | -70       | Muito Hostil   | Ryan é ex-funcionário traído. Evita qualquer contato.                            |
 | **Kaz "The Broker"**        | +40       | Positiva       | Vê potencial na crew e está trazendo mais jobs. Sem contato direto desde 25/06.  |
@@ -33,13 +33,13 @@ Marca pública: **Void List**. Preferir **função** (“a solo”, “o tech”
 
 | NPC                      | Reputação | Tipo de Relação      | Notas |
 | ------------------------ | --------- | -------------------- | ----- |
-| **Reyes**                | +56       | Líder / Estratégico  | Debrief 024 aceito; rastreio Cutter amanhã; E014 intacto |
+| **Reyes**                | +56       | Líder / Estratégico  | Debrief 033 feito. E014 resolvido no grupo que viu o protótipo; sem produção em escala. |
 | **Tio Gringo**           | +65       | Mentor / Forja       | Alta estima; testou Condor; co-apresentou protótipo |
 | **Rusty**                | +42       | Colaborador técnico  | Scav containers 10/07; garagem/veículos |
 | **Scout**                | +32       | Sentinela / recon     | Scavs 05/07 e 10/07 — apelido canônico ([ficha](fichas/npc/scout.md)) |
-| **Mara**                 | +38       | Recruta / Node       | Estufa e água; integração positiva |
-| **Elias**                | +35       | Recruta / Destilaria | Autonomia na refinaria |
-| **Tomas**                | +33       | Recruta / Mecânica   | Turbina/Node; monitoramento contínuo |
+| **Mara**                 | +38       | Estufa / água        | Responsável estabelecida. Cultivo e ciclo biológico. |
+| **Elias**                | +35       | Refinaria / destilaria | Responsável estabelecido. Pequena produção experimental de bebida destilada. |
+| **Tomas**                | +33       | Mecânica             | Responsável estabelecido. Suporte mecânico. Não responde pelo processo biológico nem químico. |
 | **Sasha**                | +20       | Pack / Confiança cautelosa | Pós-viagem 019: “não some sem avisar”; despedida calorosa; ainda não fechada |
 | **Lira**                 | +28       | Pack / Cooperativa   | Pós-viagem 019: “foi bom / chama de novo”; overwatch; aberta a novas saídas |
 

@@ -36,14 +36,14 @@
 | 01–02/07/2026 | Recebe recrutas Mara, Elias, Tomas; reunião estratégica com Ryan e Tio Gringo. |
 | 03/07/2026 | **Aprovou oficialmente** o projeto **Badlands Node v0.1** após apresentação de Ryan. |
 | 04/07/2026 | Recebeu debrief de Ryan após operação na Torre Raffen (6 reféns, ameaça neutralizada). |
-| 14/07/2026 | Apresentação formal do **protótipo casas modulares** — Valk + Tio Gringo + alunos; Ryan suporte técnico. |
-| ~15–20/07/2026 | **E014 resolvido (implícito):** produção e capacitação **aprovadas**; revelação **pública** ao pack geral **adiada** (F11). Sem discurso documentado. |
+| 14/07/2026 | Protótipo das casas mostrado a Reyes, com Ryan, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O restante do Pack não foi informado. |
+| depois | **E014 resolvido** nessa resposta. Sem aprovação de produção em escala e sem casas entregues ao coletivo. |
 | 24–27/07/2026 | Ryan+Valk (e Sasha/Lira) saíram e **voltaram**; ad anônimo no ar. Sem anúncio formal ao pack geral. |
 | 28–29/07/2026 | Ryan constrói módulo de sinal para o Condor (coleta do ad). Tio reserva o pássaro **30/07 15h–17h**. Ideia de assistente (E020) = **conceito**; forma vigente **cobra mimética** (na 020 saiu como bola). Sem prazo; Ryan ainda não apresentou. |
 
 ## Relação com a crew
 
-- **Ryan:** Arquiteto/mentor de confiança; cautela residual pelo lado operador. E014 **não** está pendente — produção ok, farol público fechado de propósito.
+- **Ryan:** Arquiteto/mentor de confiança; cautela residual pelo lado operador. E014 está resolvido no grupo da apresentação. Não há produção em escala.
 - **Valk:** Parceira operacional de Ryan; liderou a apresentação das casas.
 
 ## Notas para o narrador

@@ -4,7 +4,7 @@
 
 Não é boot. Não é diário. O Finalizar anota trabalho feito no downtime. Aqui só entra status, escopo ou um fato novo. Não reescrever este arquivo no fechamento.
 
-**Relógio da mesa:** ~06/08/2026, tarde, tenda. Nada abaixo substitui a 033.
+**Relógio da mesa:** ~11/08/2026, tarde, tenda. O resumo 036 prevalece sobre o fecho antigo da 033.
 
 ---
 
@@ -12,16 +12,18 @@ Não é boot. Não é diário. O Finalizar anota trabalho feito no downtime. Aqu
 
 | ID | O quê | Status | Onde está o detalhe |
 | -- | ----- | ------ | ------------------- |
-| **E019** | Olaria integrada | Plano simplificado. Construção **não** começou em sessão fechada | Esta página |
+| **E019** | Olaria integrada | **Concluído na sessão 034.** Cinco câmaras. Técnica com o Pack | [downtime](downtime_ryan.md) |
 | **E020** | Assistente da Reyes (cobra mimética) | Conceito. Ryan ainda não apresentou | [downtime](downtime_ryan.md) § ideia · [fila](../event_queue.md) |
 | — | Torre remota da HMG + compensador | Ideia. Sem corpo. Traço de pintle na estrada (029) | [downtime](downtime_ryan.md) 024 / 029 |
 | **E017** | Enxame de mini-drones | Sondagem. Baixa | [fila](../event_queue.md) |
-| **E007** | Badlands Node | Em andamento | [fila](../event_queue.md) · Pack |
-| **E012** | Casas modulares | Em andamento. Revelação geral ainda parcial (F11) | [fila](../event_queue.md) |
+| **E007** | Badlands Node | Em andamento no status macro. Estágio técnico não confirmado | [badlands_node.md](../pulso_do_mundo/pack_badlands/badlands_node.md) |
+| **E012** | Casas modulares | Em andamento. Conhecem: Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O resto do Pack não | [fila](../event_queue.md) |
 
 ---
 
 ## E019 — Olaria integrada
+
+**Estado 034:** cinco câmaras concluídas na oficina, serpentina no calor da forja, primeiro teste feito, técnica entregue ao Pack. Desidratador e cogeração não fazem parte deste fecho. O texto abaixo guarda a spec de origem; não descreve o forno como por montar.
 
 **Origem (016, 23/07):** almoço. Ryan apresentou olaria + desidratador + cogeração (serpentina, três câmaras, argila local). Tio Gringo cauteloso, discussão depois do retorno. Cozinha animada com o desidratador. Ideia **delegada**. Nada construído.
 

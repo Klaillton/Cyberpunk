@@ -79,17 +79,17 @@ A nota responde, e para:
 
 ## E008 · Cutter
 
-**Por que a cena existe.** A recon de 04/08 fechou o corte. Sete visíveis. Lona morta. O que falta é o debrief, não outro raid.
+**Por que a cena existe.** A recon de 04/08 e o debrief da 033 fecharam o corte. Sem raid. Não há cena em aberto.
 
-**Quem cumpre o papel.** Reyes, pela nota acima. A célula não ganha NPC novo para “explicar” o corte.
+**Quem cumpre o papel.** Ninguém nesta hora. A célula não ganha NPC novo.
 
-**Direção.** O debrief. A célula continua onde a recon deixou.
+**Direção.** Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada. O visto em 04/08 é histórico.
 
-**Forma de fechar.** A mesma saída da nota Reyes. Sem raid. Sem entrada na base militar.
+**Forma de fechar.** Já fechado no debrief. Sem raid. Sem entrada na base militar.
 
-**Custo de recusar.** O camp leste segue como na recon de 04/08. Sem evento novo para encher a espera.
+**Custo de recusar.** Não há espera aberta. Não tratar o acampamento do rio seco como ainda lá.
 
-**Indefinido.** Quando Ryan volta. O que ele reporta.
+**Indefinido.** O paradeiro posterior. Não preencher sem fonte nova.
 
 
 ## Nota seguinte

@@ -4,7 +4,8 @@
 **Não é tier-0 completo** — o narrador lê sob demanda quando a cena estagna ou o arco avança.  
 **Índice no boot:** bloco **NORTE** em [context_pack_atual.md](../logs/context_pack_atual.md) (curto / médio / longo / fora). Este arquivo = operação L1. **Não** copiar os bullets do pack aqui.  
 **Inventário longo prazo:** [event_queue.md](../event_queue.md).  
-**Atualizado:** ~10/08/2026 (pós-034) · sessão vigente **034** · próxima **035**
+**Atualizado:** ~11/08/2026 (pós-036) · sessão vigente **036** · próxima **037**  
+**Direção macro:** [campanha/plano_diretor.md](../campanha/plano_diretor.md) e [campanha/arcos/](../campanha/arcos/). Não é NOW. O pack vence a cena. Hipótese da pasta campanha não entra na boca.
 
 ---
 
@@ -73,15 +74,15 @@
 
 ---
 
-## 3. L1 — Arco em foco agora: **ciclo do Pack encerrado** (debrief fechado)
+## 3. L1 — Arco em foco agora: semana de despedida no Pack
 
 | Campo | Valor |
 | ----- | ----- |
-| **ID** | E015 resolvido. Debrief Reyes feito. E019 olaria concluída. E011 continua no pacote NC, off-screen |
-| **Fase** | 10/08 noite. Tenda. Olaria entregue. Destilaria com o Elias. Sem pendência que prenda o Ryan |
+| **ID** | E015 resolvido. Debrief Reyes feito. E019 olaria concluída. A semana de despedida não tem resultado marcado |
+| **Fase** | ~11/08/2026, tarde. Tenda. Conversas com Sasha e Lira feitas. Esclarecimento da porta de NC feito, e só entre Ryan e Valk |
 | **Local do PC** | Tenda do Pack. Ryan e Valkirya. Porta fechada |
-| **Objetivo do arco** | Nenhum obrigatório. A partida está disponível e é dele. A casa não entra nesta cena. Acordo 019 = **perguntar**, não cobrar |
-| **Fora de foco (1 linha)** | Steel sem contato, fora do canal, sem custo · BT latente · E020 cobra Reyes · **não** reabrir debrief / caixa 101 / canyon / base |
+| **Objetivo do arco** | Dar espaço à semana que ele escolheu. Partir ao fim dela é dele. Ninguém cobra nem transforma a permanência em obrigação |
+| **Fora de foco (1 linha)** | Canal reserva existe e não foi usado. Steel sem contato e sem custo. BT latente. E020 continua conceito. Base fora. Não reabrir debrief, caixa 101, canyon ou SOP Condor |
 
 ### 3.1 Batidas possíveis (ordem flexível)
 
@@ -104,7 +105,7 @@ Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 1. **Ninguém cobra a partida.** Se ele ficar na tenda, a Valk traz uma coisa já dela. Sem lista. **Sem** hop na boca. **Sem** caderno. **Sem** reabrir a caixa.  
 2. **Canal reserva:** existe. Não chama ninguém nesta tenda.  
 3. **Pátio ou oficina:** se ele for, quem já está no lugar pode falar. Sem discurso de despedida.  
-4. **Cutter:** camp leste ainda lá; **não** raid hoje.
+4. **Cutter:** recon e debrief feitos. Sem raid. Destino e estado atual desconhecidos. Sem vigilância contínua.
 
 ### 3.3 Off-screen agora (E015) — instância da §2.1
 
@@ -114,7 +115,7 @@ Ordem fixa — narrador pega **1 item por bloco de idle**, não a lista inteira:
 | **Marcus “Steel” Rivera** ([ficha](../fichas/npc/marcus_steel_rivera.md)) | NC | Sem contato na 032 | Fora do canal reserva. Sem custo escrito | Lacuna | Não inventar o motivo | **Pessoa**, não sistema; ≠ Echo Rivera |
 | **Lina “Sparrow” Park** ([ficha](../fichas/npc/lina_park.md)) | NC | Falou na 032 e levou ao motel | No canal reserva. Não está no Pack | Quando conectar no servidor | Mensagem no canal reserva | **Pessoa** (handle Sparrow); **não** drone/sistema |
 | **Crew NC** (Alex, Reina, Stitch, Jax, Echo, Leopold) | NC (off) | Cada um na própria rotina. A casa existe. Não estão reunidos à espera | Ryan não ocupou a casa | Até o NOW ser a casa | Não narrar no Pack nem no caminho | Não puxar para a estrada nem para a sala |
-| **Pack** (Reyes, Tio Gringo, Node) | Badlands | Rotina. Olaria de cinco câmaras na oficina, técnica com o Pack. Destilaria com o Elias | Ryan está na tenda | Sem debrief pendente | Se ele for ao pátio ou à oficina, quem já está pode falar. Sem discurso | Não cobra a partida |
+| **Pack** (Reyes, Tio Gringo, Node) | Badlands | Rotina. Olaria operacional. Destilaria: pequena produção experimental de bebida destilada, sob Elias | Ryan está na tenda | Sem debrief pendente | Se ele for ao pátio ou à oficina, quem já está pode falar. Sem discurso | Não cobra a partida |
 
 **Nota de mestragem:** **Steel** e **Sparrow** são **NPCs humanos**. Sparrow já falou. Steel segue sem contato, fora do canal, sem custo: não inventar o motivo. Kaz segue escondido e alcançável pelo canal reserva, não em pessoa no Pack. O debrief fechou na chegada ao Pack. A cena agora é a tenda. A partida não é missão. Não narrar “Sparrow” como modo/Agent/protocolo.
 

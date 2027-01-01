@@ -34,7 +34,7 @@ Não há informação suficiente para estimar o tamanho total dos Raffen na regi
 - Seis reféns foram resgatados.
 - **Reaper**, liderança associada à torre, foi neutralizado, assim como os demais braços da célula atingida.
 - A operação eliminou a ameaça local identificada na torre, mas não provou a inexistência de outros Raffen na região.
-- Foi recomendada vigilância por possível heat residual.
+- Naquele momento foi recomendada vigilância por possível heat residual. Essa recomendação é de 04/07. Não é vigilância contínua confirmada depois do debrief.
 
 ### Incursão à torre — 16–17/07/2026
 - Ryan, Valk, Scout e Rusty retornaram à torre para recuperar chrome e componentes.
@@ -53,7 +53,7 @@ Não há informação suficiente para estimar o tamanho total dos Raffen na regi
 - Foram observadas **sete pessoas** no leito: cinco no recosto e duas a montante.
 - Uma lona a jusante correspondia a uma fogueira apagada.
 - A observação não fechou a estimativa anterior de 10–12. Não foi possível confirmar onde estavam os demais — ou se a estimativa inicial estava correta.
-- Reyes recebeu o debrief posteriormente. A decisão foi manter vigilância; não houve autorização para raid ou ocupação da base.
+- Reyes recebeu o debrief. Não houve raid nem ocupação da base. Não há vigilância contínua confirmada. O paradeiro de Cutter e o estado atual da célula ficam desconhecidos.
 
 ### Situação de Cutter — atualização do jogador
 - **Cutter foi identificado em 02/08 como líder de campo da célula do rio seco.**
@@ -93,7 +93,7 @@ Não há informação suficiente para estimar o tamanho total dos Raffen na regi
 
 - **Reputação registrada:** -50, nível Hostil, em `reputacao.md`.
 - A hostilidade decorre dos confrontos anteriores, da operação da torre e da destruição da patrulha associada a Cutter.
-- O Pack manteve postura de vigilância após a recon de 04/08.
+- Depois da recon de 04/08 e do debrief, não há vigilância contínua confirmada.
 - Reyes recusou transformar o reconhecimento em raid ou ocupação de base.
 - Não há registro de novo contato Raffen depois do reconhecimento de 04/08 nos documentos consultados.
 
@@ -101,13 +101,13 @@ A reputação -50 é o valor numérico de referência até que uma mudança seja
 
 ## 6. Estado operacional e eventos
 
-### E008 — Vigilância pós-operação Torre Raffen
+### E008 — Residual, sem vigilância contínua
 
-O `event_queue.md` ainda registra E008 como **Em andamento**, com prioridade média. A descrição atual associa a vigilância residual à célula Cutter e ao reconhecimento de 04/08.
+O `event_queue.md` regista E008 como residual, sem ação, prioridade baixa e sem prazo. A recon de 04/08 e o debrief estão feitos, sem raid. O nome Cutter identifica o grupo encontrado em 02/08. Não confirma o estado atual do líder nem da célula.
 
-A descrição da E008 associa a vigilância à célula Cutter, nome que continua sendo a identificação histórica do grupo encontrado em 02/08. Os chats consultados não registram a morte de Cutter. O estado atual dele e da célula permanece desconhecido; a última ação confirmada foi a recon de 04/08, sem combate.
+Os chats consultados não registram a morte de Cutter. A última ação confirmada foi a recon de 04/08, sem combate. Isso é histórico.
 
-**Estado recomendado para a continuidade:** manter E008 como vigilância residual / pendência de verificação, sem afirmar que Cutter está vivo ou morto. Não converter automaticamente o evento em combate, raid, perseguição ou ameaça ativa.
+**Estado para a continuidade:** destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada. Não converter E008 em combate, raid, perseguição, vigia ativa ou ameaça em curso.
 
 ### Heat
 `heat.md` registra o intercepto de 02/08 como fator de heat residual Raffen. Não há um valor separado de Heat para Cutter nem evidência de aumento posterior associado à morte dele.
@@ -161,57 +161,4 @@ Esses pontos permanecem **indefinidos**. Não presumir que todos os Raffen conhe
 
 ---
 
-# BLOCO TEMPORÁRIO — ALTERAÇÕES RECOMENDADAS NO REPOSITÓRIO
-
-> **REMOVER ESTE BLOCO DEPOIS DE APLICAR AS ALTERAÇÕES.**  
-> Ele existe apenas para acompanhar a revisão dos arquivos existentes. Não é parte permanente do dossiê Raffen.
-
-## 1. `facoes/faccoes_geral.md`
-- Alterar a reputação exibida de **-45** para **-50**, alinhando com `reputacao.md`.
-- Atualizar o resumo para distinguir a célula da torre de Reaper, neutralizada em 04/07, da célula Cutter identificada em 02/08.
-- Não registrar a morte de Cutter: os chats consultados não documentam esse acontecimento.
-- Usar formulação cautelosa: situação atual de Cutter e dos remanescentes não confirmada; sem contagem atual; E008 sob revisão.
-
-## 2. `relacionamentos/faccao_relacionamentos.md`
-- Atualizar o registro para distinguir Reaper (líder da célula da torre, morto em 04/07) de Cutter (líder identificado da célula do rio seco em 02/08).
-- Registrar que a observação de sete pessoas em 04/08 é histórica e não fecha a estimativa de 10–12.
-- Registrar que o acampamento do rio seco não foi invadido e sua situação atual é desconhecida.
-- Manter o debrief com Reyes como concluído, sem raid e sem ocupação de base.
-- Não registrar Cutter como morto: os chats consultados não mostram esse fato. Também não afirmar que ele continua vivo no presente.
-
-## 3. `reputacao.md`
-- Manter **-50 / Hostil** como referência numérica.
-- Ajustar a nota para refletir que o valor vem dos confrontos registrados, incluindo a patrulha associada a Cutter.
-- Não criar alteração numérica adicional sem decisão explícita de pontuação e evidência de consequência.
-
-## 4. `heat.md`
-- Preservar o histórico de heat residual decorrente das operações Raffen.
-- Atualizar a redação para não tratar a célula Cutter como estrutura atualmente liderada por Cutter.
-- Não aumentar nem reduzir Heat automaticamente; falta um registro de consequência que justifique delta.
-
-## 5. `event_queue.md`
-- Revisar E008 para manter claro que “célula Cutter” é a identificação histórica do grupo, não uma confirmação do estado atual do líder.
-- Manter a recon de 04/08 e o debrief como fatos concluídos.
-- Decidir se E008 permanece como vigilância residual a verificar ou se deve ser encerrada como pendência operacional.
-- Não criar raid nem retaliação automática.
-- Não fechar E008 como “ameaça eliminada” sem confirmação sobre possíveis sobreviventes.
-
-## 6. `consequencias/consequencias_persistentes.md`
-- **Não acrescentar a morte de Cutter** com base nos registros atualmente consultados.
-- Registrar apenas que Cutter foi identificado como líder da célula do rio seco em 02/08 e que a recon de 04/08 não envolveu combate.
-- Se o jogador localizar outro chat que confirme a morte, acrescentar a consequência com a data e o contexto documentados.
-- Manter indefinida a situação de Cutter e dos demais integrantes.
-
-## 7. `sistema/registro_arquivos.md`
-- Registrar `facoes/raffen_shiv.md` na seção/categoria apropriada, seguindo o padrão atual do índice.
-
-## Ordem sugerida de aplicação
-1. Adicionar `facoes/raffen_shiv.md`.
-2. Atualizar `facoes/faccoes_geral.md`.
-3. Atualizar `relacionamentos/faccao_relacionamentos.md`.
-4. Revisar `event_queue.md` e `consequencias/consequencias_persistentes.md`.
-5. Conferir `reputacao.md` e `heat.md`.
-6. Atualizar `sistema/registro_arquivos.md`.
-7. Remover este bloco temporário do final do dossiê.
-
-**Ponto ainda necessário antes de fechar a consequência histórica:** confirmar se houve outro confronto com Cutter fora dos chats 024–036 consultados. Até que apareça essa fonte, a morte de Cutter não deve ser registrada como fato canônico. A documentação disponível identifica Reaper como o líder morto na torre e associa a Cutter uma célula distinta, que não foi atacada no reconhecimento de 04/08.
+Estado alinhado em 31/12/2026 nos destinos vivos: `facoes/faccoes_geral.md` está em -50; E008 não é vigilância contínua; destino de Cutter e estado atual da célula desconhecidos. A morte de Cutter não está registrada. Este dossiê orienta a narração e não substitui a ficha em `facoes/`. O bloco de instruções que pedia essas alterações foi retirado. Em 01/01/2027 as frases do corpo que ainda mandavam vigilância atual foram separadas do histórico.

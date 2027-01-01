@@ -8,7 +8,7 @@
 
 ## Raffen Shiv (Bando Menor)
 
-**Status com o Jogador:** Hostil (remanescentes — vigilância E008)
+**Status com o Jogador:** Hostil (remanescentes — residual E008, sem vigilância contínua confirmada)
 
 **Resumo:**
 [Incidente 001](../logs/incidente_001_incursao_recursos_raffen.md) + [002](../logs/incidente_002_incursao_noturna_raffen.md). **04/07:** célula da **Torre Raffen** eliminada (Reaper). Scavs **05/07** e **10/07** limpas. **16–17/07:** incursão torre (chrome/componentes; corpos queimados) — sem contato Raffen novo; heat residual (E008) mantido.
@@ -16,7 +16,8 @@
 **Notas:**
 
 - Heat residual possível com outros grupos Raffen.
-- Reputação: **-45** — ver [reputacao.md](../reputacao.md).
+- Reputação: **-50** — ver [reputacao.md](../reputacao.md). Os números moram lá.
+- A patrulha associada a Cutter foi destruída em 02/08. O acampamento do rio seco foi reconhecido em 04/08, sem combate ou raid. O destino posterior de Cutter e o estado atual da célula são desconhecidos. Ver [raffen_shiv.md](../campanha/faccoes/raffen_shiv.md). O dossiê é orientação narrativa; não é esta ficha.
 
 ---
 
