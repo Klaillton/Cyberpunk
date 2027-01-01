@@ -1,10 +1,10 @@
 # Pack Nômade de Badlands
 
-**Verificado até:** sessão 033 · **Alterado em:** 29 de Julho de 2026
+**Verificado até:** sessão 036 · **Alterado em:** 31 de Dezembro de 2026
 
 **Tipo:** Pack Nômade  
 **Status com o Jogador:** Aliado consolidado  
-**Última atualização:** 29 de Julho de 2026 (sessão 020)
+**Última atualização:** 11 de Agosto de 2026 (sessão 036). O calendário de julho abaixo é histórico.
 
 ---
 
@@ -24,8 +24,7 @@ Ver arquivo principal: `relacionamentos/faccao_relacionamentos.md`
 
 - Ryan é visto como protetor e professor técnico.
 - Tem boa relação com a maioria dos membros, especialmente com o Tio Gringo.
-- Relação com Reyes: confiança estratégica; ouviu protótipo casas (14/07); **E014 resolvido (implícito)** — produção/capacitação **aprovadas**; revelação **pública** ao pack geral **adiada** (F11 parcial). Detalhe: [event_queue.md](../event_queue.md).
-- Time de produção + Tio Gringo no projeto de casas; pack geral aguarda anúncio oficial completo.
+- Relação com Reyes: confiança estratégica. E014 resolvido na apresentação ao grupo Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e alunos presentes. O restante do Pack não foi informado. Sem produção em escala e sem casas entregues ao coletivo. Detalhe: [event_queue.md](../event_queue.md).
 - Pack tem **Condor + Corujas** (drones miméticos, demo 20/07) — “olhos no céu”.
 
 ## Pulso do Mundo (off-screen)
@@ -41,9 +40,9 @@ Pulsos off-screen: [pulso_do_mundo/pack_badlands/](../pulso_do_mundo/pack_badlan
 | --- | ----- | ------ | ------ |
 | **Reyes** | [reyes.md](../fichas/npc/reyes.md) | [Reyes.jpg](../imagens/Reyes.jpg) · [token](../imagens/Reyes_token.jpg) | Líder; cautela + confiança técnica crescente |
 | **Tio Gringo** | [tio_gringo.md](../fichas/npc/tio_gringo.md) | [Tio_Gringo.jpg](../imagens/Tio_Gringo.jpg) | Ferreiro; alta estima por Ryan |
-| **Mara** | [mara_recruit.md](../fichas/npc/mara_recruit.md) | Med/hidroponia; integração positiva |
-| **Elias** | [elias_recruit.md](../fichas/npc/elias_recruit.md) | Refinaria; indicado para destilaria |
-| **Tomas** | [tomas_recruit.md](../fichas/npc/tomas_recruit.md) | Mecânica; sob monitoramento |
+| **Mara** | [mara_recruit.md](../fichas/npc/mara_recruit.md) | Estufa, hidroponia, água e ciclo biológico. Estabelecida. |
+| **Elias** | [elias_recruit.md](../fichas/npc/elias_recruit.md) | Refinaria e destilaria. Estabelecido. Pequena produção experimental de bebida destilada. |
+| **Tomas** | [tomas_recruit.md](../fichas/npc/tomas_recruit.md) | Mecânica e suporte. Estabelecido. Não responde pelo processo biológico nem químico. |
 | **Sasha** | [sasha.md](../fichas/npc/sasha.md) | Testemunha do Incidente 001; medo/respeito por Ryan |
 | **Lira** | [lira.md](../fichas/npc/lira.md) | Atiradora/batedora; tenta se aproximar de Valk; ajudou a acalmar o pack pós-Incidente 002 |
 | **Scout** | [scout.md](../fichas/npc/scout.md) | — | Sentinela/recon; scavs 05/07, 10/07, torre 16–17/07 — **≠** Jax "Razor" Kane (crew) |
@@ -78,11 +77,11 @@ Consulta: `[Estoque]` / `[Estoque: destilaria]` · **não** duplicar qty neste a
 - **02/07:** Reunião estratégica com Reyes e Tio Gringo sobre integração dos novos recrutas (Mara, Elias e Tomas). Ryan recomendou Elias para a destilaria e monitoramento de Tomas.
 - **03/07:** **Badlands Node v0.1** aprovado por Reyes. Mara (água/bio), Tomas (mecânica), Elias (destilaria) com papéis delegados.
 - **04/07:** Operação **Torre de Transmissão Raffen** — 6 reféns resgatados; Reaper neutralizado; vigilância elevada.
-- **05–09/07:** Scav materiais; linha de produção casas modulares (segredo parcial).
+- **05–09/07:** Scav de materiais; trabalho de protótipo das casas. O restante do Pack não foi informado.
 - **10/07:** Scav containers (E010) — Container A rebocado; B desmontado.
-- **11/07:** Projeto casas revelado ao time de produção + Tio Gringo.
+- **11/07:** Projeto tratado com Tio Gringo e com quem está nesse trabalho de oficina. O restante do Pack não foi informado. Não há equipe de produção à parte.
 - **11–13/07:** Protótipo externo montado/testado; Valk no layout interno.
-- **14/07:** Apresentação formal a Reyes (Valk + Tio Gringo + alunos); resposta prometida.
+- **14/07:** Apresentação a Reyes com Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. A resposta posterior ficou nesse grupo. Não é produção em escala.
 - **15/07:** Esboço caçada aves (E013) com Valk.
 - **16–17/07:** Incursão Torre de Transmissão — chrome/componentes; corpos queimados.
 - **16–20/07:** Construção Condor + Corujas; **E013** resolvida (caçada = pele/plumagem para as aves reais reconstruídas).
@@ -98,19 +97,19 @@ Consulta: `[Estoque]` / `[Estoque: destilaria]` · **não** duplicar qty neste a
 ## Rumores e Informações Parciais
 
 - Pack vê Ryan como arquiteto/mentor e agora provedor de alerta aéreo.
-- Habitação modular: progresso interno; revelação geral ainda parcial.
+- Habitação modular: o projeto segue no grupo que já o viu. O restante do Pack não foi informado. Sem produção em escala.
 - “Desfile” Ryan/Valk (14/07) e demo dos drones (20/07) reforçam visibilidade do casal.
 - Alguns membros ainda misturam admiração com cautela pelo lado operador.
 - Saída 24–27/07 já aconteceu e **voltaram**; pack geral não recebeu discurso. Coleta do ad via Condor (30/07) ainda é assunto de oficina, não de refeitório.
 
 ## Notas e Pendências
 
-- **E014** — **Resolvido:** produção/capacitação ok; revelação pública adiada.
-- **E012** — Interno + móveis; anúncio amplo quando Reyes/time julgarem pronto.
+- **E014** — **Resolvido:** resposta de Reyes no grupo da apresentação. Não é autorização de produção em escala.
+- **E012** — Projeto em andamento nesse grupo. O restante do Pack não foi informado.
 - **E015** — Ad no ar; coleta via Condor **30/07 15h–17h** (módulo pronto; falta teste).
 - **E020** — Assistente Reyes: cobra mimética (conceito; não apresentada).
-- Recrutas em Node/destilaria/estufa; drones operacionais no pack.
-- Mesmo que Ryan saia, legado técnico (perímetro, Node, casas, ensino, **drones**) já é permanente.
+- Mara, Elias e Tomas são responsáveis estabelecidos, não recrutas em avaliação. Drones operacionais no pack.
+- Mesmo que Ryan saia, o legado técnico que já existe (perímetro, ensino, drones, olaria) continua. As casas modulares não são infraestrutura entregue.
 
 ---
 

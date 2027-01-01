@@ -5,9 +5,9 @@
 
 ## Motivações Atuais
 - Manter o Pack seguro e estável.
-- Avaliar os novos recrutas (Mara, Elias e Tomas) e decidir o futuro deles no grupo.
+- Acompanhar a autonomia de Mara, Elias e Tomas. Ajustar prioridade, recurso ou responsabilidade se o resultado pedir. Não os tratar como novatos.
 - Decidir até onde expandir as atividades do Pack (destilaria, estufa, comércio, etc.).
-- **Decidir sobre o protótipo de casas modulares** (E014) — prometeu responder 14/07; pendente em 15/07 manhã.
+- Casas modulares (E014): resolvido. O grupo que conhece o projeto é Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O restante do Pack não foi informado. Sem produção em escala.
 - Gerenciar a presença de Ryan e Valk, equilibrando benefícios e riscos.
 - Fortalecer infraestrutura (Node, habitação, defesa).
 
@@ -42,17 +42,17 @@
 
 ## Relação com Ryan
 
-Reyes trata Ryan como **arquiteto/mentor** do Pack (Node + protótipo casas). Confiança estratégica elevada; cautela residual pelo lado operador. **Decisão sobre habitação modular pendente** (E014).
+Reyes trata Ryan como **arquiteto/mentor** do Pack (Node + protótipo casas). Confiança estratégica elevada; cautela residual pelo lado operador. E014 está resolvido no grupo da apresentação. Sem produção em escala.
 
 ## Ganchos in-scene (Ryan presente)
 
-- Observa recrutas de longe e **decide** mandar dupla de recon sem consultar Ryan (rotina do pack).
+- Manda dupla de recon sem consultar Ryan (rotina do pack). Isso não reabre avaliação de Mara, Elias e Tomas.
 - Puxa Tio Gringo ou Valk para alinhar logística da scav — diálogo breve NPC↔NPC antes de falar com Ryan.
 - Só envolve Ryan em decisão **estratégica** (Node, expansão, risco externo).
 
 ## Ganchos / Possíveis Eventos
 
-- Reyes chama Ryan para uma conversa particular (sobre expansão, defesa ou recrutas).
+- Reyes chama Ryan para uma conversa particular sobre expansão, defesa, água ou oficina. Isso não reabre avaliação de Mara, Elias e Tomas.
 - Ele pede para Ryan participar de uma missão de reconhecimento ou proteção.
 - Reyes conversa com Tio Gringo sobre o quanto Ryan está se integrando.
 - Ele comenta indiretamente com Valk sobre o comportamento de Ryan.

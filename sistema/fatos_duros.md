@@ -51,7 +51,7 @@ Cada personagem só age, fala ou reage com o que efetivamente conhece. Vale para
 | **F25** | **Pill** = drone **médio**, mula besouro-bola, equipamento externo, sem Humanity. Carrega carga. Anda com o Ryan ou espera fechado. Fecha o corpo e vira uma bola para proteger o que está dentro. **Não é item de mochila. Não cabe em mochila.** A mochila é o Warden (F03). HP/SP e dano da fuga **não** travados. O lugar desta viagem mora no context pack, não aqui. Spec: [drone - pill.md](../fichas/drone%20-%20pill.md) | ficha Pill · loadout |
 | **F09** | Job 001 (extração Vossler / Biotechnica) e incursões Raffen são **passados registrados** em `logs/` — não reinventar o outcome | job_001, incidentes, sessões |
 | **F10** | Cada personagem só age, fala ou reage com o que conhece. Cena narrada não é conhecimento de quem não estava. Suspeita não é fato. Seção **F10** acima | este arquivo |
-| **F11** | Casas modulares dobráveis = projeto de Ryan; time produção + Tio Gringo sabem; **pack geral** sem anúncio oficial completo (E014: produção ok; revelação pública adiada / E012) | board / event_queue E012·E014 |
+| **F11** | Casas modulares dobráveis = projeto de Ryan. Conhecem: Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O restante do Pack não foi informado. Sem aprovação de produção em escala, sem equipe de produção ativa e sem casas entregues (E012 em andamento; E014 = resposta de Reyes nesse grupo) | board / event_queue E012·E014 |
 | **F17** | **Doc** = Dra. Elisa Moreau ([npc/elisa_doc_moreau.md](../fichas/npc/elisa_doc_moreau.md)); visita **E011** pendente em NC | ficha Doc · E015 checklist |
 | **F12** | Vespas de combate/recon: **Hornet, Vesper, Barbed**. Pequenas. Marcha com o Ryan. **Não** são mochila, **não** são o Pill, **não** são Condor/Corujas. Dano do taser e do explosivo pequeno **não** travado. Spec: [drone - vespas.md](../fichas/drone%20-%20vespas.md) | ficha Vespas |
 | **F16** | **Condor** + **Corujas** = drones miméticos de Ryan, **operacionais** no Pack (demo 20/07). Construção = **pele/plumagem de ave real** (E013) + mecânica interna — quem olha vê a ave, **não** um drone pintado. Condor = **unmanned** (gancho/visor; payload = módulo); recon **longe / movimento**. Corujas = **3** unidades, unmanned, sem módulo; recon **perto / informação**, voo silencioso / noite. Specs: [drone - condor.md](../fichas/drone%20-%20condor.md) · [drone - corujas.md](../fichas/drone%20-%20corujas.md). Não confundir com Vespas. Enxame mini-drones = só ideia (21/07) | fichas drones · loadout · sessão 012 |
@@ -69,8 +69,8 @@ Estes **não** são eternos. Se o `board` disser outra região, **ignorar** a li
 | ID | Enquanto válido | Fato |
 | -- | --------------- | ---- |
 | **L01** | Ryan hospedado no Pack Badlands | Reyes = líder; Tio Gringo = forja; acampamento = base atual |
-| **L02** | Downtime Pack (pós-011) | E010 concluída 10/07; protótipo externo OK; Node em progresso |
-| **L03** | Segredo casas | Time produção + Tio Gringo **sabem**; E014 produção **aprovada**; pack geral aguarda **anúncio público** (F11 / E012) |
+| **L02** | Downtime Pack (pós-011) | E010 concluída 10/07; protótipo externo daquele período. Node aprovado em 03/07; filtragem e biodigestor não confirmados como instalados ou testados |
+| **L03** | Segredo casas | O grupo de F11 conhece o projeto. O restante do Pack não foi informado. E014 não é produção aprovada nem anúncio público (F11 / E012) |
 
 Quando Ryan for a **Night City** ou outra região: atualizar context pack NOW; marcar L0x como N/A no pack; não carregar pulso Pack por default.
 

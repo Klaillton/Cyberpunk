@@ -1,9 +1,9 @@
 # Relacionamentos entre Facções
 
-**Verificado até:** sessão 033 · **Alterado em:** 03 de Agosto de 2026
+**Verificado até:** sessão 036 · **Alterado em:** 31 de Dezembro de 2026
 
 **Campanha:** Cyberpunk RED  
-**Última atualização:** 03 de Agosto de 2026 (pós-026 · hop NC)
+**Última atualização:** 31 de Dezembro de 2026 (pós-036 · semana de despedida)
 
 ---
 
@@ -14,7 +14,7 @@
 - **Status com a Crew:** Aliado consolidado
 - **Motivo:** Ryan hospedado no Pack; arquiteto/mentor (Node, casas, scav, ensino, **drones miméticos**).
 - **Risco atual:** Baixo
-- **Impacto na Crew:** Reputação Pack **+78**. Condor/Corujas operacionais. Cerca OK; E014 implícita. 101 fechou para Ryan (026); leste = céu Pack. Caça protegida 02/08. Hop NC 05/08 — ele volta depois.
+- **Impacto na Crew:** Reputação Pack **+78**. Condor/Corujas operacionais. Ryan e Valk estão na semana de despedida; partir ao fim dela é dele, sem cobrança. Casas: o grupo que conhece o projeto é Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O resto do Pack não foi informado.
 
 ### Raffen Shiv (remanescentes)
 
@@ -22,7 +22,7 @@
 
 - **Status com a Crew:** Hostil (latente)
 - **Motivo:** Célula da torre eliminada (04/07); incurções anteriores (001, 002).
-- **Risco atual:** Médio (vigilância residual — E008)
+- **Risco atual:** Médio (hostilidade residual — E008; sem vigilância contínua confirmada)
 - **Impacto na Crew:** Scavs 05/07 e 10/07 limpas; incurção torre 16–17/07 sem contato novo; E008 ativo; patrulha Cutter 02/08 destruída.
 
 ### Biotechnica (BT)
@@ -49,7 +49,7 @@
 | Biotechnica | Crew     | Hostilidade latente    | Média       | Investigando | Devido à operação recente      |
 | Arasaka     | Crew     | Neutro                 | Baixa       | Observando   | Ryan evita contato             |
 | Pack Nômade | Crew     | Aliança consolidada    | Alta        | Positiva     | Drones + módulo Condor; casas F11; Ryan/Valk de volta |
-| Raffen Shiv | Pack     | Hostilidade residual   | Média-Alta  | Vigilância   | Torre 04/07; patrulha Cutter 02/08; camp leste intacto |
+| Raffen Shiv | Pack     | Hostilidade residual   | Média-Alta  | Latente      | Torre 04/07; patrulha Cutter 02/08; recon 04/08 histórica; estado atual desconhecido |
 
 ---
 

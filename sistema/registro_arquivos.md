@@ -124,6 +124,16 @@ cyberpunk/
 │   ├── board_campanha.md          ← Board oficial (estado narrativo)
 │   ├── arco_ativo.md              ← L1 e off-screen
 │   └── campanha_referencia.md     ← Snapshot histórico
+├── campanha/                      ← orientação de arco. Não é boot. O pack ganha a cena
+│   ├── plano_diretor.md
+│   ├── cronologia_campanha.md
+│   ├── arcos/
+│   │   ├── arco_principal.md
+│   │   ├── arcos_secundarios.md
+│   │   └── arcos_encerrados.md
+│   └── faccoes/
+│       ├── raffen_shiv.md         ← dossiê narrativo. Não é a ficha em facoes/
+│       └── biotechnica_dossie.md
 ├── consequencias/
 │   └── consequencias_persistentes.md
 ├── facoes/
@@ -194,6 +204,7 @@ cyberpunk/
 │   ├── template_pulso_npc.md
 │   ├── pack_badlands/
 │   │   ├── pulso_geral.md
+│   │   ├── badlands_node.md       ← E007. Aprovação não é componente instalado
 │   │   ├── reyes.md
 │   │   ├── tio_gringo.md
 │   │   ├── sasha_e_lira.md
@@ -323,7 +334,8 @@ cyberpunk/
 - **Conversas:** `logs/chats/` é arquivo. Não é cânone e não entra no boot.
 - **Jobs / Gigs:** Padrão `logs/job_XXX_<slug>.md`. Sessões referenciam o job; não duplicar táticas completas no resumo.
 - **NPCs secundários:** Um arquivo em `fichas/npc/<slug>.md`. Índice em [mapa_relacional_geral.md](../relacionamentos/mapa_relacional_geral.md). Não misturar vários NPCs num único arquivo.
-- **Facções:** Detalhes em `facoes/`. Facções menores em `facoes/faccoes_geral.md`.
+- **Facções:** Detalhes em `facoes/`. Facções menores em `facoes/faccoes_geral.md`. O dossiê Raffen em `campanha/faccoes/raffen_shiv.md` não substitui essa ficha.
+- **Campanha:** `campanha/` orienta arco e relógio. Não entra no boot. Não ganha ao context pack, aos fatos duros nem à fila.
 - **Ruleset:** v1.4.0 em `sistema/regras_red/` (017–028 ficam em 1.3.0). Não é tier-0.
 - **Referências cruzadas:** Cada arquivo relevante possui seção `## Referências` apontando para arquivos relacionados.
 - O **Source of Truth** permanece nos arquivos do repo (`feature/linha-estavel`).

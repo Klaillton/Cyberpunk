@@ -28,7 +28,7 @@
 6. Fonte de pressão: momento importante → nó do **META-ROTEIRO** e a nota de saída (escondida não congela quem a nota diz que a cena veio resolver; sem nó e sem nota, não inventar o evento; linha de AGENDA não é reação). Senão **AGENDA DA CENA** → [arco_ativo](../board/arco_ativo.md) (L1 + off-screen + §7 SHOW) → pendências → `event_queue` do lugar atual.
 7. Local novo / ação no terreno → bloco **AMBIENTE** ([cena_ambientacao](../sistema/cena_ambientacao_ganchos.md)). Checklist interno; o fato entra numa situação (N13). Não gavetas na tela (`Cobertura:`, `EM:`). Não omitir o dado escrito. Indefinido não se completa.
 8. Escorregou? `[Motor de cena]` / `[Anti-eco]` · Estagnou? `[Avançar cena]` / `[Pressão]` · Lugar opaco? `[Ambientar]`.
-9. **Chat novo:** este pack + handoff; **não** continuar threads longos degradados.
+9. **Chat novo:** ordem do [handoff](handoff_atual.md): este pack, fatos duros, vozes, handoff e resumo da sessão anterior. Este pack continua a ser o NOW. Não continuar threads longos degradados.
 10. **Rodapé OOC:** depois da cena, linha em branco + `ctrl N/90`. +2 por resposta sua. Boot = `ctrl 2/90`. Perdeu = `ctrl ?/90`. Não narrar; não é chrome/Agent; ninguém na cena vê.
 
 Detalhe: [motor_cena_1pager.md](../sistema/motor_cena_1pager.md) · N13: [diretrizes_narrador.md](../sistema/diretrizes_narrador.md) §5.2
@@ -50,17 +50,17 @@ Detalhe: [motor_cena_1pager.md](../sistema/motor_cena_1pager.md) · N13: [diretr
 
 ### SET NOW
 
-Tenda. Residual alto. Warden perto. Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Olaria prática na oficina. Destilaria pronta; o primeiro ciclo é do Elias. Semana de despedida em andamento. Conversas Sasha/Lira feitas. Porta NC esclarecida. A casa em NC não se narra aqui.
+Tenda. Residual alto. Warden perto. Pill no fundo do Mule (garagem). Vespas no Mule. Debrief feito. Olaria prática na oficina. Destilaria: pequena produção experimental inicial de bebida destilada, sob Elias. Semana de despedida em andamento. Conversas Sasha/Lira feitas. Porta NC esclarecida só entre Ryan e Valk. A casa em NC não se narra aqui.
 
 Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** abrir no boot nem no Refresh.
 
 ## NORTE (orientação, não quest log)
 
-> Horizontes. **Não** é trilho. Se o pack divergir do `arco_ativo`, **vence este pack**.
+> Horizontes. **Não** é trilho. Este pack é a fonte do NOW e da cena L0. O arco organiza o L1. Se o estado imediato divergir, vence este pack. Informação de L1 que não contradiz o NOW fica.
 
 | Horizonte | Norte |
 | --------- | ----- |
-| **Curto** (hoje / sessão) | Semana de despedida no Pack (em andamento). Partida quando a semana acabar. |
+| **Curto** (hoje / sessão) | Semana de despedida no Pack (em andamento). Partir ao fim dela é dele, sem cobrança. |
 | **Médio** (1–3 sessões) | Canal reserva com Kaz e Sparrow. Crew e safehouse em NC, fora desta cena. |
 | **Longo** (campanha) | Pack casas/Node/olaria. Doc E011. Crew NC. |
 | **Fora agora** | Base militar. Raid Cutter. Reabrir jantar 023 / SOP Condor / caixa 101 / canyon. |
@@ -68,7 +68,7 @@ Pack deixado na saída: [context_pack_pack.md](context_pack_pack.md). **Não** a
 ### Cena de abertura sugerida (037)
 
 **Não continuar o chat da 036.**  
-11/08 tarde, tenda. Residual íntimo alto. Semana de despedida em andamento. Conversas com Sasha/Lira feitas. Porta NC esclarecida. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
+11/08 tarde, tenda. Residual íntimo alto. Semana de despedida em andamento. Conversas com Sasha/Lira feitas. O esclarecimento da porta de NC foi privado entre Ryan e Valk; Sasha e Lira não o ouviram. Não reabrir jantar 023 nem SOP Condor nem a caixa da 101 nem o canyon nem a base.
 
 ---
 
@@ -120,7 +120,7 @@ Vida já na ficha, e viagem cujo destino já está escrito, não ganham nó chei
 
 Nota longa: [roteiro_pendencias.md](../sistema/roteiro_pendencias.md) § rotina. Debrief fechado.
 
-**Estado.** Fato: 11/08 tarde, tenda. Residual alto. Conversas com Sasha/Lira feitas. Porta NC esclarecida (fechada do lado de Valk; contato de Ryan é dele). Semana de despedida em andamento. Debrief Reyes feito. Olaria de cinco câmaras concluída. Destilaria pronta; o primeiro ciclo é do Elias. Canal reserva existe, não usado. Oculto, fora da boca: a casa em NC existe; a crew escrita está na cidade, cada um na própria rotina; o Ryan não a ocupou. Indefinido: o que acontece no resto da semana, quando parte de fato, como viaja, quem está na casa quando o NOW for a casa.
+**Estado.** Fato: 11/08 tarde, tenda. Residual alto. Conversas com Sasha/Lira feitas. Entre Ryan e Valk, a porta de NC foi esclarecida: fechada do lado dela; o contato de Ryan com Sasha/Lira é dele. Sasha e Lira não ouviram essa conversa. Semana de despedida em andamento. Debrief Reyes feito. Olaria de cinco câmaras concluída. Destilaria pronta; pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento. Canal reserva existe, não usado. Oculto, fora da boca: a casa em NC existe; a crew escrita está na cidade, cada um na própria rotina; o Ryan não a ocupou. Indefinido: o que acontece no resto da semana, quando parte de fato, como viaja, quem está na casa quando o NOW for a casa.
 
 **Motor.** A cena existe porque o ciclo no Pack fechou e eles decidiram ficar mais uma semana para despedida. Despedir do pessoal ou partir antes são dele. Não escrever o que ele pensa, sente, responde ou faz. Se ele nomear um destino já escrito, a viagem fecha nesse destino: paisagem, calor e trânsito. Emboscada, pane, chamado do Kaz e job não estão no nó. Night City sem lugar nomeado não vira rua: dizer uma vez e parar. A casa só entra no NOW quando ele chegar nela. Até lá não se narra. Na chegada, a planta manda: residência, privacidade por divisão, ninguém à espera na sala, oficina e medbay com convite. A planta abre só quando o NOW for a casa.
 
@@ -167,7 +167,7 @@ Quem fala muda o vocabulário, não o ramo. “Três coisas”, “sem isso eu n
 | **F21** | Handle = **Valkirya**. **Valk** e **Morena** = só Ryan (carinho; Morena é a usual). **Lena** = nome. “Morena” na boca dele é ela, não NPC nova |
 | F07 | Ryan × Valk consolidados (**acordo 019 = perguntar, não cobrar**) |
 | F08 | Mule = de Valk; equipe Valk + Mule |
-| **F11** | Casas modulares — pack geral sem revelação oficial completa |
+| **F11** | Casas: conhecem Ryan, Reyes, Valkirya, Tio, Sasha, Lira e os alunos presentes. O resto do Pack não sabe. Sem escala |
 | **F18** | Ruleset atual **v1.4.0** (chrome = número ou função). 017–028 jogadas em 1.3.0, sem retcon. 001–016 pré-camada |
 | **F19** | Agents: Vault / Profissional / Honeypot / Arbiter/Watchdog ≠ Warden |
 | **F20** | **Sparrow** = Lina Park (NPC); **Steel** = Marcus Rivera (NPC) |
@@ -181,7 +181,7 @@ Lista completa: [fatos_duros.md](../sistema/fatos_duros.md).
 | ID | Uma linha |
 | -- | --------- |
 | **E015** | Resolvido. Kaz chamou. Token gasto. Casca do chip no Warden, sem token |
-| **Debrief** | **Feito**. Vigilância se precisar. Sem raid. Base fora. |
+| **Debrief** | **Feito**. Sem raid. Sem vigilância contínua confirmada. Destino de Cutter desconhecido. Base fora. |
 | **Canal reserva** | Existe. Ryan, Kaz, Sparrow. Mensagem fica no servidor. Steel fora |
 | **Steel** | Sem contato. Sem custo escrito |
 | **Crew / safehouse** | Off-screen em NC. Ryan não ocupou. Não narrar até o NOW ser a casa. Chegada não é reunião |
@@ -189,7 +189,7 @@ Lista completa: [fatos_duros.md](../sistema/fatos_duros.md).
 | **Base militar** | Perímetro externo mapeado; **não entra agora**; gatilho = mensagem → manhã seguinte |
 | **E019** | Olaria — estrutura de cinco câmaras concluída na oficina (serpentina residual). Técnica de peças com o Pack. |
 | **E012** | Casas interno / revelação pack |
-| **Destilaria** | Alívio + disco prontos. Primeiro ciclo sob Elias. Ryan não precisa ficar. |
+| **Destilaria** | Pronta. Pequena produção experimental inicial de bebida destilada, sob Elias. Sem volume. Não depende de Ryan. |
 | **Semana de despedida** | Em andamento. Conversas com Sasha/Lira feitas. |
 
 ---

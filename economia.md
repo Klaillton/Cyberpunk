@@ -36,10 +36,10 @@ Regras de compra/venda genéricas: DV Trading/Streetwise se risco; preço × dis
 | ----------------- | -------------------------------- | ------------------------------- |
 | Autonomia técnica | Em crescimento forte             | Linha de produção + ensino na oficina |
 | Defesa            | Fortemente melhorada             | Perímetro + Mule + cerca **concluída** + **Condor/Corujas** |
-| **Badlands Node** | Protótipo em progresso           | Biodigestor + filtragem; recrutas com autonomia |
-| Destilaria        | Elias responsável autônomo       | Excedente + higiene/óleos (ver § Estoque) |
+| **Badlands Node** | Aprovado; estágio técnico não confirmado | Sem filtragem nem biodigestor instalados. Mara, Elias e Tomas são membros estabelecidos |
+| Destilaria        | Elias responsável autônomo       | Pequena produção experimental inicial de bebida destilada; sem volume nem rendimento |
 | Materiais         | Depósito reforçado               | Scavs 05/07 + 10/07; **chrome/componentes torre** 16–17/07 |
-| **Casas modulares** | Protótipo externo OK; interno modelagem | E014: produção aprovada; revelação pública adiada (E012) |
+| **Casas modulares** | Protótipo no grupo que já o viu | Sem escala, sem equipe de produção e sem casas entregues (E012/E014) |
 | **Drones miméticos** | Condor + Corujas operacionais | Valor operacional (alerta 15–40 min); demo 20/07 |
 | **Módulo de sinal Condor** | Operacional (021–026) | 1º pacote 30/07; voos 02/08; **leste visual 03/08 ainda no ar** (Sasha/Lira) |
 
@@ -47,7 +47,7 @@ Regras de compra/venda genéricas: DV Trading/Streetwise se risco; preço × dis
 
 - Ryan está trocando **trabalho técnico** por hospedagem e proteção no Pack.
 - **Ad anônimo:** 1º débito de 300 eb aplicado (30/07). Próximos débitos conforme renovação.
-- O Pack está ganhando autonomia técnica; time de produção conhece o projeto de casas modulares (aguarda aprovação Reyes para revelação geral).
+- O Pack segue com autonomia técnica no que já foi entregue. Casas: conhecem Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O restante do Pack não foi informado. Sem aprovação de produção em escala.
 
 **Possíveis Futuros Impactos Econômicos:**
 
@@ -91,6 +91,7 @@ Regras de compra/venda genéricas: DV Trading/Streetwise se risco; preço × dis
 | P005 | Látex/polímero (teste enxame) | Badlands · destilaria (pedido) | A-ELI | nenhum ainda | 014 | Sob demanda |
 | P006 | Resina/seiva (teste enxame) | Badlands · estufa (pedido) | A-MAR | nenhum ainda | 014 | Sob demanda |
 | P007 | Módulo de sinal Condor | Badlands · oficina / Condor | A-RYA | 1 (protótipo) | 020–022 | Operacional e refrigerado; **no ar** 02/08 |
+| P008 | Braço de Reaper | Badlands · Pack · depósito/oficina | A-RYA / A-OFC | 1 | 012 (16–17/07) | Scav da torre. Não é P003. Não está no loadout. Sem modificação, valor ou estado de conservação escritos. Fonte: [sessao_resumo_012.md](logs/sessao_resumo_012.md) |
 
 ### Histórico / esgotado
 

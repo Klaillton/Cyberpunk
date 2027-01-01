@@ -4,6 +4,8 @@
 **Última atualização:** 03 de Agosto de 2026 (sessão 026)  
 **Contexto atual:** Ryan+Valk na estrada de volta ao Pack (~05/08 noite). E015 resolvido. Debrief na chegada. Crew e safehouse esperam em NC e não catalisam o Pack. Heat BT não muda sem ciclo.
 
+**Leitura em 11/08 (sessão 036):** este arquivo não foi rolado em 034–036. Não inventar esses ciclos. As linhas de casas e de Mara, Elias e Tomas foram alinhadas ao estado vivo. O calendário do corpo continua histórico.
+
 **Gap B1:** 29→30/07 sem d100 formal; estado derivado do resumo 021 (Pack estável). Retomar rolagem no próximo amanhecer (31/07).
 
 **Procedimento:** [sistema/pulso_procedimento.md](../../sistema/pulso_procedimento.md) — **1 rolagem d100 por linha, por dia in-game.**
@@ -14,7 +16,7 @@
 
 _(Remover quando resolvido. Cada um concede +1 rolagem extra em linhas de impacto ≤ 3 da categoria indicada.)_
 
-- **E012 / F11** — Revelação **pública** das casas ainda adiada (+1 Reyes / Social até anúncio ao pack geral). E014 (produção) já resolvido.
+- **E012 / F11** — O projeto fica no grupo que já o viu. O restante do Pack não foi informado. Sem rolagem extra por anúncio ao pack geral. E014 é a resposta de Reyes nesse grupo, não produção em escala.
 - **Drones públicos** (Condor/Corujas) — pack animado (+1 Social / Vida diária se Ryan ausente).
 - **E015** — Resolvido 05/08. Crew escrita à espera em NC. Não catalisa o Pack. Heat BT não muda sem ciclo.
 
@@ -36,7 +38,7 @@ _(Remover quando resolvido. Cada um concede +1 rolagem extra em linhas de impact
 | **Social** | Namorado/marido quer “conversar” com Ryan | 4 | 18 | 1 | [reyes](reyes.md) | Cooldown 7 dias |
 | **Social** | Comentário sobre o “lado frio” de Ryan | 2 | 60 | 1 (+1*) | [sasha_e_lira](sasha_e_lira.md) | Admiração + receio |
 | **Social** | Crianças interagem com Ryan (ou falam dele) | 2 | 60 | 1 | [criancas](criancas.md) | |
-| **Recrutas** | Desempenho / tensão entre Mara, Elias, Tomas | 3 | 40 | 1 | [recrutas](recrutas.md) | Supervisão ativa pós-02/07 |
+| **Recrutas** | Desempenho / tensão entre Mara, Elias, Tomas | 3 | 40 | 1 | [recrutas](recrutas.md) | Membros estabelecidos; não são novatos em avaliação |
 | **Ameaças** | Rumor ou avistamento Raffen | 5 | 8 | 1 | [reyes](reyes.md) | Cooldown 14 dias |
 | **Ameaças** | Movimento suspeito Biotechnica | 5 | 8 | 1 | [reyes](reyes.md) | Cooldown 14 dias |
 | **Eventos Especiais** | Alguém se machuca | 3 | 40 | 1 | [recrutas](recrutas.md) / [criancas](criancas.md) | |
@@ -74,7 +76,7 @@ Eventos que podem puxar Ryan de volta para a cena:
 - Sugestão de incurção (reconhecimento, proteção de carga).
 - Crianças querem mostrar algo que aprenderam.
 - Valk vai até a oficina porque Ryan está isolado demais.
-- Reyes quer conversa sobre recrutas, expansão ou defesa.
+- Reyes pode falar de água, oficina ou defesa. Isso não reabre avaliação de Mara, Elias e Tomas.
 - Membro do pack (ou parceiro de alguém) quer “conversar” sobre como Ryan se porta com as mulheres.
 
 ---

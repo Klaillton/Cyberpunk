@@ -1,13 +1,14 @@
 # Campanha Cyberpunk RED - Ryan "Wireghost" Voss
 
-**Data Atual:** ~10 de Agosto de 2026 (noite) — tenda do Pack  
-**Local:** Tenda · Ryan e Valkirya · porta fechada · debrief Reyes feito · ciclo do Pack encerrado
+**Data Atual:** ~11 de Agosto de 2026 (tarde) — tenda do Pack  
+**Local:** Tenda · Ryan e Valkirya · porta fechada · semana de despedida em andamento  
+**Direção macro:** [campanha/plano_diretor.md](../campanha/plano_diretor.md). Não é NOW. Este board não ganha ao context pack.
 
 ---
 
 ## Missão Atual
 
-Ryan "Wireghost" Voss e Valkirya na tenda do Pack, noite de 10/08. Debrief Reyes feito (sem raid, base fora). Olaria de cinco câmaras concluída na oficina; técnica com o Pack. Destilaria com alívio pronta; primeiro ciclo sob Elias. Ryan não precisa ficar. E015 resolvido: token gasto. Casca do chip no Warden, sem token. Canal reserva existe (Ryan, Kaz, Sparrow), não usado nesta tenda. A casa existe em NC. A crew escrita está na cidade, cada um na própria rotina. Ryan não ocupou. Não narrar até o NOW ser a casa. Steel sem contato.
+Ryan "Wireghost" Voss e Valkirya na tenda do Pack, tarde de 11/08. Debrief Reyes feito (sem raid, base fora). Olaria de cinco câmaras concluída na oficina; técnica com o Pack. Destilaria pronta: pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento. Não depende de Ryan. E015 resolvido: token gasto. Casca do chip no Warden, sem token. Canal reserva existe (Ryan, Kaz, Sparrow), não usado nesta tenda. A casa existe em NC. A crew escrita está na cidade, cada um na própria rotina. Ryan não ocupou. Não narrar até o NOW ser a casa. Steel sem contato.
 
 **Norte (SoT):** bloco **NORTE** em [context_pack_atual.md](../logs/context_pack_atual.md). **Não** duplicar a lista aqui.
 
@@ -23,10 +24,10 @@ Ryan "Wireghost" Voss e Valkirya na tenda do Pack, noite de 10/08. Debrief Reyes
 **Arco L1 + off-screen:** [arco_ativo.md](arco_ativo.md)
 
 **Projetos em andamento (Pack / background):**
-- Condor + Corujas; casas modulares (F11); Node; E019 olaria concluída na oficina (034; spec em [projetos_ryan.md](../logs/projetos_ryan.md)); ideia assistente Reyes (cobra mimética).
+- Condor + Corujas; casas modulares no grupo que já as viu (F11; sem escala); Node aprovado, estágio técnico não confirmado; E019 olaria concluída na oficina (034; spec em [projetos_ryan.md](../logs/projetos_ryan.md)); ideia assistente Reyes (cobra mimética).
 - Ideia 024: torre remota HMG + compensador (não construída). Traço de pintle com comando remoto (029; espera corpo).
 
-**Decisão de viagem:** NC 05/08 noite fechou. Chegada ao Pack 06/08 feita. Debrief Reyes feito. 10/08 noite: ainda na tenda. Partida disponível, sem destino nomeado.
+**Decisão de viagem:** NC 05/08 noite fechou. Chegada ao Pack 06/08 feita. Debrief Reyes feito. 11/08 tarde: ainda na tenda, semana de despedida. Partir ao fim dela é dele, sem destino nomeado.
 
 ---
 
@@ -50,7 +51,7 @@ Ryan "Wireghost" Voss e Valkirya na tenda do Pack, noite de 10/08. Debrief Reyes
 
 ## Rumores e Suspeitas
 
-- Heat Raffen: célula Cutter ferida; camp leste ainda lá (7 visíveis 04/08).
+- Heat Raffen: recon de 04/08 e debrief feitos, sem raid. Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada.
 - BT latente; rede NC cautelosa pós-jobs vazados.
 - Sparrow falou na 032 e está no canal reserva. Steel sem contato, fora do canal, sem custo.
 - “Problema com gente errada” ligado a Steel (indireto).
@@ -68,7 +69,7 @@ Ryan "Wireghost" Voss e Valkirya na tenda do Pack, noite de 10/08. Debrief Reyes
 | **Marcus “Steel” Rivera** | Contato NC (NPC) | Handle Steel | Sem contato. Fora do canal. Sem custo |
 | **Kaz “The Broker”** | Fixer crew | NC, escondido | Canal reserva. Não oferece job pelo retorno. Não está no Pack |
 | **Reyes / Tio Gringo** | Pack | Corte 027 / oficina | Debrief feito 033; forja 029 e 033 |
-| **Cutter** | Líder célula Raffen | Hostil (intel 024/027) | 7 visíveis 04/08 |
+| **Cutter** | Líder célula Raffen | Hostil (intel 024/027) | Destino posterior desconhecido |
 
 ---
 
@@ -77,13 +78,13 @@ Ryan "Wireghost" Voss e Valkirya na tenda do Pack, noite de 10/08. Debrief Reyes
 | Facção | Status | Risco | Notas |
 | ------ | ------ | ----- | ----- |
 | **Pack Nômade** | Aliado | Baixo | Corte 027 limpo; debrief feito 033 |
-| **Raffen** | Hostil | Médio | Célula Cutter; camp leste |
+| **Raffen** | Hostil | Médio | Célula Cutter; estado atual desconhecido. Número: reputacao -50 |
 | **Biotechnica** | Hostil latente | Médio | Silêncio público recente |
 | **Arasaka** | Hostil pessoal | Baixo | Ryan evita |
 
 ---
 
-**Última atualização:** ~06 de Agosto de 2026 (sessão 033)
+**Última atualização:** ~11 de Agosto de 2026 (sessão 036). A linha de pistas acima é histórico; o NOW está no context pack.
 
 ---
 

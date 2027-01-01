@@ -131,8 +131,8 @@ Dar continuidade às relações por meio de escolhas e convivência, não por um
 - Ryan e Valk foram acolhidos no Pack de Reyes após a fuga de Night City.
 - Ryan contribuiu para projetos de infraestrutura, capacitação e autonomia.
 - O Badlands Node avançou com responsabilidades distribuídas entre Mara, Tomas e Elias.
-- As casas modulares tiveram protótipo externo funcional e revelação parcial; a produção e a revelação mais ampla continuam no horizonte E012.
-- A olaria de cinco câmaras foi concluída na oficina. A destilaria está pronta para o primeiro ciclo sob responsabilidade de Elias.
+- As casas modulares seguem no grupo Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e alunos presentes. O resto do Pack não sabe. Sem produção em escala.
+- A olaria de cinco câmaras foi concluída na oficina. Destilaria: pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento.
 - A semana de despedida está em andamento; a partida ao fim dela é uma decisão disponível a Ryan, não uma ordem do Pack.
 
 **Objetivo dramático**  
@@ -149,7 +149,7 @@ O Pack não deve congelar quando Ryan sair. Projetos continuam, pessoas assumem 
 |---|---|---|---|
 | **Biotechnica** | Proteger seus interesses corporativos; ligação com Vossler e operações anteriores. | Hostil; investigação sem identificação confirmada. | Principal fonte potencial de consequências corporativas. |
 | **Arasaka** | Corporação ligada ao passado de Ryan e à sua traição. | Hostilidade pessoal; risco atual registrado como baixo. | Frente pessoal de longo prazo; não precisa entrar imediatamente. |
-| **Raffen Shiv** | Grupos remanescentes nas Badlands. | Hostilidade residual; célula de Cutter observada, não eliminada. | Pressão regional possível, sem perseguição automática. |
+| **Raffen Shiv** | Grupos remanescentes nas Badlands. | Hostilidade residual. Recon 04/08 e debrief feitos, sem raid. Destino de Cutter e estado atual da célula desconhecidos. | Pressão regional possível, sem perseguição automática. |
 | **Pack de Reyes** | Segurança, autonomia e desenvolvimento do próprio grupo. | Aliado consolidado. | Núcleo de relações e legado nas Badlands. |
 | **Rede de Kaz** | Jobs, contatos e intermediação em Night City. | Canal reserva ativo entre Ryan, Kaz e Sparrow. | Porta de entrada para oportunidades, informações e custos. |
 | **Crew de Night City** | Objetivos e rotinas individuais. | Aliados; fora de cena no estado de referência. | Núcleo de convivência, trabalho e relações futuras. |
@@ -164,8 +164,9 @@ Os relógios são instrumentos de preparação. Não são contagem regressiva vi
 |---|---|---|---|
 | Investigação Biotechnica (E001) | Em andamento; identidade dos responsáveis não confirmada. | Novas pistas, cruzamento de rastros, prioridades internas ou passagem de tempo relevante. | Contato, notícia, mudança de segurança, intermediário ou consequência concreta. |
 | Possível abordagem/retaliação BT (E006) | Potencial; não ativada. | A investigação produzir informação suficiente e a BT decidir agir. | Sinal verificável antes ou durante a consequência, quando plausível. |
-| Raffen / Cutter (E008) | Recon feita; célula permanece onde foi observada. Debrief encerrado; sem raid. | Movimento independente da célula ou nova interação com o território. | Observação, notícia do Pack ou encontro plausível. |
-| Badlands Node / casas (E007/E012) | Projetos em andamento, com autonomia crescente. | Trabalho dos responsáveis, recursos, manutenção e decisões do Pack. | Relato, visita ou resultado visível em retorno. |
+| Raffen / Cutter (E008) | Recon 04/08 e debrief feitos, sem raid. Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua. | Movimento com fonte posterior, não a foto de 04/08. | Observação nova, notícia do Pack ou encontro plausível. |
+| Badlands Node (E007) | Aprovado. Estágio técnico de filtragem e biodigestor não confirmado. | Relatório ou cena que mostre componente instalado ou testado. | Relato ou visita. Não narrar o Node como concluído. |
+| Casas modulares (E012/E014) | Projeto em andamento no grupo Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e alunos presentes. O resto do Pack não sabe. Sem produção em escala. | Nova conversa dentro ou fora desse grupo, se a cena a escrever. | Só quem esteve na apresentação. |
 | Doc Moreau (E011) | Visita pendente. | Ryan decidir marcar/realizar a visita. | Conversa ou compromisso direto. |
 | Crew / safehouse NC | Crew em rotinas próprias; casa ainda não ocupada por Ryan. | Retorno e decisões de convivência. | Contato, encontro ou chegada à casa. |
 
@@ -228,7 +229,7 @@ Quando isso acontecer, o narrador deve atualizar o mundo e o plano. Não deve re
 - Uma operação posterior contra a Biotechnica foi registrada como bem-sucedida em 25/06.
 - A investigação da Biotechnica permanece sem confirmação de identificação dos responsáveis.
 - O retorno a Night City foi preparado; Kaz foi contatado e o canal reserva foi estabelecido.
-- O Pack avançou em projetos de infraestrutura, produção e capacitação.
+- O Pack avançou no que já foi entregue: perímetro, drones, olaria e autonomia de Mara, Elias e Tomas. Isso não é produção de casas em escala nem Node concluído.
 
 ### Inferências de planejamento
 - A Biotechnica é uma frente de longo prazo adequada para consequências graduais, mas não precisa ser o conflito dominante da próxima etapa.

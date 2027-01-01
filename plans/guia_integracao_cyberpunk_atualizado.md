@@ -566,3 +566,121 @@ Esta seção consolida as decisões da auditoria até o commit `436fee9fc2623bdf
 ### 12.4 Critérios de encerramento
 
 A integração só deve ser considerada concluída quando o usuário tiver: (a) aplicado manualmente cada alteração no destino correto; (b) conferido que nenhum conteúdo histórico válido foi perdido; (c) verificado F10 e as fronteiras de conhecimento; (d) validado que os estados de Cutter, Node, casas e produção não foram exagerados; (e) atualizado o inventário e o registro de arquivos; e (f) confirmado o resultado. Até lá, o status correto é **guia consolidado; integração técnica pendente**.
+
+Quem só tem este arquivo e o GitHub lê a seção 13.0 antes do resto. Ela separa a linha estável do commit da branch `auditoria/narracao`. O usuário ainda não confirmou o resultado. `plans/` não foi limpo. A seção 12.4 continua aberta.
+
+---
+
+## 13. Controle da cópia local — 31 de Dezembro de 2026
+
+### 13.0 Como ler esta seção
+
+Esta seção não é o guia de integração. As seções 11 e 12 dizem o que fazer. Esta seção registra o que a cópia de trabalho fez, o que não fez e o que ninguém confirmou.
+
+- A edição foi feita na cópia de trabalho e publicada em 1 de Janeiro de 2027 no commit de `auditoria/narracao` cujo pai é `71d3083`. Este arquivo viaja nesse commit. Não é uma auditoria feita por quem só leu o GitHub antes dele.
+- `feature/linha-estavel` permanece em `6a47317`. Quem abrir a linha estável não vê esta seção nem as alterações listadas.
+- O registro descreve o diff contra `71d3083`. Não é releitura integral de cada arquivo.
+- Onde esta seção divergir das seções 1 a 10, vencem as seções 11 e 12 no conteúdo, e esta seção no que diz respeito ao que o commit da auditoria contém.
+
+Nada aqui está **confirmado**. Confirmação é aceitação do usuário, por escrito, depois de ver o resultado.
+
+### 13.1 Versões
+
+| Papel | Onde | Commit |
+|---|---|---|
+| Estado A publicado na linha estável | `origin/feature/linha-estavel` | `6a47317` |
+| Base imediata desta publicação | pai do commit em `auditoria/narracao` | `71d3083` |
+| Pin com que as seções 11 e 12 foram escritas | pai do merge `6a47317` | `436fee9` |
+| Estado B | `origin/auditoria/narracao`, commit cujo pai é `71d3083` | este commit |
+
+Os arquivos oficiais coincidem entre `6a47317` e `71d3083`. O commit `71d3083` só acrescentou a versão anterior deste guia. O estado B é o commit seguinte nessa branch. A linha estável não o contém.
+
+### 13.2 Três marcas
+
+- **Aplicado:** a alteração está no diff deste commit contra `71d3083`, na branch `auditoria/narracao`.
+- **Verificado:** o diff dessa alteração foi lido e a frase resultante foi procurada no arquivo, em 31/12/2026. Não é releitura integral do arquivo. Não é aceitação.
+- **Confirmado:** o usuário aceitou. Nenhum item desta passagem está confirmado.
+
+Uma marca não promove a seguinte. Aplicado não é verificado. Verificado não é confirmado.
+
+### 13.3 Frases de chegada
+
+Usar estas formulações. Não acrescentar quantidade, lote, data de produção, sobrevivente ou paradeiro.
+
+- **Cutter:** Recon 04/08 e debrief feitos, sem raid. Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada.
+- **Casas:** Conhecem o projeto: Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O restante do Pack não foi informado. Sem aprovação de produção em escala, sem equipe de produção ativa e sem casas entregues ao coletivo.
+- **Destilaria:** pequena produção experimental inicial de bebida destilada, sob Elias; sem volume nem rendimento; não depende de Ryan.
+- **Node:** aprovado por Reyes em 03/07, escopo água + biodigestor, papéis delegados. Aprovação não é componente instalado, testado ou em operação. A produção de Elias e de Mara não prova o Node.
+- **Partida:** Ryan decidiu ficar mais uma semana. Sair ao fim dela é decisão dele, sem cobrança.
+- **F10 da porta:** a conversa da porta de Night City ficou entre Ryan e Valkirya. Sasha e Lira não a ouviram.
+
+### 13.4 Registo por destino
+
+O estado esperado é a frase correspondente da seção 13.3. A coluna “Alteração” diz o que o diff contra `71d3083` mudou. A marca “Verificado” desta tabela é a leitura desse diff mais a busca da frase no arquivo, em 31/12/2026. Confirmado: não, em todas as linhas.
+
+Nenhum arquivo de `plans/` foi copiado por cima do destino. Os preparados continuam com as frases antigas. Não são o estado B.
+
+| Destino | A em `71d3083` | Alteração na cópia | Não alterado | Marca |
+|---|---|---|---|---|
+| `sistema/fatos_duros.md` | F11 e L03: time de produção sabe; E014 com produção aprovada. L02: Node em progresso. | F11/L03 na frase das casas. L02: Node aprovado, filtragem e biodigestor não confirmados. | O resto dos fatos. | Aplicado. Verificado. |
+| `logs/context_pack_atual.md` | Nove linhas. Destilaria “primeiro ciclo”. F11 sem o grupo. Debrief “vigilância se precisar”. Porta NC sem dizer quem ouviu. | Essas linhas nas frases B. Item 9 aponta a ordem do handoff e mantém este pack como NOW. | MOTOR e Boca. | Aplicado. Verificado. |
+| `logs/handoff_atual.md` | Cutter “vigilância se precisar”. Destilaria “primeiro ciclo”, também na linha de estado do prompt. | Snapshot de Cutter e destilaria, e a mesma frase de destilaria dentro do prompt. | A cerca da Boca e o resto do prompt. P008 não entrou. A linha de estado do prompt ainda diz “porta NC esclarecida”, sem repetir quem ouviu. O limite está no pack. | Aplicado. Verificado. |
+| `event_queue.md` | E007 em progresso técnico. E008 “a célula continua onde a recon deixou”. E012 revelação parcial. E014 implícito. E019 ainda plano, na tabela ativa. | E007/E008/E012/E014 nas frases B. E019 passou para resolvidos: cinco câmaras, sessão 034. Cabeçalho pós-036, com o plano diretor marcado como não-NOW. | E001, E004–E006, E011, E015–E018, E020. | Aplicado. Verificado. |
+| `logs/projetos_ryan.md` | Relógio 06/08. E019 “construção não começou”. E007 sem limite técnico. E012 “revelação geral ainda parcial”. | Relógio 11/08. E019 concluído na 034, com parágrafo de estado por cima da spec. E007 e E012 nas frases B. | A spec de três câmaras. E020. Torre HMG. | Aplicado. Verificado. |
+| `pulso_do_mundo/pack_badlands/badlands_node.md` | O arquivo não existia. | Arquivo novo. Aprovação e delegação são fatos. A §3 não trata filtragem como progresso confirmado. | A cópia em `plans/badlands_node.md`, que ainda cita a fila antiga. | Aplicado. Verificado. Não está no Git. |
+| `sistema/set_lugares.md` | Olaria “não está montada”. Sem linhas de Mara, Elias e Tomas. Sem cartões de estufa, refinaria e destilaria. | Três linhas em Onde achar. Três cartões na frase de produção. Olaria de cinco câmaras desde a 034. | A tabela antiga, até Kaz. Os outros cartões. | Aplicado. Verificado. |
+| `pulso_do_mundo/pack_badlands/pulso_geral.md` | Catalisador de anúncio público. Supervisão de recrutas. Gancho “conversa sobre recrutas”. Cabeçalho 03/08. | Leitura de 11/08: não inventar ciclos 034–036. Catalisador sem rolagem de anúncio. Observação: membros estabelecidos. Gancho sem reabrir avaliação. | O cabeçalho de 03/08. A tabela de limiares. O calendário histórico. | Aplicado. Verificado. |
+| `pulso_do_mundo/pack_badlands/recrutas.md` | Motivações de novatos sob monitoramento. Alunos chamados de time de produção. | Cabeçalho de 11/08 e motivações na frase de produção. O nome do arquivo ficou. | As perguntas de 15/07. | Aplicado. Verificado. |
+| `facoes/pack_badlands.md` | 11/07 ao time de produção. 14/07 com resposta prometida. Cabeçalho até a 033. | Cabeçalho até a 036. Essas datas e a relação com Reyes na frase das casas. Mara, Elias e Tomas como estabelecidos nas notas de pendência. | Condor, Corujas, cerca, viagens e o resto do calendário. | Aplicado. Verificado. |
+| `reputacao.md` | Números já +78 / -50 / -35. Notas com camp intacto, E014 intacto, e os três como recrutas. | Cabeçalho até a 036, sem delta em 034–036. Notas de Raffen, Reyes, Mara, Elias e Tomas. Números iguais. | As outras linhas numéricas. O preparado em `plans/reputacao.md`. | Aplicado. Verificado. |
+| `heat.md` | Cabeçalho até a 033. Intercepto com “camp leste intacto”. | Cabeçalho até a 036. Heat Global continua Média. Sem delta em 034–036. A recon de 04/08 fica histórica. | O resto da escala de Heat. | Aplicado. Verificado. |
+| `relacionamentos/faccao_relacionamentos.md` | Até a 033. Raffen em vigilância. | Até a 036. Pack +78. Partida é dele. Casas no grupo. Raffen latente, sem vigilância contínua. | O preparado em `plans/`. | Aplicado. Verificado. |
+| `consequencias/consequencias_persistentes.md` | Até a 033. Impacto de E014 com produção aprovada. Segredo nomeava time de produção. | Acréscimo 034–036, com a porta privada e sem delta numérico. Impactos de casas e de E014 na frase B. | O miolo histórico das sessões. Resumos e chats não foram reescritos. | Aplicado. Verificado. |
+| `board/board_campanha.md` | Noite de 10/08. Rumor “camp leste ainda lá”. Rodapé ainda na 033. | Tarde de 11/08. Frases de Cutter, partida, casas e Node. Rodapé na 036. O plano diretor fica marcado como não-NOW. | A lista de pistas. | Aplicado. Verificado. |
+| `board/arco_ativo.md` | Vigente 034, próxima 035. “Camp leste ainda lá”. | Cabeçalho 036/037. Semana de despedida. Cutter e destilaria nas frases B. Partida sem cobrança. | Batidas e a regra de o pack vencer o arco. | Aplicado. Verificado. |
+| `economia.md` | Sem P008. Casas com produção aprovada. Destilaria como excedente. Node: “Biodigestor + filtragem; recrutas com autonomia”. | P008 pela sessão 012, sem preço nem instalação. Casas e destilaria na frase B. A linha do Node foi corrigida na seção 13.7. | Estoque restante. O patch dizia sessão 011; não foi usado. | Aplicado. Verificado. |
+| `facoes/faccoes_geral.md` | Raffen -45 e “vigilância E008”. | -50, com a frase de Cutter e o link para o dossiê. O dossiê não substitui a ficha. | O resto das facções. | Aplicado. Verificado. |
+| `fichas/npc/reyes.md` | Apresentação e E014 ainda como produção ou lista incompleta. | 14/07 e a linha seguinte no grupo da frase das casas, sem escala. | A linha de 01–02/07 sobre receber Mara, Elias e Tomas. | Aplicado. Verificado. |
+| `pulso_do_mundo/pack_badlands/reyes.md` | Motivação de avaliar recrutas. E014 pendente. | Motivação de autonomia. E014 resolvido no grupo, sem escala. | O snapshot datado de 14/07 de manhã. | Aplicado. Verificado. |
+| `campanha/cronologia_campanha.md` | 11/07 e 14/07 como time de produção. Destilaria como primeiro ciclo. | Essas passagens e o bloco de 06–10/08 nas frases B. | Condor, Corujas e o resto da cronologia. | Aplicado. Verificado. |
+| `campanha/plano_diretor.md` | Relógio e o arco A4 ainda em revelação parcial e primeiro ciclo. Raffen “célula observada, não eliminada”. | Relógio, A4 e a linha de fatos de infraestrutura nas frases B. | O resto do plano. Não determina fala nem decisão do Ryan. | Aplicado. Verificado. |
+| `campanha/arcos/arcos_secundarios.md` | Corpo de S02 com produção aprovada e time de produção. S01/S03 em primeiro ciclo. | Índice S02–S04 e esses corpos nas frases B. | Os outros arcos. | Aplicado. Verificado. |
+| `fichas/npc/tio_gringo.md` | 11/07 “time de produção”. Relação com orgulho desse time. | As duas linhas: trabalho de oficina, resto do Pack não informado. | O resto da ficha. | Aplicado. Verificado. |
+| `sistema/roteiro_pendencias.md` | E008 ainda pedia o debrief e mantinha o acampamento como em 04/08. | O cartão E008 fechado: recon e debrief feitos, paradeiro desconhecido. | Os outros cartões. | Aplicado. Verificado. |
+| `campanha/faccoes/raffen_shiv.md` | Bloco temporário pedia alterar -45 para -50 e outros destinos. | O bloco foi retirado. Ficou uma linha: -50 já está na ficha, paradeiro desconhecido, morte não registrada. | O corpo do dossiê. | Aplicado. Verificado. |
+| `sistema/registro_arquivos.md` | Árvore sem `campanha/` e sem `badlands_node.md`. | Esses dois caminhos, marcados como não-boot. O dossiê não substitui `facoes/`. | O patch `registro_arquivos_patch.md` não foi aplicado. | Aplicado. Verificado. |
+| `fichas/notas_narrador/ryan_valor_pack.md` | “Reyes aprova por dentro e segura o farol (F11)”. | Reyes conhece as casas e não anuncia. | O resto da nota de valor. | Aplicado. Verificado. |
+| `plans/relatorio_auditoria_cyberpunk_red_linha_estavel.md` | Relatório de regras e de narração. | Nenhuma nesta passagem. O P0 mecânico já está na linha desde o PR #35. | O arquivo inteiro. | Não aplicado. |
+| `plans/guia_integracao_atualizado.md` | Conta 45 e ainda fala em primeiro ciclo. | Nenhuma. Este guia substitui aquele como instrução. | O arquivo. | Não aplicado. Não usar. |
+
+### 13.5 Inventário de `plans/` em 31/12/2026
+
+A pasta tem 38 nomes, contando `README.md`. A conta antiga de 37 não inclui este guia. `set_lugares_patch.md` sem sufixo não está no disco. Nada foi apagado.
+
+**Desta auditoria, não copiar cru:** `arco_ativo_patch.md`, `badlands_node.md`, `board_campanha_patch.md`, `consequencias_persistentes_patch.md`, `context_pack_atual_patch.md`, `economia_braco_reaper_patch.md`, `event_queue.md`, `faccao_relacionamentos.md`, `guia_integracao_atualizado.md`, `guia_integracao_cyberpunk_atualizado.md`, `handoff_atual_patch.md`, `heat.md`, `pack_badlands_faccao.md`, `projetos_ryan.md`, `pulso_geral_pack_badlands.md`, `recrutas_pack_badlands.md`, `registro_arquivos_patch.md`, `relatorio_auditoria_cyberpunk_red_linha_estavel.md`, `reputacao.md`, `set_lugares_patch_v2.md`.
+
+**Não integrar de novo:** `add-cyberpunk-red-mechanics.md` (done; o ruleset vivo é 1.4.0), `add_cyberpunk_mecanichs.md` (cancelled), `add_reina_armor_energy_shield.md`, `adds_lena_.md`, `adds_reina.md`, `alex_specter_kane_vida_pessoal.md`, `auditoria_combates_canonicos.md`, `echo_vida_pessoal_relacoes.md`, `Leopold_Habsbruck_consolidado.md`, `nia_brooks.md`, `Notas_extras_safehouse_e_dinamicas.md`, `olaria_integrada_pack.md`, `ryan_relacoes_veiculos_patrimonio.md`, `stitch_vida_pessoal_dinamica_crew.md`. O SoT desses já está na ficha, na nota ou no projeto indicado pelo `plans/README.md`.
+
+**Fora desta passagem:** `agent_security.md` continua a fonte de F19. `phase_2.md` é plano histórico e ainda cita ruleset 1.1.0; não foi editado. `CONTEXTO E DIRETRIZES — CONTINUID.md` não entra na matriz 12.2 e não foi aplicado. `README.md` ganhou uma linha para este guia, com status `in_progress`.
+
+### 13.6 O que ficou de propósito
+
+- Resumos e chats fechados, incluindo a palavra antiga nos resumos 011, 016, 034 e 035.
+- `logs/context_pack_pack.md` é o congelamento de 05/08, não o NOW.
+- Logs de pulso já escritos, como `logs/pulso_20260703.md` e `logs/pulso_20260802.md`.
+- “Primeiro ciclo” em `pulso_do_mundo/crew/jax.md` e `stephania_stitch.md` é o primeiro pulso em Night City, não a destilaria.
+- A spec antiga de três câmaras em `logs/projetos_ryan.md`.
+- As perguntas do pulso de 15/07 em `recrutas.md`, debaixo do estado de 11/08.
+- Os arquivos de `plans/` citados acima, ainda com as frases que a seção 11 manda corrigir antes de qualquer cópia.
+
+### 13.7 Continuação
+
+O controle acima descreve o diff anterior a esta continuação. O que for integrado depois entra aqui, com as mesmas três marcas. Nada disto promove um item a confirmado.
+
+**Lacuna que a seção 13.4 tinha deixado em A, corrigida nesta continuação:**
+
+- `economia.md`, linha do Badlands Node. A era “Protótipo em progresso / Biodigestor + filtragem; recrutas com autonomia”. Passou a “Aprovado; estágio técnico não confirmado / Sem filtragem nem biodigestor instalados. Mara, Elias e Tomas são membros estabelecidos”. Estoque restante não foi mexido. Aplicado. Verificado na frase. Confirmado: não.
+- `pulso_do_mundo/pack_badlands/reyes.md`, dois ganchos vivos que ainda tratavam Mara, Elias e Tomas como recrutas em avaliação. Passaram a recon de rotina e a conversa de expansão, defesa, água ou oficina, sem reabrir avaliação. O snapshot de 03/07 e o de 14/07 de manhã ficaram. Aplicado. Verificado na frase. Confirmado: não.
+- `plans/README.md` ganhou a lista de staging da auditoria e aponta para esta seção. Não reclassifica os 38 nomes como planos `done`. Aplicado. Confirmado: não.
+
+A integração desta continuação entra no mesmo commit de `auditoria/narracao`, pai `71d3083`, publicado em 1 de Janeiro de 2027. Nenhum preparado de `plans/` foi copiado. A linha estável não foi movida. A seção 12.4 continua aberta. Nada foi confirmado pelo usuário.

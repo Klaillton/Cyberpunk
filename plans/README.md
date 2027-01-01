@@ -54,9 +54,18 @@
 | [add_reina_armor_energy_shield.md](add_reina_armor_energy_shield.md) | `done` (folded 2026-10-30) | Escudo do Estágio 2. SoT em `fichas/reina_armour_project.md`. Projeto continua não canônico |
 | [agent_security.md](agent_security.md) | `active` (2026-08-08) | Agents: implant Vault · subdermal Prof · Honeypot visível · Arbiter/Watchdog · F19 |
 | [olaria_integrada_pack.md](olaria_integrada_pack.md) | `done` (folded 2026-11-20) | Olaria do Pack (E019), versão simplificada. SoT em `logs/projetos_ryan.md` |
+| [guia_integracao_cyberpunk_atualizado.md](guia_integracao_cyberpunk_atualizado.md) | `in_progress` | Controle da cópia local na seção 13. Não está confirmado nem no GitHub |
 | ~~add_cyberpunk_mecanichs.md~~ | `cancelled` | Typo + conteúdo superado — ver link no arquivo |
 
 ---
+
+## Auditoria narrativa
+
+Estes nomes são staging. Não são estado e não se copiam por cima do oficial. O que a cópia local alterou, o que ficou de fora e o que ninguém confirmou está na seção 13 de [guia_integracao_cyberpunk_atualizado.md](guia_integracao_cyberpunk_atualizado.md). Enquanto não houver commit, o GitHub não tem essa seção.
+
+`arco_ativo_patch.md`, `badlands_node.md`, `board_campanha_patch.md`, `consequencias_persistentes_patch.md`, `context_pack_atual_patch.md`, `economia_braco_reaper_patch.md`, `event_queue.md`, `faccao_relacionamentos.md`, `guia_integracao_atualizado.md`, `handoff_atual_patch.md`, `heat.md`, `pack_badlands_faccao.md`, `projetos_ryan.md`, `pulso_geral_pack_badlands.md`, `recrutas_pack_badlands.md`, `registro_arquivos_patch.md`, `relatorio_auditoria_cyberpunk_red_linha_estavel.md`, `reputacao.md`, `set_lugares_patch_v2.md`.
+
+`set_lugares_patch.md` sem sufixo não está na pasta. Nada desta lista foi apagado.
 
 ## Fluxo
 

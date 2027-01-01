@@ -1,9 +1,9 @@
 # Sistema de Heat (Perseguição / Exposição)
 
-**Verificado até:** sessão 033 · **Alterado em:** 02 de Agosto de 2026
+**Verificado até:** sessão 036 · **Alterado em:** 31 de Dezembro de 2026
 
 **Personagem Principal:** Ryan "Wireghost" Voss  
-**Última atualização:** 02 de Agosto de 2026 (pós-024; célula Cutter)
+**Última atualização:** 31 de Dezembro de 2026. Heat Global continua **Média**. Sessões 034–036 sem delta.
 
 **Exposição Media (Echo):** regras de vazamento, marca e lavagem → **[sistema/echo_exposicao.md](sistema/echo_exposicao.md)**  
 (Heat Global = marca / Void List · Heat individual = rostos, handles, detalhes que matam.)
@@ -51,7 +51,7 @@
 - Ad anônimo 27/07 (019) — sem rosto, +0 heat documentado
 - Módulo Condor 28–29/07 (020) — oficina interna, +0 externo
 - Coleta Condor + 1º pacote ad 30/07 (021) — anônimo, +0 externo
-- Intercepto Raffen 02/08 (024) — patrulha Cutter destruída; camp leste intacto (+ residual)
+- Intercepto Raffen 02/08 (024) — patrulha Cutter destruída (+ residual). A recon de 04/08 é histórica; não é vigilância contínua nem camp ainda lá.
 
 ## Como Reduzir o Heat
 

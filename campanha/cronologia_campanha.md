@@ -103,10 +103,10 @@ Os detalhes completos de cada evento e a sequência exata entre as operações d
 **[REGISTRADO — Sessão 011]**
 
 - Em 10/07, Ryan, Valk, Rusty, Scout e apoio realizam a scav de containers. Um container é rebocado inteiro e outro é desmontado para aproveitamento.
-- Em 11/07, Ryan revela o projeto ao time de produção e a Tio Gringo.
+- Em 11/07, Ryan trata o projeto com Tio Gringo e com quem está nesse trabalho de oficina. O restante do Pack não fica informado. Não há um “time de produção” confirmado à parte desse grupo.
 - Entre 11 e 13/07, a estrutura externa do protótipo é montada e testada. O projeto prevê integração de climatização, banho e geração de energia.
 - Ryan propõe um modelo de capacitação no qual as famílias participam da construção e manutenção das próprias casas.
-- Em 14/07, o protótipo é apresentado a Reyes. Ele diz que avaliará a proposta; a resposta ainda não havia chegado no fechamento do resumo.
+- Em 14/07, o protótipo é mostrado a Reyes, com Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes. O restante do Pack não é informado. O estado posterior não é aprovação de produção em escala nem casas entregues ao coletivo.
 - O relacionamento Ryan/Valk passa por uma divergência após uma conversa sobre incursões e o comportamento de “herói solitário”; ocorre afastamento breve e reconciliação.
 - A visita à Doc Moreau é prometida; Valk manifesta vontade de acompanhar Ryan.
 
@@ -134,11 +134,11 @@ Os resumos disponíveis confirmam os principais marcos, mas não são suficiente
 **[REGISTRADO EM BOARD, EVENT QUEUE E CONTEXT PACK; DATAS PONTUAIS VARIAM]**
 
 - Os projetos de infraestrutura e produção continuam sob responsabilidade de integrantes do Pack.
-- O protótipo das casas modulares avança; a revelação pública mais ampla ao Pack permanece parcialmente pendente.
-- A olaria é concluída posteriormente, com forno de cinco câmaras.
-- A destilaria fica preparada para um primeiro ciclo sob responsabilidade de Elias.
+- O protótipo das casas modulares segue no grupo que já o viu. O restante do Pack não foi informado.
+- A olaria é concluída na sessão 034, com forno de cinco câmaras.
+- A destilaria chega a uma pequena produção experimental inicial de bebida destilada, sob Elias, sem volume escrito.
 - O Badlands Node continua em andamento.
-- A vigilância da torre Raffen/Cutter permanece como frente residual; o debrief com Reyes é realizado posteriormente, sem raid e sem confirmação de uma base ativa no local.
+- A recon de Cutter e o debrief ficam feitos, sem raid. O destino posterior e o estado atual da célula não ficam conhecidos. Não há vigilância contínua confirmada.
 - A decisão de voltar a Night City amadurece, mas Ryan e Valk permanecem no Pack durante esse período.
 
 **[LACUNA]**
@@ -165,9 +165,9 @@ O contato com Kaz é retomado sem resolver o mistério de Vossler nem reativar a
 
 **[REGISTRADO EM BOARD/CONTEXT PACK; MARCOS PARCIAIS]**
 
-- O debrief com Reyes sobre a vigilância Raffen é realizado; não há raid e a base observada não é confirmada como ativa.
-- A olaria é concluída.
-- A destilaria fica pronta para o primeiro ciclo sob responsabilidade de Elias.
+- Recon 04/08 e debrief feitos, sem raid. Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada.
+- A olaria de cinco câmaras é concluída na sessão 034.
+- Destilaria: pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento.
 - A autonomia dos integrantes do Pack nos projetos de infraestrutura e produção aumenta.
 - Ryan e Valk mantêm a decisão de retornar juntos a Night City, após a despedida.
 
@@ -217,8 +217,8 @@ Estas linhas não são eventos isolados. Devem ser acompanhadas nos arquivos de 
 ### 3.3 Pack e legado
 
 - Ryan chega como refugiado/aliado após a fuga.
-- Contribui para infraestrutura, produção e capacitação.
-- O projeto das casas modulares e o Badlands Node avançam com participação de outros integrantes.
+- Contribui para perímetro, ensino, drones e oficina.
+- As casas modulares ficam no grupo que já as viu. O Node está aprovado, sem estágio técnico de filtragem ou biodigestor confirmado.
 - O Pack deve continuar funcionando e tomando decisões após a saída de Ryan.
 
 ### 3.4 Night City e rede de contatos

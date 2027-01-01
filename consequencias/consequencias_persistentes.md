@@ -1,8 +1,8 @@
 # Consequências Persistentes
 
-**Verificado até:** sessão 033 · **Alterado em:** 05 de Dezembro de 2026
+**Verificado até:** sessão 036 · **Alterado em:** 31 de Dezembro de 2026
 
-**Última atualização:** 06 de Agosto de 2026 (sessão 033)
+**Última atualização:** 11 de Agosto de 2026 (sessão 036). O histórico anterior fica. As sessões 034–036 não mudam reputação, Heat, facções nem economia.
 
 ---
 
@@ -189,14 +189,14 @@ Na manhã de 05/07, Ryan retomou supervisão do núcleo técnico (Tomas, Mara, E
 
 Ryan executou scav tática com time (Valk, Rusty, Scout + 2; dois veículos). Reconhecimento solo + drones (Hornet, Vesper, Barbed); área limpa. Recuperou material estrutural (chapas, perfis, tubulações, vigas, isolamento, peças mecânicas); containers inteiros ficaram para segunda viagem. Trabalho em duplas com cobertura de perímetro.
 
-Nos dias seguintes, montou linha de produção na oficina com alunos do Tio Gringo (propósito das peças ainda secreto). Peças complexas feitas por Ryan; volume pelos alunos. Cerca em estrela e **Badlands Node** (biodigestor + filtragem de água) avançaram em paralelo. Destilaria e estufa seguiram sob o núcleo técnico.
+Nos dias seguintes, trabalhou na oficina com alunos do Tio Gringo (propósito das peças ainda secreto naquele momento). Peças complexas feitas por Ryan; o volume daqueles dias, pelos alunos. Isso não cria uma equipe de produção que permaneça. Cerca em estrela e **Badlands Node** (biodigestor + filtragem de água) avançaram em paralelo. Destilaria e estufa seguiram sob o núcleo técnico.
 
 Fim do período: peças principais quase prontas para protótipo; **scav de containers** marcada para o dia seguinte (Valk organiza). Ryan verbalizou eventual partida e desejo de legado no pack; Valk se ofereceu para ir com ele à Doc.
 
 **Impactos:**
 
 - Material base de habitação modular no pack; protótipo bloqueado apenas por containers inteiros.
-- Autonomia de fabricação do pack reforçada (linha de produção + ensino).
+- Autonomia de fabricação reforçada pelo ensino e pelo trabalho com os alunos. Não é equipe de produção ativa.
 - Vínculo Ryan × Valk aprofundado (operacional + conversa sobre futuro e Doc).
 - Segunda scav de containers na fila imediata.
 
@@ -204,7 +204,7 @@ Fim do período: peças principais quase prontas para protótipo; **scav de cont
 
 **10/07 — E010:** Ryan liderou scav de containers (Valk, Rusty, Scout + apoio). Recon solo + drones + Warden; área limpa. Container A içado e rebocado no Mule; Container B desmontado; material carregado. Retorno sem incidentes.
 
-**11/07:** Ryan revelou o projeto de **casas modulares dobráveis** ao time de produção e Tio Gringo (projeção Warden). Iniciou montagem do protótipo com Container A.
+**11/07:** Ryan tratou o projeto de **casas modulares dobráveis** com Tio Gringo e com quem estava nesse trabalho de oficina (projeção Warden). O restante do Pack não foi informado. Iniciou montagem do protótipo com Container A.
 
 **11–13/07:** Estrutura externa montada e testada (abrir/fechar). Valk projetou layout interno. Ryan discursou ao time sobre capacitação — cada família constrói/repara a própria casa; alunos como futuros professores.
 
@@ -218,7 +218,7 @@ Fim do período: peças principais quase prontas para protótipo; **scav de cont
 
 - **E010 resolvida**; Container A e material estrutural no pack.
 - Protótipo piloto **operacional externamente**; interno em modelagem.
-- Segredo F11 **parcialmente levantado** (time produção + Tio Gringo); pack geral aguarda Reyes.
+- A partir daí conhecem o projeto Tio Gringo e os alunos presentes nesse trabalho, além de Ryan e Valkirya. O restante do Pack não foi informado. Não é equipe de produção.
 - **E014** (resposta Reyes) e **E013** (caçada aves) abertos.
 - Reputação Ryan como mentor/arquiteto reforçada; Ryan × Valk com conversa sobre Sasha/Lira.
 - **Gatilho “herói” / “herói solitário”** registrado e ativo; Valk **não** reutiliza a expressão com Ryan (promessa 14/07).
@@ -256,7 +256,7 @@ Fim do período: peças principais quase prontas para protótipo; **scav de cont
 - Projeto enxame em **fase de ideia** (não compete com E015).
 - Relação Ryan × Valk: confiança operacional + vulnerabilidade reforçadas; viagem NC mantida.
 - **Sem delta** documentado em reputação, heat global ou economia macro.
-- **E014 (canonizado na auditoria):** Reyes **aprovou** continuar produção e capacitação; **não** houve discurso público documentado; revelação ao pack geral **adiada** (F11 parcial). Ver [event_queue.md](../event_queue.md) § E014.
+- **E014:** a resposta de Reyes ficou no grupo da apresentação (Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes). Não é aprovação de produção em escala. O restante do Pack não foi informado. Ver [event_queue.md](../event_queue.md) § E014.
 
 ## 22 a 23 de Julho de 2026 - Tutoria, olaria e saída combinada (sessão 016)
 
@@ -390,4 +390,16 @@ Sem consequência persistente. Hop fecha sem contato. O stick aponta Kaz e o can
 
 ## 06 de Agosto de 2026 - Chegada, forja, destilaria e debrief (sessão 033)
 
-Debrief Reyes fechado no pátio: 8 hostis e tenda vazia no canyon reportados; vigilância de longe se precisar; sem raid; base militar fora. Forja: torno com avanço cedendo resolvido (inserto na rosca, acionamento alinhado), com Tio e dois alunos. Destilaria prática: linhas vapor/líquido separadas, alívio de peso (apito) e disco de ruptura; mecânica testada à mão; barril parado até o primeiro aquecimento sob Elias. Sem delta de heat, reputação ou caixa.
+Debrief Reyes fechado no pátio: 8 hostis e tenda vazia no canyon reportados; sem raid; base militar fora. O estado de 04/08 não prova vigilância contínua nem o paradeiro atual de Cutter. Forja: torno com avanço cedendo resolvido (inserto na rosca, acionamento alinhado), com Tio e dois alunos. Destilaria prática: linhas vapor/líquido separadas, alívio de peso (apito) e disco de ruptura; mecânica testada à mão; barril parado até o primeiro aquecimento sob Elias. Sem delta de heat, reputação ou caixa.
+
+## 07–10 de Agosto de 2026 - Olaria (sessão 034)
+
+Olaria de cinco câmaras concluída na oficina, com serpentina no calor da forja. Primeiro teste feito. Técnica entregue ao Pack. Desidratador e cogeração não entram neste fecho. Sem delta de reputação, Heat, facções ou economia.
+
+## 10–11 de Agosto de 2026 - Mais uma semana (sessão 035)
+
+Ryan decide ficar mais uma semana no Pack para se despedir. A partida ao fim dessa semana é dele, sem cobrança. Sem delta de reputação, Heat, facções ou economia.
+
+## 11 de Agosto de 2026 - Despedidas e porta (sessão 036)
+
+Conversas de despedida com Lira, no pátio, e com Sasha, na oficina. Residual positivo. Intimidade na tenda. O esclarecimento da porta de Night City foi privado entre Ryan e Valk: ela fechou do lado dela; o contato de Ryan com Sasha e Lira é dele. Sasha e Lira não ouviram nem conhecem essa conversa. Semana de despedida continua. Sem delta de reputação, Heat, facções ou economia.

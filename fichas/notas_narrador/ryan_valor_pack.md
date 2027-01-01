@@ -74,7 +74,7 @@ Puxam: **002 + torre dos reféns**.
 ## O que o número explica (sem citá-lo)
 
 - Ryan sente que ainda deve hospedagem. A conta, de fora, já fechou a favor dele. Parar ≠ sair; ele trata “não sou indispensável” como motivo para ir embora, não para descansar.
-- Reyes aprova por dentro e segura o farol (F11): assentamento com água, teto, alerta aéreo deixa de parecer acampamento.
+- Reyes conhece as casas e não anuncia ao Pack (F11). O que se vê de fora é água, teto e alerta aéreo, não o projeto.
 - Se a **soma** vazar (Maker de infra + operador silencioso), Badlands e NC caçam o método, não o almoço.
 
 ---

@@ -32,7 +32,7 @@
 | 28/06/2026 | Supervisiona tendas e playground; noite em claro com Ryan no Mule. |
 | 02/07/2026 | Reunião com Reyes e Ryan sobre desempenho dos novos recrutas. |
 | 03/07/2026 | Alinhamento com Ryan e Rusty; pré-validação do blueprint **Badlands Node v0.1**. |
-| 11/07/2026 | Ryan revela projeto **casas modulares** ao time de produção (Warden projeta modelo). |
+| 11/07/2026 | Ryan trata o projeto **casas modulares** com ele e com quem está nesse trabalho de oficina (Warden projeta). O restante do Pack não é informado. |
 | 11–13/07/2026 | Mentoria na montagem do protótipo externo com alunos. |
 | 14/07/2026 | **Co-liderou apresentação a Reyes** com Valk; alunos explicaram partes. |
 | 20/07/2026 | Demo pública Condor/Corujas; testou visor. |
@@ -41,7 +41,7 @@
 
 ## Relação com a crew
 
-- **Ryan:** Alta estima mútua; orgulho do time de produção no protótipo. Cooperação de oficina estável (janela Condor + sucata 020).
+- **Ryan:** Alta estima mútua. O protótipo foi trabalho de oficina, não uma equipe de produção à parte. Cooperação estável (janela Condor + sucata 020).
 - **Valk:** Parceira na apresentação Reyes; cordial no dia a dia.
 
 ## Notas para o narrador

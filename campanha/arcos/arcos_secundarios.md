@@ -27,9 +27,9 @@
 | ID | Linha | Estado no ponto de referência | Fonte canônica principal |
 |---|---|---|---|
 | S01 | Legado e autonomia do Pack | Em continuidade; Ryan está em semana de despedida, sem pendência que o prenda | `event_queue.md`, `facoes/pack_badlands.md`, `logs/context_pack_atual.md` |
-| S02 | Casas modulares e revelação ao Pack | Produção/capacitação aprovadas; revelação pública geral ainda parcial | `event_queue.md` E012/E014, `facoes/pack_badlands.md` |
-| S03 | Badlands Node, destilaria e estufa | Node em progresso/autonomia; destilaria pronta sob Elias; Ryan não precisa permanecer | `event_queue.md` E007, `logs/context_pack_atual.md`, `economia.md` |
-| S04 | Célula Raffen Cutter | Vigilância residual em andamento; corte de reconhecimento feito, sem raid | `event_queue.md` E008, `board/arco_ativo.md`, debrief da sessão 033 |
+| S02 | Casas modulares | Projeto no grupo Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e alunos presentes. O resto do Pack não sabe. Sem produção em escala | `event_queue.md` E012/E014, `facoes/pack_badlands.md` |
+| S03 | Badlands Node, destilaria e estufa | Node aprovado, estágio técnico não confirmado. Destilaria: pequena produção experimental de bebida destilada, sob Elias. Estufa: primeiras colheitas pequenas, sem quantidade | `event_queue.md` E007, `pulso_do_mundo/pack_badlands/badlands_node.md` |
+| S04 | Célula Raffen Cutter | Recon e debrief feitos, sem raid. Destino e estado atual desconhecidos. Sem vigilância contínua | `event_queue.md` E008 |
 | S05 | Doc Moreau (Elisa) | Pendente; promessa de visita; Valk quer acompanhar | `event_queue.md` E011 |
 | S06 | Crew e vida em Night City | Crew escrita está em NC; casa existe, mas Ryan ainda não a ocupou | `logs/context_pack_atual.md`, `logs/handoff_atual.md`, pulso de Kaz |
 | S07 | Dinâmica da crew: Alex e Valk | Interesse de Alex registrado; reavaliar no reencontro, sem antecipar conflito | `event_queue.md` E004, `relacionamentos/ryan_relacionamentos.md` |
@@ -52,7 +52,7 @@
 - A cerca em estrela foi concluída.
 - Condor e Corujas foram apresentados ao Pack e compõem sua capacidade de observação.
 - A olaria prática de cinco câmaras está concluída na oficina.
-- A destilaria está pronta; o primeiro ciclo fica sob responsabilidade de Elias.
+- Destilaria: pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento. Não depende de Ryan.
 - O Badlands Node e a autonomia dos núcleos técnicos avançaram, com responsabilidades delegadas.
 
 **Possibilidades, não promessas**
@@ -72,19 +72,19 @@
 
 ### S02 — Casas modulares e revelação ao Pack
 
-**Estado:** E014 resolvido implicitamente: produção e capacitação foram aprovadas. E012 permanece em andamento porque a revelação pública ao Pack geral ainda não foi concluída.
+**Estado:** E012 em andamento no grupo Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e alunos presentes. O restante do Pack não foi informado. E014 é a resposta de Reyes nesse grupo. Sem produção em escala, sem equipe de produção ativa e sem casas entregues.
 
 **Fatos registrados**
-- O protótipo de casas modulares foi apresentado a Reyes.
-- O time de produção e Tio Gringo conhecem o projeto e participaram do trabalho.
+- O protótipo foi mostrado a Reyes com Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes.
+- Tio Gringo e os alunos desse trabalho conhecem o projeto. Não há equipe de produção à parte.
 - O protótipo externo foi montado e testado; o layout interno teve participação de Valk.
-- O Pack geral ainda não recebeu a revelação completa.
-- A decisão de quando fazer a apresentação ampla pertence ao contexto do Pack/Reyes, não a uma obrigação de cena imposta ao jogador.
+- O restante do Pack não foi informado.
+- Não há apresentação ampla já decidida.
 
 **Perguntas abertas**
-- Quando Reyes e o time considerarão adequado apresentar o projeto ao Pack inteiro?
-- Que adaptações surgirão do uso e da capacidade real de produção?
-- O Pack manterá a escala planejada ou ajustará o ritmo?
+- Se alguém de fora desse grupo vier a saber, isso é cena nova.
+- O protótipo pode ser adaptado. Não há escala aprovada.
+- Não há equipe à espera de um ritmo de produção.
 
 **Gatilhos**
 - Ryan vai à oficina ou participa voluntariamente de uma conversa sobre o projeto.
@@ -98,14 +98,14 @@
 
 ### S03 — Badlands Node, destilaria e estufa
 
-**Estado:** linha de infraestrutura do Pack. E007 segue em andamento na fila. O handoff mais recente estabelece destilaria pronta e primeiro ciclo sob Elias; Ryan não precisa permanecer para que a operação prossiga.
+**Estado:** E007 em andamento como estado macro. Aprovação, escopo e delegação são fatos. Filtragem e biodigestor não estão confirmados como instalados ou testados. Destilaria: pequena produção experimental inicial de bebida destilada, sob Elias, sem volume nem rendimento. Estufa: primeiras colheitas pequenas, sem quantidade. Ryan não precisa permanecer.
 
 **Fatos registrados**
-- Badlands Node v0.1 foi aprovado por Reyes.
-- O módulo piloto foi definido como água + biodigestor, com Mara e Tomas recebendo responsabilidades técnicas.
-- Elias foi indicado para a destilaria e possui autonomia operacional para o primeiro ciclo.
-- A estufa e o ciclo água/bio estão ligados ao trabalho de Mara.
-- O estado atual do Pack deve ser lido no context pack e nos registros econômicos, não reconstruído a partir deste índice.
+- Badlands Node v0.1 foi aprovado por Reyes em 03/07. Escopo: água + biodigestor. Papéis delegados.
+- A aprovação não confirma componente instalado, testado ou em operação.
+- Elias conduz a destilaria com autonomia. Sem volume, rendimento, teor ou frequência.
+- A estufa e o trabalho de água e biologia de Mara são rotina gradual. Não provam o filtro nem o biodigestor.
+- O estado atual do Pack deve ser lido no context pack e na fila, não reconstruído a partir deste índice.
 
 **Possibilidades**
 - Os responsáveis podem encontrar problemas de operação, manutenção ou integração.
@@ -114,7 +114,7 @@
 
 **Gatilhos**
 - Atualização documentada do E007.
-- Evento de pulso relacionado aos recrutas, à oficina ou à produção.
+- Evento de pulso ligado a Mara, Elias, Tomas ou à oficina.
 - Ryan escolhe acompanhar ou ajudar.
 
 **Limites**
@@ -124,10 +124,10 @@
 
 ### S04 — Célula Raffen Cutter
 
-**Estado:** E008 em andamento. O corte de reconhecimento do Pack foi realizado; debrief feito na sessão 033. Não houve raid. A célula continua no local em que a recon a deixou, conforme a fila.
+**Estado:** recon 04/08 e debrief feitos, sem raid. O que foi visto em 04/08 é histórico. Destino de Cutter e estado atual da célula desconhecidos. Sem vigilância contínua confirmada.
 
 **Fatos registrados**
-- A vigilância pós-operação está associada aos remanescentes Raffen e à célula Cutter.
+- A patrulha associada a Cutter foi destruída em 02/08. O reconhecimento de 04/08 é histórico. Não há vigilância contínua confirmada.
 - A inteligência de 04/08 registrou sete pessoas armadas no leito (cinco no recosto e duas a montante); a lona a jusante tinha fogueira morta.
 - A contagem anterior de 10–12 não foi fechada com a observação aberta.
 - O corte de reconhecimento foi feito sem disparos e sem raid.
