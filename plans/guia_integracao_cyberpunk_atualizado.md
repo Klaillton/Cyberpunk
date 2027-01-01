@@ -577,9 +577,9 @@ Quem só tem este arquivo e o GitHub lê a seção 13.0 antes do resto. Ela sepa
 
 Esta seção não é o guia de integração. As seções 11 e 12 dizem o que fazer. Esta seção registra o que a cópia de trabalho fez, o que não fez e o que ninguém confirmou.
 
-- A edição foi feita na cópia de trabalho e publicada em 1 de Janeiro de 2027 no commit de `auditoria/narracao` cujo pai é `71d3083`. Este arquivo viaja nesse commit. Não é uma auditoria feita por quem só leu o GitHub antes dele.
-- `feature/linha-estavel` permanece em `6a47317`. Quem abrir a linha estável não vê esta seção nem as alterações listadas.
-- O registro descreve o diff contra `71d3083`. Não é releitura integral de cada arquivo.
+- A edição das seções 11 e 12 foi publicada em `auditoria/narracao` e entrou na linha estável pelo PR #38, merge `24d938c`, pais `6a47317` e `e99195e`, em 1 de Janeiro de 2027. Não foi squash. A branch não foi apagada. O inventário do passo 7 entra no commit seguinte dessa branch, cujo pai é `e99195e`, e no merge desse commit na linha estável, também sem squash e sem apagar a branch.
+- Quem abrir `feature/linha-estavel` em `24d938c` vê as seções 13.4 a 13.8 e a redação anterior de 13.0 e 13.1. A redação nova, a seção 13.9 e a tabela dos 38 nomes em `plans/README.md` estão no commit cujo pai é `e99195e`.
+- O registro descreve o diff contra `71d3083`, mais as quatro correções de `e99195e`. Não é releitura integral de cada arquivo.
 - Onde esta seção divergir das seções 1 a 10, vencem as seções 11 e 12 no conteúdo, e esta seção no que diz respeito ao que o commit da auditoria contém.
 
 Nada aqui está **confirmado**. Confirmação é aceitação do usuário, por escrito, depois de ver o resultado.
@@ -588,12 +588,14 @@ Nada aqui está **confirmado**. Confirmação é aceitação do usuário, por es
 
 | Papel | Onde | Commit |
 |---|---|---|
-| Estado A publicado na linha estável | `origin/feature/linha-estavel` | `6a47317` |
-| Base imediata desta publicação | pai do commit em `auditoria/narracao` | `71d3083` |
+| Estado A, antes do PR #38 | `feature/linha-estavel` até o PR #37 | `6a47317` |
+| Base da primeira publicação na auditoria | pai de `7ea14d6` | `71d3083` |
 | Pin com que as seções 11 e 12 foram escritas | pai do merge `6a47317` | `436fee9` |
-| Estado B | `origin/auditoria/narracao`, commit cujo pai é `71d3083` | este commit |
+| Quatro ressalvas do auditor | `auditoria/narracao` | `e99195e` |
+| Linha estável no PR #38 | `feature/linha-estavel` | `24d938c` |
+| Inventário do passo 7 | `auditoria/narracao`, pai `e99195e` | este commit |
 
-Os arquivos oficiais coincidem entre `6a47317` e `71d3083`. O commit `71d3083` só acrescentou a versão anterior deste guia. O estado B é o commit seguinte nessa branch. A linha estável não o contém.
+Os arquivos oficiais coincidiam entre `6a47317` e `71d3083`. O estado narrativo integrado está em `24d938c`. O inventário do passo 7 está neste commit e no merge seguinte da linha estável. Isso não é confirmação do usuário.
 
 ### 13.2 Três marcas
 
@@ -627,7 +629,7 @@ Nenhum arquivo de `plans/` foi copiado por cima do destino. Os preparados contin
 | `logs/handoff_atual.md` | Cutter “vigilância se precisar”. Destilaria “primeiro ciclo”, também na linha de estado do prompt. | Snapshot de Cutter e destilaria, e a mesma frase de destilaria dentro do prompt. | A cerca da Boca e o resto do prompt. P008 não entrou. A linha de estado do prompt ainda diz “porta NC esclarecida”, sem repetir quem ouviu. O limite está no pack. | Aplicado. Verificado. |
 | `event_queue.md` | E007 em progresso técnico. E008 “a célula continua onde a recon deixou”. E012 revelação parcial. E014 implícito. E019 ainda plano, na tabela ativa. | E007/E008/E012/E014 nas frases B. E019 passou para resolvidos: cinco câmaras, sessão 034. Cabeçalho pós-036, com o plano diretor marcado como não-NOW. | E001, E004–E006, E011, E015–E018, E020. | Aplicado. Verificado. |
 | `logs/projetos_ryan.md` | Relógio 06/08. E019 “construção não começou”. E007 sem limite técnico. E012 “revelação geral ainda parcial”. | Relógio 11/08. E019 concluído na 034, com parágrafo de estado por cima da spec. E007 e E012 nas frases B. | A spec de três câmaras. E020. Torre HMG. | Aplicado. Verificado. |
-| `pulso_do_mundo/pack_badlands/badlands_node.md` | O arquivo não existia. | Arquivo novo. Aprovação e delegação são fatos. A §3 não trata filtragem como progresso confirmado. | A cópia em `plans/badlands_node.md`, que ainda cita a fila antiga. | Aplicado. Verificado. Não está no Git. |
+| `pulso_do_mundo/pack_badlands/badlands_node.md` | O arquivo não existia. | Arquivo novo. Aprovação e delegação são fatos. A §3 não trata filtragem como progresso confirmado. | A cópia em `plans/badlands_node.md`, que ainda cita a fila antiga. | Aplicado. Verificado. Entrou no Git em `7ea14d6` e está em `24d938c`. |
 | `sistema/set_lugares.md` | Olaria “não está montada”. Sem linhas de Mara, Elias e Tomas. Sem cartões de estufa, refinaria e destilaria. | Três linhas em Onde achar. Três cartões na frase de produção. Olaria de cinco câmaras desde a 034. | A tabela antiga, até Kaz. Os outros cartões. | Aplicado. Verificado. |
 | `pulso_do_mundo/pack_badlands/pulso_geral.md` | Catalisador de anúncio público. Supervisão de recrutas. Gancho “conversa sobre recrutas”. Cabeçalho 03/08. | Leitura de 11/08: não inventar ciclos 034–036. Catalisador sem rolagem de anúncio. Observação: membros estabelecidos. Gancho sem reabrir avaliação. | O cabeçalho de 03/08. A tabela de limiares. O calendário histórico. | Aplicado. Verificado. |
 | `pulso_do_mundo/pack_badlands/recrutas.md` | Motivações de novatos sob monitoramento. Alunos chamados de time de produção. | Cabeçalho de 11/08 e motivações na frase de produção. O nome do arquivo ficou. | As perguntas de 15/07. | Aplicado. Verificado. |
@@ -683,11 +685,11 @@ O controle acima descreve o diff anterior a esta continuação. O que for integr
 - `pulso_do_mundo/pack_badlands/reyes.md`, dois ganchos vivos que ainda tratavam Mara, Elias e Tomas como recrutas em avaliação. Passaram a recon de rotina e a conversa de expansão, defesa, água ou oficina, sem reabrir avaliação. O snapshot de 03/07 e o de 14/07 de manhã ficaram. Aplicado. Verificado na frase. Confirmado: não.
 - `plans/README.md` ganhou a lista de staging da auditoria e aponta para esta seção. Não reclassifica os 38 nomes como planos `done`. Aplicado. Confirmado: não.
 
-A integração desta continuação entra no mesmo commit de `auditoria/narracao`, pai `71d3083`, publicado em 1 de Janeiro de 2027. Nenhum preparado de `plans/` foi copiado. A linha estável não foi movida. A seção 12.4 continua aberta. Nada foi confirmado pelo usuário.
+A integração desta continuação entrou no commit de `auditoria/narracao` cujo pai é `71d3083`, publicado em 1 de Janeiro de 2027. Nenhum preparado de `plans/` foi copiado. Nessa altura a linha estável ainda estava em `6a47317`. O PR #38 passou a incluí-la em `24d938c`. A seção 12.4 continua aberta. Nada foi confirmado pelo usuário.
 
 ### 13.8 Leitura do auditor sobre `7ea14d6`
 
-A leitura externa de `7ea14d6` não pediu outra integração. Pediu quatro correções antes de qualquer confirmação. Elas entram no commit de `auditoria/narracao` cujo pai é `7ea14d6`. Confirmado: não. A seção 12.4 continua aberta. O merge para a linha estável, se ocorrer, não apaga esta branch e não é squash.
+A leitura externa de `7ea14d6` não pediu outra integração. Pediu quatro correções antes de qualquer confirmação. Elas entram no commit de `auditoria/narracao` cujo pai é `7ea14d6`. Confirmado: não. A seção 12.4 continua aberta. O PR #38 fez esse merge em `24d938c`, sem squash e sem apagar a branch.
 
 | Destino | O que `7ea14d6` ainda dizia | Alteração nesta cópia | Não alterado | Marca |
 |---|---|---|---|---|
@@ -695,3 +697,13 @@ A leitura externa de `7ea14d6` não pediu outra integração. Pediu quatro corre
 | `logs/context_pack_atual.md` | Pendência Cutter: “Célula onde deixou.” E012: “Casas interno / revelação pack”. | Cutter na frase de paradeiro desconhecido. E012 no grupo que já viu as casas, sem escala. | MOTOR e Boca. | Aplicado. Verificado na frase. |
 | `economia.md` | Tabela Atores: Elias “autonomia Node”; Mara “Node”; Tomas “sob monitoramento”; oficina com “linha casas”; Node com output de água e biodigestão. A linha principal do Node já estava corrigida. | Notas dos três sem implementação confirmada e sem monitoramento. Oficina sem linha de casas. Node sem output confirmado. | P008, estoque e as outras linhas de atores. | Aplicado. Verificado na frase. |
 | `pulso_do_mundo/pack_badlands/reyes.md` | Seção “Visão sobre os Novos Recrutas” ainda perguntava integração e reservas. 14/07 listava só Valk, Tio e alunos. | As perguntas de avaliação saíram. 03/07 fica como registo desse dia, não como supervisão atual. 14/07 nomeia o grupo canônico e continua a ser o instantâneo da manhã de 15/07. | Os dois ganchos já corrigidos em 13.7. O cabeçalho de motivações. | Aplicado. Verificado na frase. |
+
+### 13.9 Inventário do passo 7
+
+O passo 7 da seção 12.3 pedia classificar cada nome de `plans/` e atualizar o README, sem apagar. `sistema/registro_arquivos.md` já tinha `campanha/` e `badlands_node.md` no merge `24d938c`. `plans/README.md` tem a tabela dos 38 nomes. A contagem foi conferida com a pasta: 38 linhas e 38 arquivos. `set_lugares_patch.md` sem sufixo continua ausente.
+
+Marca: aplicado neste commit. Verificado na contagem. Confirmado: não.
+
+Esta edição entra no commit de `auditoria/narracao` cujo pai é `e99195e`. O merge desse commit na `feature/linha-estavel` não é squash e não apaga a branch.
+
+Nada foi apagado. A limpeza de `plans/` continua à espera de validação manual de cada item. A seção 12.4 continua aberta. O critério (f) não está cumprido. Esta passagem não é confirmação do usuário.
