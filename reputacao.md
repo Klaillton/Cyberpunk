@@ -50,9 +50,9 @@ Marca pública: **Void List**. Preferir **função** (“a solo”, “o tech”
 | Período | Evento | Impacto |
 | ------- | ------ | ------- |
 | 04/07 | Operação Torre Raffen — 6 reféns, Reaper eliminado | Pack +5; moral e confiança em Ryan/Valk |
-| 05–09/07 | Scav materiais + linha de produção casas | Pack +2; reputação técnica/ensino |
+| 05–09/07 | Scav de materiais + peças do protótipo com os alunos | Pack +2; reputação técnica/ensino |
 | 10/07 | Scav containers (E010) limpa | Pack +0 (mantém); Rusty/Scout +2 |
-| 11–14/07 | Protótipo + apresentação Reyes | Reyes/Tio Gringo/time +3–5; segredo F11 parcial |
+| 11–14/07 | Protótipo + apresentação Reyes | Reyes/Tio Gringo +3–5. Apresentação no grupo Ryan, Reyes, Valkirya, Tio Gringo, Sasha, Lira e os alunos presentes; sem equipe de produção. |
 | 15/07 | Esboço caçada aves (E013) | Valk +3 operacional |
 | 16–20/07 | Demo Condor/Corujas | Pack +3 (já no +75) |
 | 24–27/07 | Viagem Sasha/Lira (018–019) | Sasha +5; Lira +6; residual viagem |

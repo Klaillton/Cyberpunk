@@ -23,7 +23,7 @@
 - **Status com a Crew:** Hostil (latente)
 - **Motivo:** Célula da torre eliminada (04/07); incurções anteriores (001, 002).
 - **Risco atual:** Médio (hostilidade residual — E008; sem vigilância contínua confirmada)
-- **Impacto na Crew:** Scavs 05/07 e 10/07 limpas; incurção torre 16–17/07 sem contato novo; E008 ativo; patrulha Cutter 02/08 destruída.
+- **Impacto na Crew:** Scavs 05/07 e 10/07 limpas; incurção torre 16–17/07 sem contato novo; E008 residual, sem ação; patrulha Cutter 02/08 destruída.
 
 ### Biotechnica (BT)
 
