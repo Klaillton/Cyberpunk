@@ -102,11 +102,11 @@ Passo 7 do guia. Cada nome de `plans/` fica classificado. Nada se apaga. Staging
 | [phase_2.md](phase_2.md) | histórico | Ainda cita ruleset 1.1.0. Não editar nesta integração. |
 | [ryan_relacoes_veiculos_patrimonio.md](ryan_relacoes_veiculos_patrimonio.md) | folded | SoT na ficha. Não integrar de novo. |
 | [stitch_vida_pessoal_dinamica_crew.md](stitch_vida_pessoal_dinamica_crew.md) | folded | SoT na ficha. Não integrar de novo. |
-| [propostas_correcao_pontual_auditoria.md](propostas_correcao_pontual_auditoria.md) | proposta | Segunda versão consolidada, por aplicar. Não copiar por cima do oficial. Seção 13.13 do guia. Não está confirmado. Não entra na conta de 37. |
-| [roteiro_aplicacao_manual_segunda_versao.md](roteiro_aplicacao_manual_segunda_versao.md) | roteiro | Aplicação manual da segunda versão. Não aplica os oficiais. Não entra na conta de 37. Não está confirmado. |
+| [propostas_correcao_pontual_auditoria.md](propostas_correcao_pontual_auditoria.md) | proposta | Segunda versão consolidada. Os oito blocos foram aplicados nos oficiais em `586ec6a`. Não copiar este arquivo por cima do oficial. Seção 13.13 do guia. Não entra na conta de 37. |
+| [roteiro_aplicacao_manual_segunda_versao.md](roteiro_aplicacao_manual_segunda_versao.md) | roteiro | Roteiro da aplicação manual da segunda versão. Os oito blocos foram aplicados nos oficiais em `586ec6a`. O roteiro não é arquivo oficial. Não entra na conta de 37. |
 | [README.md](README.md) | índice | Este arquivo. |
 
-São 37 nomes de referência no commit `c64c9c0`, com este README naquele commit. `propostas_correcao_pontual_auditoria.md` e `roteiro_aplicacao_manual_segunda_versao.md` são documentação preparatória. Não entram nessa conta de 37 e não são arquivo oficial integrado. `adds_lena_.md` está no `.gitignore` e fora do commit. `set_lugares_patch.md` sem sufixo não está na pasta. A limpeza de `plans/` espera validação manual de cada item. Nada foi apagado. Nenhuma proposta foi aplicada aos oficiais.
+São 37 nomes de referência no commit `c64c9c0`, com este README naquele commit. `propostas_correcao_pontual_auditoria.md` e `roteiro_aplicacao_manual_segunda_versao.md` são documentação preparatória. Não entram nessa conta de 37 e não são arquivo oficial integrado. Os oito blocos dessa proposta foram aplicados nos oficiais no commit `586ec6a`. O usuário confirmou essa aplicação. Ela não integra o restante de `plans/` nem encerra a seção 12.4. Não houve merge para `feature/linha-estavel`. `adds_lena_.md` está no `.gitignore` e fora do commit. `set_lugares_patch.md` sem sufixo não está na pasta. A limpeza de `plans/` espera validação manual de cada item. Nada foi apagado.
 
 ## Fluxo
 
