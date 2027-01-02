@@ -36,10 +36,11 @@
 | Jun/2026 | Aula/oficina: Ryan consertou algo com a cabeça entre as pernas dela sem perceber; ouviu Ryan e Valk perto da tenda. |
 | 24–27/07/2026 (018–019) | Viagem com Ryan/Valk/Lira (industrial + retorno). Abertura forte em 018 (“não some sem avisar”; NC “eu penso”). Em 019: overwatch/perímetro, despedida calorosa, residual positivo no refeitório. |
 | 28–29/07/2026 (020) | Pack. Cumprimento no refeitório; **sem** delta novo. Residual 019 mantido. |
+| 11/08/2026 (036) | Manhã, oficina. Ouviu que o convite era de Ryan. Segurou a porta fechada por Valkirya e não atravessou no meio dos dois. Residual positivo mantido. Sem delta. |
 
 ## Relação com a crew
 
-- **Ryan:** Respeito + medo residual após Raffen; **pós-viagem 019:** pequeno avanço (“não some sem avisar”, despedida calorosa, perto no refeitório). Ainda cautelosa, não fechada. 020 sem delta.
+- **Ryan:** Respeito + medo residual após Raffen; **pós-viagem 019:** pequeno avanço (“não some sem avisar”, despedida calorosa, perto no refeitório). Ainda cautelosa, não fechada. 020 sem delta. Conversa de despedida feita na 036, na oficina. O convite de visita futura ficou esclarecido como amigos. Sem delta.
 - **Valk:** Aproximação genuína / tutoria devagar. Respeito ao namoro > flerte residual.
 - **Camada:** Pack. **Não** é crew NC nem peça de polycule.
 
